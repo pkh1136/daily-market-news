@@ -1,0 +1,9 @@
+{
+  "name": "데일리 마켓뉴스",
+  "base_url": "https://pkh1136.github.io/daily-market-news",
+  "description": "매일 아침 시장·증권·산업·글로벌 뉴스 제목을 카테고리별로 모아 보는 개인 뉴스레터",
+  "footer_note": "개인 학습용 자동 생성 페이지입니다. 제목·썸네일·링크만 제공하며 기사 저작권은 각 언론사에 있습니다(해외 기사 제목은 한국어로 옮긴 것입니다).",
+  "copyright": "© 2026 데일리 마켓뉴스",
+  "contact_label": "연락하기",
+  "contact_url": ""
+}

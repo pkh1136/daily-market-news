@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko" data-root="{{root}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14305e">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{{head_extra}}
+<link rel="icon" href="{{root}}static/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="{{site_name}}" href="{{root}}feed.xml">
+<link rel="stylesheet" href="{{root}}static/style.css">
+</head>
+<body class="{{body_class}}">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="masthead">
+  <div class="bar">
+    <a class="brand" href="{{latest_href}}"><img src="{{root}}static/favicon.svg" alt="" width="22" height="22">{{site_name}}</a>
+    <span class="bar-date">{{bar_date}}</span>
+  </div>
+  <nav class="tabs" aria-label="메뉴">
+    <a href="{{latest_href}}"{{cur_today}}>오늘</a>
+    <a href="{{root}}newsletters/index.html"{{cur_archive}}>지난 호</a>
+    <a href="{{root}}search/index.html"{{cur_search}}>검색</a>
+  </nav>
+</header>
+<main class="wrap" id="main">
+{{content}}
+</main>
+<footer class="site-footer">
+  <p>{{footer_note}}</p>
+  <p class="foot-links">{{copyright}} · {{contact}} · <a href="{{root}}feed.xml">RSS</a></p>
+</footer>
+<script src="{{root}}static/app.js" defer></script>
+</body>
+</html>

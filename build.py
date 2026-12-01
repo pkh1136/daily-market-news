@@ -1,0 +1,525 @@
+#!/usr/bin/env python3
+"""데일리 마켓뉴스 정적 사이트 빌더 (파이썬 표준 라이브러리만 사용).
+
+data/YYYY-MM-DD.json 을 모두 검사한 뒤 _site/ 를 처음부터 다시 만든다.
+검사에 실패하면 파일명과 항목 id를 출력하고 종료 코드 1로 끝난다.
+"""
+import datetime as dt
+import glob
+import html
+import json
+import os
+import re
+import shutil
+import sys
+from urllib.parse import urlsplit
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(ROOT, "data")
+TPL_DIR = os.path.join(ROOT, "templates")
+STATIC_DIR = os.path.join(ROOT, "static")
+OUT = os.path.join(ROOT, "_site")
+
+# 카테고리: 이름 -> (CSS 클래스, 칩에 쓰는 영문 라벨). 순서는 의미 없음(화면 순서는 데이터 순서).
+CATEGORIES = {
+    "시장": ("market", "Markets"),
+    "증권·금융": ("finance", "Securities · Finance"),
+    "산업": ("industry", "Industry"),
+    "기업·IB": ("corp", "Corporate · IB"),
+    "우주항공": ("aero", "Aerospace"),
+    "세계정치": ("politics", "World Politics"),
+    "글로벌경제": ("global", "Global Economy"),
+    "읽을거리": ("reads", "Reads"),
+    "전망": ("outlook", "Outlook"),
+}
+EDITIONS = {"A": "시황판", "B": "이슈판"}
+WEEKDAYS = "월화수목금토일"
+REQUIRED_TOP = ("date", "edition", "label", "title", "items")
+REQUIRED_ITEM = ("id", "cat", "url", "title", "time", "src")
+REQUIRED_MARKET = ("name", "value", "change", "dir")
+EXT = 'target="_blank" rel="noopener noreferrer"'
+FEED_LIMIT = 30
+
+
+# ---------------------------------------------------------------- helpers
+def esc(value):
+    return html.escape("" if value is None else str(value), quote=True)
+
+
+def is_http(url):
+    if not isinstance(url, str):
+        return False
+    try:
+        parts = urlsplit(url.strip())
+    except ValueError:
+        return False
+    return parts.scheme in ("http", "https") and bool(parts.netloc)
+
+
+def render(tpl, ctx):
+    """{{key}} 치환. 한 번에 치환하므로 넣은 값 안의 {{...}}는 다시 해석되지 않는다."""
+    def sub(m):
+        key = m.group(1)
+        if key not in ctx:
+            raise KeyError(f"템플릿 변수 없음: {key}")
+        return str(ctx[key])
+    return re.sub(r"\{\{(\w+)\}\}", sub, tpl)
+
+
+def load_tpl(name):
+    with open(os.path.join(TPL_DIR, name), encoding="utf-8") as f:
+        return f.read()
+
+
+def write(rel, text):
+    path = os.path.join(OUT, *rel.split("/"))
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
+def json_ld(obj):
+    # </script> 탈출 방지
+    return json.dumps(obj, ensure_ascii=False, indent=1).replace("<", "\\u003c")
+
+
+# ---------------------------------------------------------------- loading & validation
+class Issue:
+    def __init__(self, data, fname):
+        self.fname = fname
+        self.date = dt.date.fromisoformat(data["date"])
+        self.edition = data["edition"]
+        self.label = data["label"]
+        self.title = data["title"]
+        self.theme = (data.get("theme") or "").strip() or self.title
+        self.markets = data.get("markets") or []
+        self.items = data["items"]
+        # 카테고리별로 묶되 처음 등장한 순서를 지킨다.
+        self.sections = []
+        index = {}
+        for it in self.items:
+            if it["cat"] not in index:
+                index[it["cat"]] = len(self.sections)
+                self.sections.append((it["cat"], []))
+            self.sections[index[it["cat"]]][1].append(it)
+
+    @property
+    def path(self):  # 사이트 루트 기준 경로
+        return f"newsletters/{self.date:%Y}/{self.date:%m%d}.html"
+
+    @property
+    def md(self):
+        return f"{self.date.month}/{self.date.day}"
+
+    @property
+    def date_ko(self):
+        d = self.date
+        return f"{d.year}년 {d.month}월 {d.day}일 ({WEEKDAYS[d.weekday()]})"
+
+    @property
+    def date_dot(self):
+        d = self.date
+        return f"{d:%Y.%m.%d} ({WEEKDAYS[d.weekday()]})"
+
+    @property
+    def cats(self):
+        return [c for c, _ in self.sections]
+
+
+def validate(data, fname, errors, warnings):
+    def err(msg, item_id=None):
+        where = f"{fname}" + (f" [id={item_id}]" if item_id is not None else "")
+        errors.append(f"{where}: {msg}")
+
+    if not isinstance(data, dict):
+        err("최상위가 객체가 아님")
+        return
+    for k in REQUIRED_TOP:
+        if k not in data or data[k] in (None, ""):
+            err(f"필수 키 없음: {k}")
+    if errors and any(e.startswith(fname) for e in errors):
+        return
+
+    m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.json", fname)
+    try:
+        d = dt.date.fromisoformat(str(data["date"]))
+    except ValueError:
+        err(f"date 형식 오류: {data['date']!r} (YYYY-MM-DD)")
+    else:
+        if not m or m.group(1) != d.isoformat():
+            err(f"파일명과 date가 다름: date={data['date']}")
+
+    if data["edition"] not in EDITIONS:
+        err(f"edition 값 오류: {data['edition']!r} (A 또는 B)")
+    for k in ("label", "title", "theme"):
+        if k in data and data[k] is not None and not isinstance(data[k], str):
+            err(f"{k}는 문자열이어야 함")
+
+    markets = data.get("markets")
+    if markets is not None:
+        if not isinstance(markets, list):
+            err("markets는 배열이어야 함")
+        else:
+            for i, mk in enumerate(markets):
+                if not isinstance(mk, dict):
+                    err(f"markets[{i}]가 객체가 아님")
+                    continue
+                for k in REQUIRED_MARKET:
+                    if not mk.get(k):
+                        err(f"markets[{i}] 필수 키 없음: {k}")
+                if mk.get("dir") and mk["dir"] not in ("up", "down", "flat"):
+                    err(f"markets[{i}].dir 값 오류: {mk['dir']!r} (up/down/flat)")
+
+    items = data["items"]
+    if not isinstance(items, list) or not items:
+        err("items는 비어 있지 않은 배열이어야 함")
+        return
+    seen = set()
+    seen_cats = []
+    for i, it in enumerate(items):
+        if not isinstance(it, dict):
+            err(f"items[{i}]가 객체가 아님")
+            continue
+        iid = it.get("id", f"#{i}")
+        for k in REQUIRED_ITEM:
+            if not isinstance(it.get(k), str) or not it.get(k).strip():
+                err(f"필수 키 없음 또는 빈 값: {k}", iid)
+        if it.get("id") in seen:
+            err("id 중복", iid)
+        seen.add(it.get("id"))
+        if it.get("cat") and it["cat"] not in CATEGORIES:
+            err(f"알 수 없는 cat: {it['cat']!r}", iid)
+        if it.get("url") and not is_http(it["url"]):
+            err(f"url이 http(s)가 아님: {it['url']!r}", iid)
+        if it.get("img") not in (None, "") and not is_http(it["img"]):
+            warnings.append(f"{fname} [id={iid}]: img가 http(s)가 아니어서 무시함")
+            it["img"] = None
+        cat = it.get("cat")
+        if seen_cats and cat != seen_cats[-1] and cat in seen_cats:
+            warnings.append(f"{fname} [id={iid}]: '{cat}' 항목이 연속 배치되지 않아 앞 섹션에 합침")
+        if not seen_cats or seen_cats[-1] != cat:
+            seen_cats.append(cat)
+
+
+def load_issues():
+    errors, warnings, issues = [], [], []
+    files = sorted(glob.glob(os.path.join(DATA_DIR, "*.json")))
+    if not files:
+        errors.append("data/: JSON 파일이 하나도 없음")
+    for path in files:
+        fname = os.path.basename(path)
+        try:
+            with open(path, encoding="utf-8-sig") as f:
+                data = json.load(f)
+        except (OSError, json.JSONDecodeError) as e:
+            errors.append(f"{fname}: JSON 읽기 실패: {e}")
+            continue
+        before = len(errors)
+        validate(data, fname, errors, warnings)
+        if len(errors) == before:
+            issues.append(Issue(data, fname))
+    for w in warnings:
+        print("경고:", w, file=sys.stderr)
+    if errors:
+        print("빌드 실패: 데이터 검사 오류", file=sys.stderr)
+        for e in errors:
+            print("  -", e, file=sys.stderr)
+        sys.exit(1)
+    issues.sort(key=lambda x: x.date)
+    return issues
+
+
+# ---------------------------------------------------------------- page pieces
+class Site:
+    def __init__(self, cfg, issues):
+        self.cfg = cfg
+        self.name = cfg["name"]
+        self.base = cfg["base_url"].rstrip("/")
+        self.issues = issues
+        self.latest = issues[-1]
+        self.base_tpl = load_tpl("base.html")
+
+    def abs(self, rel):
+        return f"{self.base}/{rel}" if rel else f"{self.base}/"
+
+    def page(self, *, rel_path, root, title, description, content, tab,
+             bar_date, head_extra="", body_class=""):
+        cfg = self.cfg
+        if cfg.get("contact_url") and is_http(cfg["contact_url"]):
+            contact = f'<a href="{esc(cfg["contact_url"])}" {EXT}>{esc(cfg.get("contact_label") or "연락하기")}</a>'
+        else:
+            contact = f'<span class="muted">{esc(cfg.get("contact_label") or "연락하기")} (준비 중)</span>'
+        cur = {t: ' aria-current="page"' if t == tab else "" for t in ("today", "archive", "search")}
+        canonical_rel = "" if rel_path == "index.html" else rel_path.removesuffix("index.html")
+        return render(self.base_tpl, {
+            "root": root,
+            "title": esc(title),
+            "description": esc(description),
+            "canonical": esc(self.abs(canonical_rel)),
+            "head_extra": head_extra,
+            "body_class": body_class,
+            "site_name": esc(self.name),
+            "latest_href": root + self.latest.path,
+            "bar_date": esc(bar_date),
+            "cur_today": cur["today"],
+            "cur_archive": cur["archive"],
+            "cur_search": cur["search"],
+            "content": content,
+            "footer_note": esc(cfg.get("footer_note", "")),
+            "copyright": esc(cfg.get("copyright", "")),
+            "contact": contact,
+        })
+
+
+def thumb_html(it, cls):
+    kw = (it.get("kw") or "").strip()
+    big = kw or it["cat"]
+    small = it["cat"] if kw else ""
+    tile = (f'<span class="tile" aria-hidden="true">'
+            + (f'<span class="tile-cat">{esc(small)}</span>' if small else "")
+            + f'<span class="tile-kw">{esc(big)}</span></span>')
+    img = ""
+    if it.get("img"):
+        img = (f'<img src="{esc(it["img"])}" alt="" loading="lazy" decoding="async" '
+               f'referrerpolicy="no-referrer" onerror="this.remove()">')
+    return (f'<a class="thumb cat-{cls}" href="{esc(it["url"])}" {EXT} tabindex="-1" '
+            f'aria-hidden="true">{tile}{img}</a>')
+
+
+def item_html(it, cls):
+    return (
+        '<li class="item">'
+        + thumb_html(it, cls)
+        + '<div class="item-body">'
+        + f'<span class="dot" aria-hidden="true">·</span> '
+        + f'<a class="item-title" href="{esc(it["url"])}" {EXT}>{esc(it["title"])}</a>'
+        + f' <span class="item-meta">— {esc(it["src"])} · {esc(it["time"])}</span>'
+        + "</div></li>"
+    )
+
+
+def markets_html(markets):
+    if not markets:
+        return ""
+    arrow = {"up": "▲", "down": "▼", "flat": "–"}
+    rows = "".join(
+        f'<tr><th scope="row">{esc(m["name"])}</th><td class="num">{esc(m["value"])}</td>'
+        f'<td class="num chg {esc(m["dir"])}"><span aria-hidden="true">{arrow[m["dir"]]}</span> {esc(m["change"])}</td></tr>'
+        for m in markets
+    )
+    return (
+        '<section class="markets" aria-labelledby="markets-h">'
+        '<h2 class="kicker" id="markets-h">Markets</h2>'
+        '<table><thead><tr><th scope="col">지표</th><th scope="col" class="num">값</th>'
+        f'<th scope="col" class="num">등락</th></tr></thead><tbody>{rows}</tbody></table></section>'
+    )
+
+
+def build_issue(site, idx):
+    iss = site.issues[idx]
+    root = "../../"
+    prev_i = site.issues[idx - 1] if idx > 0 else None
+    next_i = site.issues[idx + 1] if idx + 1 < len(site.issues) else None
+    here = f"{iss.date:%m%d}.html"
+
+    toc = "".join(
+        f'<li class="cat-{CATEGORIES[c][0]}"><a href="#cat-{esc(c)}">'
+        f'<span class="toc-name">{esc(c)}</span> <span class="toc-n">{len(items)}</span></a></li>'
+        for c, items in iss.sections
+    )
+    sections = []
+    for c, items in iss.sections:
+        cls, en = CATEGORIES[c]
+        sections.append(
+            f'<section class="story cat-{cls}" id="cat-{esc(c)}">'
+            f'<span class="chip">{esc(en)}</span>'
+            f'<h2 class="story-h">{esc(c)}</h2>'
+            f'<ul class="items">{"".join(item_html(it, cls) for it in items)}</ul>'
+            f'<a class="permalink" href="#cat-{esc(c)}">🔗 이 섹션 링크</a>'
+            "</section>"
+        )
+
+    def nav_link(other, cls, label):
+        if not other:
+            return f'<span class="pn {cls} disabled">{label}<span class="pn-t">없음</span></span>'
+        href = f"../{other.date:%Y}/{other.date:%m%d}.html"
+        return (f'<a class="pn {cls}" href="{href}">{label}'
+                f'<span class="pn-t">{esc(other.md)} · {esc(other.theme)}</span></a>')
+
+    content = render(load_tpl("issue.html"), {
+        "here": here,
+        "archive_href": "../index.html",
+        "label": esc(iss.label),
+        "edition": esc(EDITIONS[iss.edition]),
+        "edition_code": esc(iss.edition),
+        "date_ko": esc(iss.date_ko),
+        "theme": esc(iss.theme),
+        "greeting": esc(iss.title) if iss.title != iss.theme else "",
+        "markets": markets_html(iss.markets),
+        "toc": toc,
+        "sections": "".join(sections),
+        "prev": nav_link(prev_i, "prev", "← 이전 호"),
+        "next": nav_link(next_i, "next", "다음 호 →"),
+    })
+
+    url = site.abs(iss.path)
+    title = f"{site.name} · {iss.md} · {iss.theme}"
+    desc = " · ".join(iss.cats)
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": title,
+        "url": url,
+        "datePublished": iss.date.isoformat(),
+        "inLanguage": "ko",
+        "isPartOf": {"@type": "WebSite", "name": site.name, "url": site.abs("")},
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(iss.items),
+            "itemListElement": [
+                {"@type": "ListItem", "position": n, "name": it["title"], "url": it["url"]}
+                for n, it in enumerate(iss.items, 1)
+            ],
+        },
+    }
+    head = "\n".join([
+        f'<meta property="og:site_name" content="{esc(site.name)}">',
+        f'<meta property="og:type" content="article">',
+        f'<meta property="og:title" content="{esc(title)}">',
+        f'<meta property="og:description" content="{esc(desc)}">',
+        f'<meta property="og:url" content="{esc(url)}">',
+        f'<meta property="og:locale" content="ko_KR">',
+        f'<meta property="article:published_time" content="{iss.date.isoformat()}">',
+        f'<script type="application/ld+json">{json_ld(ld)}</script>',
+    ])
+    write(iss.path, site.page(
+        rel_path=iss.path, root=root, title=title, description=desc, content=content,
+        tab="today" if iss is site.latest else "", bar_date=iss.date_ko, head_extra=head,
+        body_class="page-issue",
+    ))
+
+
+def build_archive(site):
+    root = "../"
+    years = {}
+    for iss in reversed(site.issues):
+        years.setdefault(iss.date.year, []).append(iss)
+    blocks = []
+    for year, lst in years.items():
+        cards = []
+        for iss in lst:
+            chips = "".join(f'<li class="cat-{CATEGORIES[c][0]}">{esc(c)}</li>' for c in iss.cats)
+            heads = "".join(f"<li>{esc(it['title'])}</li>" for it in iss.items[:5])
+            cards.append(
+                f'<li class="card"><a href="{iss.date:%Y}/{iss.date:%m%d}.html">'
+                f'<div class="card-top"><time datetime="{iss.date.isoformat()}">{esc(iss.date_dot)}</time>'
+                f'<span class="ed ed-{esc(iss.edition)}">{esc(EDITIONS[iss.edition])}</span></div>'
+                f'<p class="card-theme">{esc(iss.theme)}</p>'
+                f'<ul class="card-cats" aria-label="카테고리">{chips}</ul>'
+                f'<ul class="card-heads" aria-label="대표 제목">{heads}</ul>'
+                "</a></li>"
+            )
+        blocks.append(f'<section class="year"><h2 class="year-h">{year}</h2>'
+                      f'<ol class="cards">{"".join(cards)}</ol></section>')
+    content = render(load_tpl("archive.html"), {
+        "count": len(site.issues),
+        "years": "".join(blocks),
+    })
+    rel = "newsletters/index.html"
+    head = (f'<meta property="og:type" content="website">\n'
+            f'<meta property="og:title" content="{esc(site.name)} · 지난 호">\n'
+            f'<meta property="og:url" content="{esc(site.abs("newsletters/"))}">')
+    write(rel, site.page(rel_path=rel, root=root, title=f"{site.name} · 지난 호",
+                         description=f"{site.name} 지난 호 {len(site.issues)}개", content=content,
+                         tab="archive", bar_date=site.latest.date_ko, head_extra=head,
+                         body_class="page-archive"))
+
+
+def build_search(site):
+    entries = []
+    for iss in reversed(site.issues):
+        for it in iss.items:
+            entries.append({"d": iss.date.isoformat(), "c": it["cat"], "t": it["title"],
+                            "s": it["src"], "u": it["url"], "p": iss.path})
+    with open(os.path.join(OUT, "search.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(entries, f, ensure_ascii=False, separators=(",", ":"))
+    rel = "search/index.html"
+    write(rel, site.page(rel_path=rel, root="../", title=f"{site.name} · 검색",
+                         description=f"{site.name} 기사 제목 검색", content=load_tpl("search.html"),
+                         tab="search", bar_date=site.latest.date_ko, body_class="page-search"))
+
+
+def build_root_files(site):
+    latest = site.latest.path
+    write("index.html", f"""<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(site.name)}</title>
+<meta http-equiv="refresh" content="0; url={latest}">
+<link rel="canonical" href="{esc(site.abs(latest))}">
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex">
+<style>body{{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;padding:2rem;background:#f5f5f0;color:#1d2330}}a{{color:#2f5fb0}}@media(prefers-color-scheme:dark){{body{{background:#0f1520;color:#e8edf6}}a{{color:#8db4f0}}}}</style>
+</head>
+<body>
+<p>최신 호로 이동합니다… <a href="{latest}">{esc(site.latest.date_ko)} 호 열기</a></p>
+</body>
+</html>
+""")
+    write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site.abs('sitemap.xml')}\n")
+
+    urls = [(site.abs(""), site.latest.date), (site.abs("newsletters/"), site.latest.date),
+            (site.abs("search/"), site.latest.date)]
+    urls += [(site.abs(i.path), i.date) for i in reversed(site.issues)]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += [f"  <url><loc>{esc(u)}</loc><lastmod>{d.isoformat()}</lastmod></url>" for u, d in urls]
+    sm.append("</urlset>")
+    write("sitemap.xml", "\n".join(sm) + "\n")
+
+    def ts(d):
+        return f"{d.isoformat()}T07:00:00+09:00"
+    feed = ['<?xml version="1.0" encoding="utf-8"?>',
+            '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">',
+            f"  <title>{esc(site.name)}</title>",
+            f'  <link rel="alternate" href="{esc(site.abs("newsletters/"))}"/>',
+            f'  <link rel="self" href="{esc(site.abs("feed.xml"))}"/>',
+            f"  <id>{esc(site.abs(''))}</id>",
+            f"  <updated>{ts(site.latest.date)}</updated>",
+            f"  <author><name>{esc(site.name)}</name></author>"]
+    for iss in list(reversed(site.issues))[:FEED_LIMIT]:
+        u = site.abs(iss.path)
+        feed += ["  <entry>",
+                 f"    <title>{esc(iss.md)} · {esc(iss.theme)}</title>",
+                 f'    <link rel="alternate" href="{esc(u)}"/>',
+                 f"    <id>{esc(u)}</id>",
+                 f"    <updated>{ts(iss.date)}</updated>",
+                 "  </entry>"]
+    feed.append("</feed>")
+    write("feed.xml", "\n".join(feed) + "\n")
+    write(".nojekyll", "")
+
+
+def main():
+    with open(os.path.join(ROOT, "site.json"), encoding="utf-8") as f:
+        cfg = json.load(f)
+    issues = load_issues()
+    site = Site(cfg, issues)
+
+    if os.path.isdir(OUT):
+        shutil.rmtree(OUT)
+    os.makedirs(OUT)
+    shutil.copytree(STATIC_DIR, os.path.join(OUT, "static"))
+
+    for i in range(len(issues)):
+        build_issue(site, i)
+    build_archive(site)
+    build_search(site)
+    build_root_files(site)
+    print(f"빌드 완료: {len(issues)}개 호, 최신 {site.latest.date.isoformat()} → {OUT}")
+
+
+if __name__ == "__main__":
+    main()

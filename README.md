@@ -1,0 +1,90 @@
+# 데일리 마켓뉴스
+
+날짜별 JSON 한 파일로 쌓이는 뉴스 제목 모음을 정적 뉴스레터 사이트로 만들어 GitHub Pages에 배포합니다.
+
+- 호마다 독립 페이지: `newsletters/YYYY/MMDD.html`
+- 지난 호 목록: `newsletters/` · 제목 검색: `search/` · Atom 피드: `feed.xml`
+- 기사 본문·요약·인용은 넣지 않습니다. 제목·썸네일·원문 링크만 보여 줍니다.
+
+## 매일 하는 일
+
+**`data/YYYY-MM-DD.json` 파일 하나만 추가(또는 같은 날짜 파일을 덮어쓰기)하고 `main`에 push하면 됩니다.**
+일일 작업이 같은 형식의 파일을 매일 추가하거나 덮어씁니다. push하면 GitHub Actions(`.github/workflows/pages.yml`)가
+`python3 build.py`로 전체 사이트를 다시 만들고 Pages에 배포합니다. 데이터 검사에 실패하면 빌드가 종료 코드 1로 끝나고
+배포하지 않습니다(이전 배포가 그대로 남습니다). 실패 원인은 Actions 로그에 파일명과 항목 id로 나옵니다.
+
+```powershell
+git add data/2026-12-03.json
+git commit -m "2026-12-03 호"
+git push
+```
+
+## 데이터 스키마 (`data/YYYY-MM-DD.json`)
+
+```json
+{
+  "date": "2026-12-02",
+  "edition": "A",
+  "label": "DAILY MARKET NEWS",
+  "title": "12월 2일 수요일, 좋은 아침입니다",
+  "theme": "엔비디아에 쏠린 월가, 코스피는 4거래일 연속 반등",
+  "markets": [
+    {"name": "KOSPI", "value": "5,221.17", "change": "+6.21%", "dir": "up"}
+  ],
+  "items": [
+    {"id": "a01", "cat": "시장", "url": "https://www.hankyung.com/article/202612023070i",
+     "title": "트럼프 행정부, 엔비디아도 품나....산타랠리 외치는 월가",
+     "time": "12/02 00:28", "src": "한국경제", "kw": "산타랠리", "img": "https://..."}
+  ]
+}
+```
+
+| 키 | 필수 | 설명 |
+|---|---|---|
+| `date` | ✔ | `YYYY-MM-DD`. 파일명과 같아야 합니다. |
+| `edition` | ✔ | `"A"` 평일 시황판, `"B"` 주말 이슈판(이때 `label`은 `"WEEKEND ISSUE BRIEF"`). |
+| `label` | ✔ | 인사 박스 위 작은 라벨. |
+| `title` | ✔ | 인사말. `theme`이 없으면 이 값이 그날의 제목이 됩니다. |
+| `theme` | | 그날의 한 줄 제목. |
+| `markets` | | 시장 지표 표. 없거나 빈 배열이면 표 전체를 숨깁니다. 각 항목: `name`, `value`, `change`, `dir`(`up`/`down`/`flat`). |
+| `items` | ✔ | 기사 목록(비어 있으면 안 됨). |
+
+`items` 항목:
+
+| 키 | 필수 | 설명 |
+|---|---|---|
+| `id` | ✔ | 파일 안에서 겹치지 않는 값. |
+| `cat` | ✔ | `시장`, `증권·금융`, `산업`, `기업·IB`, `우주항공`, `세계정치`, `글로벌경제`, `읽을거리`, `전망` 중 하나. |
+| `url` | ✔ | 원문 링크. `http://` 또는 `https://`만 허용. |
+| `title` | ✔ | 기사 제목(해외 기사는 한국어로 옮긴 제목). |
+| `time` | ✔ | `MM/DD HH:MM` 표시용 문자열. |
+| `src` | ✔ | 출처(언론사). |
+| `kw` | | 썸네일 대체 타일에 크게 쓰는 키워드. |
+| `img` | | 썸네일 이미지 URL(http/https). 없거나 로드에 실패하면 카테고리 색 타일로 대체합니다. 이미지 파일은 저장소에 넣지 않습니다. |
+
+- `items`는 카테고리별로 연속 배치하고, 그 순서가 화면 순서입니다. 카테고리 안에서는 최신순으로 둡니다.
+- 모든 텍스트는 HTML 이스케이프되어 들어갑니다. 외부 링크는 새 창(`noopener noreferrer`)으로 열립니다.
+
+## 로컬 빌드
+
+파이썬 3.9 이상, 표준 라이브러리만 씁니다.
+
+```powershell
+python build.py
+python -m http.server 8000 -d _site
+```
+
+`http://localhost:8000/`을 열면 최신 호로 이동합니다. 링크는 모두 상대 경로라 `/daily-market-news/` 같은 하위 경로에서도 그대로 동작합니다.
+
+## 구성
+
+```
+data/YYYY-MM-DD.json   하루치 데이터 (매일 추가)
+site.json              사이트 이름, base_url, 푸터 문구, 연락 링크(contact_url)
+build.py               데이터 검사 + _site/ 생성
+templates/             base.html, issue.html, archive.html, search.html ({{변수}} 치환)
+static/                style.css, app.js, favicon.svg
+.github/workflows/pages.yml
+```
+
+`site.json`의 `base_url`은 canonical, og:url, sitemap, feed에만 쓰입니다. 연락 링크를 달려면 `contact_url`에 주소를 넣으세요.

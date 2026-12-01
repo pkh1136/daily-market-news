@@ -1,0 +1,23 @@
+<article class="paper issue">
+  <header class="greet">
+    <p class="greet-links"><a href="{{here}}">웹에서 보기</a> · <a href="{{archive_href}}">지난 호</a></p>
+    <p class="label"><span>{{label}}</span><span class="ed ed-{{edition_code}}">{{edition}}</span></p>
+    <p class="greet-date">{{date_ko}}</p>
+    <h1 class="theme">{{theme}}</h1>
+    <p class="hello">{{greeting}}</p>
+  </header>
+
+  {{markets}}
+
+  <nav class="toc" aria-labelledby="toc-h">
+    <h2 class="kicker" id="toc-h">Today's Stories</h2>
+    <ol>{{toc}}</ol>
+  </nav>
+
+  {{sections}}
+
+  <nav class="prevnext" aria-label="다른 호">
+    {{prev}}
+    {{next}}
+  </nav>
+</article>

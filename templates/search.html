@@ -1,0 +1,16 @@
+<div class="paper search">
+  <header class="page-head">
+    <h1>검색</h1>
+    <p class="muted">지난 호 전체의 기사 제목에서 찾습니다. 띄어쓰기로 나눈 낱말이 모두 들어간 제목을 보여 줍니다.</p>
+  </header>
+  <form class="search-form" role="search" action="" method="get">
+    <label class="sr-only" for="q">검색어</label>
+    <input id="q" name="q" type="search" placeholder="예: 엔비디아, 금리, 반도체" autocomplete="off" enterkeyhint="search">
+    <select id="cat" name="cat" aria-label="카테고리">
+      <option value="">전체 카테고리</option>
+    </select>
+  </form>
+  <p class="search-status muted" id="status" aria-live="polite">검색 데이터를 불러오는 중…</p>
+  <ul class="results" id="results"></ul>
+  <noscript><p>검색은 자바스크립트가 필요합니다.</p></noscript>
+</div>

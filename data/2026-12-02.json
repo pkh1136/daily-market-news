@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "edition": "A",
+  "label": "DAILY MARKET NEWS",
+  "title": "12월 2일 수요일, 좋은 아침입니다",
+  "theme": "엔비디아에 쏠린 월가, 코스피는 4거래일 연속 반등",
+  "markets": [
+    {"name": "KOSPI", "value": "5,221.17", "change": "+6.21%", "dir": "up"}
+  ],
+  "items": [
+    {"id": "a01", "cat": "시장", "url": "https://www.hankyung.com/article/202612023070i",
+     "title": "트럼프 행정부, 엔비디아도 품나....산타랠리 외치는 월가",
+     "time": "12/02 00:28", "src": "한국경제", "kw": "산타랠리", "img": "https://..."},
+    {"id": "a02", "cat": "시장", "url": "https://www.ibtimes.co.uk/...",
+     "title": "월가, 금리 인상 기대에 증시 하락 압력 우려",
+     "time": "12/02 00:39", "src": "IBTimes UK", "kw": "Fed 금리"},
+    {"id": "a11", "cat": "산업", "url": "https://www.aol.com/articles/...",
+     "title": "엔비디아·브로드컴 주도 5000억달러 반등…반도체, 30년 만에 최고의 12월 출발",
+     "time": "12/02 05:23", "src": "Reuters·AOL", "kw": "반도체"}
+  ]
+}
