@@ -1,0 +1,160 @@
+{
+ "date": "2026-11-27",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "11월 27일 금요일, 좋은 아침입니다",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/11/26/world-shares-push-higher-while-markets-in-us-will-be-closed-for-thanksgiving/",
+   "title": "세계 증시 상승…미국 시장은 추수감사절 휴장",
+   "time": "11/26 20:04",
+   "src": "AP·BNN Bloomberg"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026112631401",
+   "title": "\"삼전닉스 시총, 수익 3배 불과\"…한은 총재의 이례적 저평가 진단",
+   "time": "11/26 18:07",
+   "src": "한국경제"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611262700i",
+   "title": "[마감시황] 장 막판 상승폭 반납한 코스피…0.29% 오른 4711.21 마감",
+   "time": "11/26 16:08",
+   "src": "한국경제"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://irishtimes.com/business/markets/2026/11/26/oil-rises-on-supply-concerns-as-iran-claims-mine-strikes-on-ships",
+   "title": "이란 기뢰 공격 주장에 공급 우려…유가 상승",
+   "time": "11/26 16:08",
+   "src": "Reuters·Irish Times"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.fnnews.com/news/202611261548115574",
+   "title": "'4800' 찍고 '4700' 마감…반등 코스피, 금리 인상에 뒷심 부족 [fn마감시황]",
+   "time": "11/26 15:51",
+   "src": "파이낸셜뉴스"
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.seoul.co.kr/news/economy/finance/2026/11/26/20261126500036",
+   "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정",
+   "time": "11/26 09:51",
+   "src": "서울신문"
+  },
+  {
+   "id": "a07",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611260726i",
+   "title": "월가, AI 우려 재확산...\"젠슨 황 말고 달라진게 없다\"[박신영의 개장전 요것만]",
+   "time": "11/26 01:45",
+   "src": "한국경제"
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112631671",
+   "title": "은행·증권사, 디지털자산 보관업 진출 쉬워진다",
+   "time": "11/26 18:16",
+   "src": "한국경제"
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112631351",
+   "title": "[단독] 한국형 국부펀드, 코인거래소 대주주 될 수 있다",
+   "time": "11/26 17:55",
+   "src": "한국경제"
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.news1.kr/finance/general-finance/6367490",
+   "title": "증안펀드 투자관리위 29일 개최…금융위, 금융지주 회장 소집(종합)",
+   "time": "11/26 16:54",
+   "src": "뉴스1"
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112631771",
+   "title": "네이버 의료 AI모델 GPT·클로드 제쳤다",
+   "time": "11/26 18:47",
+   "src": "한국경제"
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112631791",
+   "title": "\"화웨이, 차세대 HBM 기술 공개 눈앞\"",
+   "time": "11/26 18:45",
+   "src": "한국경제"
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112630891",
+   "title": "삼성전자, 대대적 조직 개편…\"메모리 개발체제 일원화\"",
+   "time": "11/26 18:40",
+   "src": "한국경제"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.koreatimes.co.kr/world/20261126/us-proposes-tariffs-over-excess-production-retains-15-cap-for-korea-japan-eu",
+   "title": "美, 과잉생산 관세 제안…한국·일본·EU 15% 상한은 유지",
+   "time": "11/26 00:59",
+   "src": "Reuters·Korea Times"
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112630901",
+   "title": "초대형 LCC '통합 진에어'…부산 본사 시대 연다",
+   "time": "11/26 18:41",
+   "src": "한국경제"
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112631171",
+   "title": "함영주 회장 '채용비리', 8년 만에 무죄 확정",
+   "time": "11/26 18:04",
+   "src": "한국경제"
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202611261166i",
+   "title": "아리바이오, 코스피 직상장 추진…\"기업가치 재평가 기대\"",
+   "time": "11/26 08:54",
+   "src": "한국경제"
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.investing.com/news/stock-market-news/anthropics-slide-tests-wall-streets-lofty-bets-on-future-ai-profits-5051214",
+   "title": "앤트로픽 주가 부진, AI 미래 수익에 건 월가의 베팅 시험대에",
+   "time": "11/26 01:12",
+   "src": "Reuters·Investing.com"
+  },
+  {
+   "id": "a19",
+   "cat": "우주항공",
+   "url": "https://www.newspim.com/news/view/20261126000288",
+   "title": "[특징주] 스페이스X 위성 100만기 발사 승인에 우주항공株 '급등'",
+   "time": "11/26 09:50",
+   "src": "뉴스핌"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "date": "2026-11-22",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "11월 22일 일요일, 주말에 읽어볼 만한 이슈",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.1049thewolf.com/2026/11/21/trump-told-european-leaders-they-were-spending-a-lot-on-ukraine-zelenskiy-says/",
+   "title": "트럼프, 유럽 정상들에 \"우크라이나에 돈 많이 쓰고 있다\" 발언…젤렌스키 전해",
+   "time": "11/21 23:50",
+   "src": "Reuters·1049 The Wolf"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://jamaica-gleaner.com/article/world-news/20261121/takeaways-historic-summit-among-trump-xi-and-putin",
+   "title": "트럼프·시진핑·푸틴 역사적 3자 정상회담, 핵심 정리",
+   "time": "11/21 15:15",
+   "src": "AP·Jamaica Gleaner"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026112113357",
+   "title": "\"중국과 관계 별로\" 93%…38년 만에 최고치",
+   "time": "11/21 12:51",
+   "src": "한국경제"
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026112112577",
+   "title": "미·중·러 정상회담에 오른 한반도 문제…트럼프 \"위험 대응 논의\"",
+   "time": "11/21 10:31",
+   "src": "한국경제"
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/202611211034i",
+   "title": "미중러 회담 트럼프 \"3대 핵보유국 책임 논의했다\" [이상은의 워싱턴나우]",
+   "time": "11/21 03:29",
+   "src": "한국경제"
+  },
+  {
+   "id": "b06",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026112007181",
+   "title": "[포토] 美·中·러 회담에 맞불…유럽 '의지의 연합' 회의",
+   "time": "11/20 18:22",
+   "src": "한국경제"
+  },
+  {
+   "id": "b07",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/2026/11/19/european-leaders-unite-in-berlin-to-reaffirm-support-for-ukraine",
+   "title": "쿠슈너 \"러시아, 우크라이나 나토식 안전보장에 '불편함 없다'\"",
+   "time": "11/20 04:40",
+   "src": "AFP·Reuters·AP·Al Jazeera"
+  },
+  {
+   "id": "b08",
+   "cat": "세계정치",
+   "url": "https://www.wsls.com/news/world/2026/11/19/trump-meets-xi-and-putin-in-china-with-nuclear-arms-and-two-wars-on-the-table/",
+   "title": "트럼프·시진핑·푸틴, 핵 위험 놓고 드문 3자 회담…돌파구는 없어",
+   "time": "11/19 10:00",
+   "src": "AP·WSLS"
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://www.dawn.com/news/2046101/wall-street-ends-sharply-lower-on-ai-selloff-sampp-500-dow-in-correction",
+   "title": "월가, AI 투매에 급락 마감…S&P500·다우 조정장 진입",
+   "time": "11/21 16:35",
+   "src": "Reuters·Dawn"
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026112113257",
+   "title": "젠슨 황 사임 뒤 잇단 폭로…이사회엔 거짓 해명, 직원들엔 폭언",
+   "time": "11/21 12:19",
+   "src": "한국경제"
+  },
+  {
+   "id": "b11",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026112110837",
+   "title": "\"믿었던 AI마저\"…기술주 투매에 나스닥 5% 급락 [뉴욕증시 브리핑]",
+   "time": "11/21 07:27",
+   "src": "한국경제"
+  },
+  {
+   "id": "b12",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202611211106i",
+   "title": "AI 투자 공포 확산…연말 랠리 가능할까 [월가 백브리핑]",
+   "time": "11/21 07:22",
+   "src": "한국경제"
+  },
+  {
+   "id": "b13",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026112007151",
+   "title": "구리 물량 다 빨아들이는 美…재고 바닥난 中선 가격 급등",
+   "time": "11/20 18:25",
+   "src": "한국경제"
+  },
+  {
+   "id": "b14",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202611211620i",
+   "title": "\"사상 최대 IPO가 쏘아 올린 유동성 발작\"…앤트로픽 쇼크와 AI 거품론의 진실",
+   "time": "11/21 21:22",
+   "src": "한국경제"
+  },
+  {
+   "id": "b15",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202611211036i",
+   "title": "앤트로픽 상장은 '마지막 불꽃놀이'...FT의 경고 [월가 업&다운]",
+   "time": "11/21 02:25",
+   "src": "한국경제"
+  },
+  {
+   "id": "b16",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026111982131",
+   "title": "[다산칼럼] 일론 머스크는 되고, 젠슨 황은 안되는 이유",
+   "time": "11/19 17:55",
+   "src": "한국경제"
+  },
+  {
+   "id": "b17",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026111982931",
+   "title": "[천자칼럼] 한한령 10년",
+   "time": "11/19 17:51",
+   "src": "한국경제"
+  },
+  {
+   "id": "b18",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202611211574i",
+   "title": "골드만삭스 \"공포 지수 9점 육박…다음 주 추가 투매 나올수도\"",
+   "time": "11/21 19:41",
+   "src": "한국경제"
+  },
+  {
+   "id": "b19",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202611200923i",
+   "title": "나스닥 5% 폭락…시험대 오른 국내 증시, 반등 열쇠는 [다음주 주요 변수 미리보기]",
+   "time": "11/21 11:00",
+   "src": "한국경제"
+  }
+ ]
+}

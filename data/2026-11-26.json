@@ -1,0 +1,152 @@
+{
+ "date": "2026-11-26",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "11월 26일 목요일, 좋은 아침입니다",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070",
+   "title": "뉴욕증시 혼조…급락분 만회했지만 엔비디아는 6% 하락",
+   "time": "11/26 03:49",
+   "src": "ABC News"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.rte.ie/news/business/2026/1125/1600623-world-oil-prices/",
+   "title": "후티 반군 \"사우디 정유시설 공격\" 주장에 국제유가 1% 넘게 상승",
+   "time": "11/25 21:54",
+   "src": "Reuters·RTÉ"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slide-over-2-100822079.html",
+   "title": "美 신규 관세 우려에 나스닥 선물 2% 넘게 하락…물가지표 주목",
+   "time": "11/25 19:08",
+   "src": "Reuters·Yahoo Finance"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026112502471",
+   "title": "10월 가계대출 금리 연 5% 돌파…주담대는 14년7개월 만에 최고",
+   "time": "11/25 17:45",
+   "src": "한국경제"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611259727i",
+   "title": "AI 투자 1.5조달러의 착시…돈만큼 늘지 않는 연산능력 [김주완의 글로벌머니 X파일]",
+   "time": "11/25 17:00",
+   "src": "한국경제"
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://view.asiae.co.kr/article/2026112515344210505",
+   "title": "코스피, 308.52P 내린 4697.51 마감(6.16%↓)",
+   "time": "11/25 15:34",
+   "src": "아시아경제"
+  },
+  {
+   "id": "a07",
+   "cat": "시장",
+   "url": "https://www.wsls.com/news/politics/2026/11/25/us-ready-to-slap-tariffs-on-china-eu-and-others-over-subsidized-production-ap-sources-say/",
+   "title": "美, 과잉생산 보조금 문제로 中·EU 등에 관세 부과 채비…AP 취재원",
+   "time": "11/25 09:52",
+   "src": "AP·WSLS"
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112503211",
+   "title": "[단독] 가상자산 영토확장 노린다…금융사 절반 \"거래소 지분 인수할 것\"",
+   "time": "11/25 17:59",
+   "src": "한국경제"
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112502491",
+   "title": "서울 구금고 지각변동…국민銀, 11곳 맡아 첫 1위로",
+   "time": "11/25 17:44",
+   "src": "한국경제"
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112502501",
+   "title": "생보사 실적 악화에…보험사 올 순익 9000억 줄어",
+   "time": "11/25 17:43",
+   "src": "한국경제"
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
+   "title": "2조 달러 반도체 랠리 지워진다…역사가 말해주는 다음 국면은",
+   "time": "11/25 23:53",
+   "src": "Yahoo Finance"
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112502371",
+   "title": "에쓰오일, 9조 들인 초대형 석화단지 완공",
+   "time": "11/25 17:43",
+   "src": "한국경제"
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112502281",
+   "title": "불붙은 한·일 로봇 경쟁…\"휴머노이드 실전 배치 속도전\"",
+   "time": "11/25 17:41",
+   "src": "한국경제"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.fnnews.com/news/202611242138446923",
+   "title": "삼성 휴머노이드 '한 손에 모터 20개'…로봇손 밸류체인 뜬다",
+   "time": "11/25 08:28",
+   "src": "파이낸셜뉴스"
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112502291",
+   "title": "삼성디스플레이, 3000억 투자…'ams오스람' 최대주주 된다",
+   "time": "11/25 17:40",
+   "src": "한국경제"
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112476371",
+   "title": "[단독] 다올證 인수전, DB·유진·LF 참전하나",
+   "time": "11/24 17:50",
+   "src": "한국경제"
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112477551",
+   "title": "[단독] 'IB 특화' 다올투자증권 경영권 판다",
+   "time": "11/24 17:48",
+   "src": "한국경제"
+  },
+  {
+   "id": "a18",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/2026112503141",
+   "title": "외국인 태운 우주선 쏜 中…美와 스페이스 패권전쟁",
+   "time": "11/25 17:56",
+   "src": "한국경제"
+  }
+ ]
+}

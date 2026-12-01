@@ -1,0 +1,160 @@
+{
+ "date": "2026-11-24",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "11월 24일 화요일, 좋은 아침입니다",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://investing.com/news/stock-market-news/analysishuangs-stunning-nvidia-return-sparks-relief-for-battered-ai-trade-5046322",
+   "title": "[분석] 젠슨 황의 깜짝 엔비디아 복귀, 흔들리던 AI 트레이드에 안도감",
+   "time": "11/24 05:35",
+   "src": "Reuters·Investing.com"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611245431i",
+   "title": "월가, 엔비디아 목표가 최대 270달러…황 복귀 효과 [젠슨 황 CEO 복귀]",
+   "time": "11/24 04:08",
+   "src": "한국경제"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://lufkindailynews.com/news_reuters/business/wall-street-roars-back-as-nvidia-reinstates-jensen-huang-as-ceo/article_e6d9ac41-7498-5fb0-ad1e-4379284b6679.html",
+   "title": "월가, 엔비디아의 젠슨 황 CEO 복귀 결정에 급반등",
+   "time": "11/24 02:31",
+   "src": "Reuters·Lufkin Daily News"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026112350621",
+   "title": "美 Fed, 내달 금리 동결 가능성 '솔솔'",
+   "time": "11/23 17:54",
+   "src": "한국경제"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611234527i",
+   "title": "코스피 하단 전망 3900까지 등장…증권사들도 바닥 찾기 '패닉'",
+   "time": "11/23 16:40",
+   "src": "한국경제"
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611234559i",
+   "title": "[마감시황] 4700선 사수한 코스피…美 AI 쇼크에 데이터센터株 급락",
+   "time": "11/23 16:12",
+   "src": "한국경제"
+  },
+  {
+   "id": "a07",
+   "cat": "시장",
+   "url": "https://finance.yahoo.com/economy/articles/south-koreas-finance-minister-sees-024346169.html",
+   "title": "한국, 코스피 5% 급락 후 증시 안정화 의지 밝혀",
+   "time": "11/23 12:17",
+   "src": "Reuters·Yahoo Finance"
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202611234729i",
+   "title": "전체 시총의 0.3% 불과...'증안펀드 투입, 증시 부양 효과 제한적'",
+   "time": "11/23 16:44",
+   "src": "한국경제"
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202611234320i",
+   "title": "박종복 前 SC제일은행장, 은행연합회 차기 회장으로 내정",
+   "time": "11/23 16:01",
+   "src": "한국경제"
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112344646",
+   "title": "금융위, 상장사 자사주 1일 취득한도 3개월간 확대한다",
+   "time": "11/23 15:08",
+   "src": "한국경제"
+  },
+  {
+   "id": "a11",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112335687",
+   "title": "[속보] 삼성증권도 해킹 피해…8000여명 개인정보 유출",
+   "time": "11/23 10:15",
+   "src": "한국경제"
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112454021",
+   "title": "젠슨 황 돌아오자 분위기 달라졌다…SK하닉 美서 20% '반전'",
+   "time": "11/24 01:10",
+   "src": "한국경제"
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112350571",
+   "title": "HBM 시장 더 커진다면서…삼전닉스 목표가 내린 골드만",
+   "time": "11/23 17:56",
+   "src": "한국경제"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112349541",
+   "title": "신제품 앞세운 국산 AI칩, 글로벌 시장 도전장",
+   "time": "11/23 17:23",
+   "src": "한국경제"
+  },
+  {
+   "id": "a15",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202611234584i",
+   "title": "'춤만 추는' 휴머노이드…상용화 지연에 로봇株 주가 1년 전으로 회귀",
+   "time": "11/23 16:27",
+   "src": "한국경제"
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112454041",
+   "title": "젠슨 황, 엔비디아 CEO 전격 복귀…이사회 만장일치 결정",
+   "time": "11/24 01:14",
+   "src": "한국경제"
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112333461",
+   "title": "한국투자금융, 스타트업에 최대 5억원 투자…일본 VC와 양국 시장 진출 협력",
+   "time": "11/23 16:02",
+   "src": "한국경제"
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112341816",
+   "title": "'12만원에 사 달라' 주식농부 2심도 패소…조광피혁에 배상",
+   "time": "11/23 15:33",
+   "src": "한국경제"
+  },
+  {
+   "id": "a19",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202611234193i",
+   "title": "하나에어로다이내믹스, KAI 인니 훈련기 수명연장 사업 수주",
+   "time": "11/23 13:57",
+   "src": "한국경제"
+  }
+ ]
+}

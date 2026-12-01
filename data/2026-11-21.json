@@ -1,0 +1,152 @@
+{
+ "date": "2026-11-21",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "11월 21일 토요일, 주말에 읽어볼 만한 이슈",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.euronews.com/2026/11/20/trump-accuses-iran-of-dishonesty-while-defending-putin-ties",
+   "title": "트럼프, 푸틴과의 관계 옹호하고 이란은 불성실하다고 비판",
+   "time": "11/21 03:55",
+   "src": "Euronews"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/202611211034i",
+   "title": "미중러 회담 트럼프 \"3대 핵보유국 책임 논의했다\" [이상은의 워싱턴나우]",
+   "time": "11/21 03:29",
+   "src": "한국경제"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.houstonpublicmedia.org/npr/2026/11/20/nx-s1-6047594/trump-to-hold-press-conference-after-meeting-with-xi-and-putin/",
+   "title": "트럼프, 시진핑·푸틴과의 회담 성과 내세웠지만 구체적 결과는 미미",
+   "time": "11/21 00:00",
+   "src": "NPR·휴스턴퍼블릭미디어"
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.al-monitor.com/originals/2026/11/trump-eyes-2027-see-what-happens-iran",
+   "title": "트럼프 \"이란 결정 서두를 것 없다\"…내년을 바라본다",
+   "time": "11/20 06:35",
+   "src": "Al-Monitor"
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/2026/11/19/european-leaders-unite-in-berlin-to-reaffirm-support-for-ukraine",
+   "title": "쿠슈너 \"러시아, 우크라이나에 대한 나토식 안전보장에 무난한 반응\"",
+   "time": "11/20 04:40",
+   "src": "Al Jazeera"
+  },
+  {
+   "id": "b06",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/2026/11/19/putin-pitches-arctic-route-calls-for-investment-will-it-work",
+   "title": "푸틴, 북극 항로 띄우며 투자 호소…통할까",
+   "time": "11/20 00:16",
+   "src": "Al Jazeera"
+  },
+  {
+   "id": "b07",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/19/iran-war-live-saudi-led-coalition-strikes-yemen-ships-on-fire-in-hormuz",
+   "title": "이란 전쟁 속보: 후티 공격에 리야드 타워 피격, 사우디 당국 발표",
+   "time": "11/19 09:01",
+   "src": "Al Jazeera"
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202611211036i",
+   "title": "앤트로픽 상장은 '마지막 불꽃놀이'...FT의 경고 [월가 업&다운]",
+   "time": "11/21 02:25",
+   "src": "한국경제"
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://fortune.com/2026/11/20/ai-stocks-selloff-anthropic-record-ipo-wall-street-split-top/",
+   "title": "앤트로픽 사상 최대 IPO 이후 AI주 급락…월가는 '고점인가' 놓고 의견 갈려",
+   "time": "11/21 00:19",
+   "src": "Fortune"
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026112007151",
+   "title": "구리 물량 다 빨아들이는 美…재고 바닥난 中선 가격 급등",
+   "time": "11/20 18:25",
+   "src": "한국경제"
+  },
+  {
+   "id": "b11",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202611208957i",
+   "title": "호르무즈 우회에 2400억달러…IEA \"전쟁 이전 복귀 어려워\"",
+   "time": "11/20 08:14",
+   "src": "한국경제"
+  },
+  {
+   "id": "b12",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202611209364i",
+   "title": "앤트로픽 주주가 되신 걸 축하합니다 [이번주 WSJ]",
+   "time": "11/20 09:56",
+   "src": "한국경제"
+  },
+  {
+   "id": "b13",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202611209337i",
+   "title": "트럼프, 반미 축의 두 정상과 만나다 [이번주 WSJ]",
+   "time": "11/20 09:47",
+   "src": "한국경제"
+  },
+  {
+   "id": "b14",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026111982931",
+   "title": "[천자칼럼] 한한령 10년",
+   "time": "11/19 17:51",
+   "src": "한국경제"
+  },
+  {
+   "id": "b15",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026111982891",
+   "title": "수출 1조달러 '쾌거' … 안주 말고 포스트 반도체 키울 때",
+   "time": "11/19 17:49",
+   "src": "한국경제"
+  },
+  {
+   "id": "b16",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/2026112004446",
+   "title": "\"월요일엔 또 무슨 악몽이\"…삼전닉스 개미들 멘탈도 '바닥' [분석+]",
+   "time": "11/20 22:00",
+   "src": "한국경제"
+  },
+  {
+   "id": "b17",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202611198067i",
+   "title": "[2027 대전망] 무너진 오천피…\"내가 산 가격 잊어라\" 2조 큰손의 조언",
+   "time": "11/20 18:33",
+   "src": "한국경제"
+  },
+  {
+   "id": "b18",
+   "cat": "전망",
+   "url": "https://www.ajunews.com/view/20261120164429410",
+   "title": "[주간증시전망] 실적은 견조한데…코스피 5000선 회복할까, 美 물가·수급 주목",
+   "time": "11/20 16:44",
+   "src": "아주경제"
+  }
+ ]
+}

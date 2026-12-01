@@ -1,0 +1,168 @@
+{
+ "date": "2026-11-25",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "11월 25일 수요일, 좋은 아침입니다",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://whbl.com/2026/11/24/trump-administration-set-to-unveil-new-tariffs-after-probe-on-excess-factory-capacity-sources-say/",
+   "title": "트럼프 행정부, 과잉설비 조사 후 신규 관세 발표 예정…16개 교역국 대상",
+   "time": "11/25 01:19",
+   "src": "Reuters·WHBL"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611258060i",
+   "title": "뉴욕증시, 걱정의 벽을 타고 오를까 vs 희망의 비탈길로 내려올까[박신영의 개장전 요것만]",
+   "time": "11/25 00:31",
+   "src": "한국경제"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.local10.com/news/2026/11/24/wall-streets-sugar-high-quickly-disappears-as-nvidia-and-other-ai-stocks-tumble-again/",
+   "title": "엔비디아 등 AI주 하락에도 월가 나머지는 美 경제 자신감에 상승",
+   "time": "11/25 00:19",
+   "src": "AP·Local 10"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.kiro7.com/news/world/iran-insists-no/P24ZCW2W7I745GZC67TAPOXQYE/",
+   "title": "이란 \"7개 조건 충족 전엔 美와 협상 없다\"…호르무즈서 유조선 3척 불타",
+   "time": "11/24 19:34",
+   "src": "AP·KIRO 7"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026112476571",
+   "title": "국제 유가, 80달러대까지 하락…내년 상반기 70달러대 전망도",
+   "time": "11/24 17:30",
+   "src": "한국경제"
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.fnnews.com/news/202611241533204053",
+   "title": "[속보] 코스피, 297.49p(6.32%) 오른 5006.03 마감",
+   "time": "11/24 15:33",
+   "src": "파이낸셜뉴스"
+  },
+  {
+   "id": "a07",
+   "cat": "시장",
+   "url": "https://www.ksat.com/business/2026/11/24/asian-stocks-rally-after-wall-street-rebound-as-jensen-huang-returns-as-nvidias-ceo/",
+   "title": "월가 반등·젠슨 황 엔비디아 CEO 복귀에 아시아 증시 상승",
+   "time": "11/24 12:31",
+   "src": "AP·KSAT"
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112476871",
+   "title": "자사주 올해 팔면 과세, 내년 비과세…형평성 논란",
+   "time": "11/24 18:08",
+   "src": "한국경제"
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112477271",
+   "title": "국내서 '코인 발행' 길 열려…가상자산 전문 IB·운용사도 나온다",
+   "time": "11/24 17:42",
+   "src": "한국경제"
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112477561",
+   "title": "디지털자산 거래소 지분…은행, 34%까지 보유 가능",
+   "time": "11/24 17:39",
+   "src": "한국경제"
+  },
+  {
+   "id": "a11",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026112476381",
+   "title": "[단독] OK·웰컴 이어 하나도 해킹 피해…두 달 새 저축銀 5곳 5만건 유출",
+   "time": "11/24 17:19",
+   "src": "한국경제"
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026112476951",
+   "title": "한숨 돌린 K반도체…HBM 공급처 다변화할 듯",
+   "time": "11/24 18:00",
+   "src": "한국경제"
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202611247040i",
+   "title": "비만약 '에페' 2주 만에 100억어치 완판…가격 경쟁력 통했다",
+   "time": "11/24 14:47",
+   "src": "한국경제"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202611246769i",
+   "title": "\"인간 일자리 뺏는다더니\"…中 자동차 공장서 로봇 퇴짜 맞은 이유",
+   "time": "11/24 14:46",
+   "src": "한국경제"
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.fnnews.com/news/202611241810024588",
+   "title": "'중소형 증권사 M&A' 대전 재점화…다올투자證 경영권 매각 수면 위로 [fn마켓워치]",
+   "time": "11/24 18:15",
+   "src": "파이낸셜뉴스"
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026112477281",
+   "title": "네이버·두나무 결합, 지분구조 손질 불가피",
+   "time": "11/24 17:56",
+   "src": "한국경제"
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202611247433i",
+   "title": "[단독] 현대차그룹, 26일 사장단 인사… 현대차·기아 대표 유임키로",
+   "time": "11/24 17:10",
+   "src": "한국경제"
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202611247468i",
+   "title": "[단독] '빈 살만 금고지기' 루마이얀 사우디 국부펀드 총재 한국 찾는다",
+   "time": "11/24 17:04",
+   "src": "한국경제"
+  },
+  {
+   "id": "a19",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/2026112476301",
+   "title": "위성 쏘아올린 우주기업…이젠 AI 데이터로 승부",
+   "time": "11/24 17:25",
+   "src": "한국경제"
+  },
+  {
+   "id": "a20",
+   "cat": "우주항공",
+   "url": "https://biz.heraldcorp.com/article/10947797",
+   "title": "“2030년대 우주로켓 연 20회 발사”…韓, 우주수송 능력 확보 나선다",
+   "time": "11/24 17:00",
+   "src": "헤럴드경제"
+  }
+ ]
+}

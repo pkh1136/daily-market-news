@@ -1,0 +1,168 @@
+{
+ "date": "2026-11-20",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "11월 20일 금요일, 좋은 아침입니다",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://247wallst.com/investing/2026/11/19/stock-market-today-anthropic-ipo-revives-the-ai-trade-but-fear-is-growing/",
+   "title": "오늘의 증시: 앤트로픽 IPO가 AI 트레이드를 되살렸지만 불안도 커진다",
+   "time": "11/19 23:06",
+   "src": "24/7 Wall St."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202611198661i",
+   "title": "앤트로픽 상장·텍사스 규제 완화…AI 반도체주, 시간외거래 동반 상승  [앤트로픽 상장]",
+   "time": "11/19 22:56",
+   "src": "한국경제"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026111978236",
+   "title": "앤트로픽 드디어 나스닥 데뷔…외인 K증시 돌아올까 [분석+]",
+   "time": "11/19 22:00",
+   "src": "한국경제"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026111980426",
+   "title": "코스피, 5000선 붕괴 딛고 상승 전환…반도체 반등에 5137 마감",
+   "time": "11/19 17:06",
+   "src": "한국경제"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.foxnews.com/live-news/trump-to-meet-xi-in-shenzhen-ahead-of-high-stakes-trilateral-talks-with-putin",
+   "title": "트럼프, 선전에서 시진핑과 회담…푸틴과의 3자 정상회담 앞두고 (실시간)",
+   "time": "11/19 12:14",
+   "src": "Fox News"
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/19/wall-street-ends-mixed-after-nvidia-earnings-fed-minutes",
+   "title": "월가 혼조 마감…엔비디아 실적·연준 의사록 저울질",
+   "time": "11/19 09:11",
+   "src": "Reuters·The Star"
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026111981691",
+   "title": "어닝쇼크 한국금융지주 \"저가매수\" vs \"신중론\"",
+   "time": "11/19 18:07",
+   "src": "한국경제"
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026111983426",
+   "title": "KB증권, 지역관광 AI 펀드에 20억 출자",
+   "time": "11/19 17:57",
+   "src": "한국경제"
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026111982181",
+   "title": "레버리지 ETF 14개 출격…서학개미 투자법은",
+   "time": "11/19 17:52",
+   "src": "한국경제"
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026111970376",
+   "title": "[단독] K증시 흔든 '초단타 알고리즘 계좌'…그물망 촘촘히 짠다",
+   "time": "11/19 17:10",
+   "src": "한국경제"
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202611196634i",
+   "title": "알테오젠 '키트루다SC' 우려 완화…MSD, 할로자임 美 특허심판 전승",
+   "time": "11/19 10:26",
+   "src": "한국경제"
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202611196629i",
+   "title": "삼성전자 'AI 거품 우려 과도…네오클라우드, 전체 비중 8% 그쳐'",
+   "time": "11/19 10:13",
+   "src": "한국경제"
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202611196635i",
+   "title": "트럼프·시진핑은 포옹하는데…中 로봇 기술자 줄줄이 美 비자 퇴짜 [차이나 워치]",
+   "time": "11/19 10:05",
+   "src": "한국경제"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202611184993i",
+   "title": "1t 드는 로봇…HD현대로보틱스, 국내 최초 '초대형 로봇' 공급",
+   "time": "11/19 09:05",
+   "src": "한국경제"
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.foxbusiness.com/markets/anthropic-begins-trading-nasdaq-record-breaking-ipo",
+   "title": "앤트로픽, 나스닥서 거래 시작…역대 최대 IPO",
+   "time": "11/20 01:52",
+   "src": "Fox Business"
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202611198608i",
+   "title": "'클로드' 만든 앤트로픽, 공모가 83달러…143조원 '역대급' IPO",
+   "time": "11/19 21:41",
+   "src": "한국경제"
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026111981661",
+   "title": "유캐스트, 3년 10개월 만에 공모주 청약 미달",
+   "time": "11/19 18:05",
+   "src": "한국경제"
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026111982111",
+   "title": "[취재수첩] 경쟁입찰 함정 빠진 KDB생명 매각",
+   "time": "11/19 17:53",
+   "src": "한국경제"
+  },
+  {
+   "id": "a19",
+   "cat": "기업·IB",
+   "url": "https://www.ajunews.com/view/20261119164414918",
+   "title": "연말 IPO 쏠림에 묶이는 청약 증거금…'상장 중단' 中과 엇갈린 韓 수급",
+   "time": "11/19 17:16",
+   "src": "아주경제"
+  },
+  {
+   "id": "a20",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202611173093i",
+   "title": "누리호 다음은 위성 데이터…우주기업이 돈 버는 법은 [정지은의 테크킥]",
+   "time": "11/19 08:00",
+   "src": "한국경제"
+  }
+ ]
+}

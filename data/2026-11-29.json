@@ -1,0 +1,160 @@
+{
+ "date": "2026-11-29",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "11월 29일 일요일, 주말에 읽어볼 만한 이슈",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.wsls.com/news/world/2026/11/28/at-least-9-reported-killed-across-ukraine-as-russia-downs-near-record-number-of-drones/",
+   "title": "러시아 드론 공습으로 우크라이나서 최소 9명 사망…러, 우크라 드론 1200대 격추 주장",
+   "time": "11/28 22:00",
+   "src": "AP·WSLS"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+   "title": "사우디·파키스탄·튀르키예 방위협력 강화…미국의 이란 봉쇄로 해상 긴장 고조",
+   "time": "11/28",
+   "src": "Gulf News"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+   "title": "이란 전쟁 라이브: 하메네이 고문, 이라크에 \"트럼프의 도구 되지 말라\" 경고",
+   "time": "11/28",
+   "src": "Al Jazeera"
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-28-2026",
+   "title": "사우디 주도 연합, 리야드 겨냥한 후티 순항미사일 요격",
+   "time": "11/28 12:28",
+   "src": "Khaleej Times"
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026112857907",
+   "title": "\"트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박\"",
+   "time": "11/28 07:33",
+   "src": "한국경제"
+  },
+  {
+   "id": "b06",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/202611274730i",
+   "title": "이스라엘 야권, 네타냐후 교체 속도…야당 2곳과 연정 합의",
+   "time": "11/27 14:21",
+   "src": "한국경제"
+  },
+  {
+   "id": "b07",
+   "cat": "글로벌경제",
+   "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/",
+   "title": "브렌트유, 11월 첫 주간 상승…중동 공격에 공급 우려 확산",
+   "time": "11/28 13:37",
+   "src": "The National"
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202611262188i",
+   "title": "'안전자산' 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
+   "time": "11/28 13:00",
+   "src": "한국경제"
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026112755087",
+   "title": "이란 전쟁에 기름값 치솟더니…유럽 항공사들 줄줄이 문 닫는다",
+   "time": "11/27 18:54",
+   "src": "한국경제"
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026112753511",
+   "title": "새 ECB 수장 데코스, 유럽 물가 잡나",
+   "time": "11/27 17:29",
+   "src": "한국경제"
+  },
+  {
+   "id": "b11",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202611274543i",
+   "title": "중국이 쓰던 GPU, 미국에 쏟아진다…젠슨 황 스캔들의 나비효과 [김인엽의 AI프런티어]",
+   "time": "11/28 10:00",
+   "src": "한국경제"
+  },
+  {
+   "id": "b12",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202611263467i",
+   "title": "\"코딩은 클로드, 일상 업무는 딥시크\"…美 기업들의 반전 [차이나 워치]",
+   "time": "11/28 09:34",
+   "src": "한국경제"
+  },
+  {
+   "id": "b13",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026112750696",
+   "title": "삼성전자 출신 임원도 경고…韓 반도체 웃고 있을 때 아니다 [강경주의 테크X]",
+   "time": "11/28 09:30",
+   "src": "한국경제"
+  },
+  {
+   "id": "b14",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202611285731i",
+   "title": "2018년 말보다 더 나쁘다?...안심하기 힘든 월가의 낙관[월가 백브리핑]",
+   "time": "11/28 06:02",
+   "src": "한국경제"
+  },
+  {
+   "id": "b15",
+   "cat": "전망",
+   "url": "https://premarketdaily.com/2026/11/28/sp-500-posts-best-week-since-april-as-fed-rate-hike-looms/",
+   "title": "S&P 500, 4월 이후 최고 주간 성과…연준 금리 인상 임박",
+   "time": "11/28 23:05",
+   "src": "Premarket Daily"
+  },
+  {
+   "id": "b16",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/2026112862667",
+   "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
+   "time": "11/28 21:51",
+   "src": "한국경제"
+  },
+  {
+   "id": "b17",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202611285802i",
+   "title": "\"촉매 없었던 반등, 기술주 할인 쇼핑?…진짜 승부는 다음 주 [김현석의 월스트리트나우]\"",
+   "time": "11/28 08:19",
+   "src": "한국경제"
+  },
+  {
+   "id": "b18",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/2026112857987",
+   "title": "\"삼성전자 4만원까지 떨어질 수도\"…전문가 전망 나왔다",
+   "time": "11/28 07:49",
+   "src": "한국경제"
+  },
+  {
+   "id": "b19",
+   "cat": "우주항공",
+   "url": "https://fool.com/investing/2026/11/28/fantastic-news-for-spacex-stock-investors",
+   "title": "FCC, 스페이스X의 최대 100만 기 궤도 AI 데이터센터 위성 계획 승인",
+   "time": "11/29 01:01",
+   "src": "Motley Fool"
+  }
+ ]
+}
