@@ -3,6 +3,7 @@
  "edition": "A",
  "label": "DAILY MARKET NEWS",
  "title": "11월 19일 목요일, 좋은 아침입니다",
+ "theme": "엔비디아 실적에도 흔들린 월가, 코스피는 5000선 탈환",
  "items": [
   {
    "id": "a01",
@@ -10,7 +11,8 @@
    "url": "https://ca.finance.yahoo.com/news/asian-markets-mostly-decline-wall-035255840.html",
    "title": "월가 지그재그…엔비디아 등 AI주 계속 출렁",
    "time": "11/19 05:11",
-   "src": "AP·Yahoo Finance"
+   "src": "AP·Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/93e5fcf3e0f74b6c51370b6dd13fc80cae6d70c195137c62116f3a31097be0e7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcp_finance_889%2Fe007354c122527505c3d64f899a840a6.jpg"
   },
   {
    "id": "a02",
@@ -18,7 +20,8 @@
    "url": "https://ca.finance.yahoo.com/news/fed-minutes-higher-interest-rates-191215222.html",
    "title": "연준 의사록: 인플레 우려 커지며 12월 금리 인상 필요",
    "time": "11/19 04:32",
-   "src": "AP·Yahoo Finance"
+   "src": "AP·Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/271085bcdd3ba4f7435b52d2e16c8c1ac5dbea28222fbd26d4ccb9a1537caaf7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcp_finance_889%2Fe63c3ef2b7d2033aab74ed89b6e3b38d.jpg"
   },
   {
    "id": "a03",
@@ -26,7 +29,8 @@
    "url": "https://finance.yahoo.com/news/chinas-xi-calls-free-open-032339112.html",
    "title": "시진핑·푸틴, 트럼프 중국 도착 속 서방의 '보호무역'·제재 비판",
    "time": "11/19 02:25",
-   "src": "Reuters·Yahoo Finance"
+   "src": "Reuters·Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/62f77465c5807c260da97b1d72a75df93d698b7c0f5890071de8d856fe33a2a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F68bed6a1e8c3de5586b6a91266b47168.jpg"
   },
   {
    "id": "a04",
@@ -34,7 +38,8 @@
    "url": "https://www.hankyung.com/article/202611195949i",
    "title": "엔비디아 어닝서프라이즈에도 여전히 불안한 시장 [박신영의 개장전 요것만]",
    "time": "11/19 00:17",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46471777.1.jpg"
   },
   {
    "id": "a05",
@@ -42,7 +47,8 @@
    "url": "https://spectrumlocalnews.com/tx/austin/international/2026/11/18/u-s--iran-war-gulf-attacks-kuwait-bahrain",
    "title": "이란, 쿠웨이트 美공군기지·바레인 시설 겨냥…걸프 공격 확대",
    "time": "11/18 22:44",
-   "src": "AP·Spectrum News"
+   "src": "AP·Spectrum News",
+   "img": "https://s7d2.scene7.com/is/image/TWCNews/iran_AP_26318617092767_NAT_1118"
   },
   {
    "id": "a06",
@@ -50,7 +56,8 @@
    "url": "https://www.hankyung.com/article/2026111856061",
    "title": "1년 만에 최저 찍은 국제 금값 [한경 프리미엄9 TODAY]",
    "time": "11/18 18:04",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46471289.1.jpg"
   },
   {
    "id": "a07",
@@ -58,7 +65,8 @@
    "url": "https://www.hankyung.com/article/202611185077i",
    "title": "[마감시황]코스피 5000선 탈환…반도체·로봇주 강세, 바이오 대형주 약세",
    "time": "11/18 15:45",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46467897.1.jpg"
   },
   {
    "id": "a08",
@@ -66,7 +74,8 @@
    "url": "https://www.hankyung.com/article/2026111855931",
    "title": "상장사 배당 빗장 풀린다…年4회 아닌 月배당도 가능",
    "time": "11/18 18:19",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a09",
@@ -74,7 +83,8 @@
    "url": "https://www.hankyung.com/article/2026111855101",
    "title": "비용 낮춘 '신한 라이트' 판매액 5000억 돌파",
    "time": "11/18 17:34",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a10",
@@ -82,7 +92,8 @@
    "url": "https://www.hankyung.com/article/2026111854421",
    "title": "미래에셋증권, AI가 시황 파악해 투자결정 도와",
    "time": "11/18 17:29",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a11",
@@ -90,7 +101,8 @@
    "url": "https://www.hankyung.com/article/202611185357i",
    "title": "\"달러 파킹 수요 늘어난다\"…KODEX 미국머니마켓액티브, 순자산 1조원 돌파",
    "time": "11/18 17:11",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46468898.1.jpg"
   },
   {
    "id": "a12",
@@ -98,7 +110,8 @@
    "url": "https://www.hankyung.com/article/2026111855091",
    "title": "코리아써키트, 기판 수주 잭팟…한달 새 주가 43% '뜀박질'",
    "time": "11/18 18:22",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46470032.1.jpg"
   },
   {
    "id": "a13",
@@ -106,7 +119,8 @@
    "url": "https://www.hankyung.com/article/2026111855701",
    "title": "\"AI 수요 재확인\"…삼전닉스 웃었다",
    "time": "11/18 18:12",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a14",
@@ -114,7 +128,8 @@
    "url": "https://www.hankyung.com/article/202611185064i",
    "title": "아틀라스 이어 또 CES 주인공?…급등한 로봇주, 더 오를까",
    "time": "11/18 16:43",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/99.44947854.1.jpg"
   },
   {
    "id": "a15",
@@ -122,7 +137,8 @@
    "url": "https://www.hankyung.com/article/202611183243i",
    "title": "'젠슨 황 사임 충격' 엔비디아 3분기 '깜짝 실적'…매출 1158억달러",
    "time": "11/18 06:26",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZA.46417791.1.jpg"
   },
   {
    "id": "a16",
@@ -130,7 +146,8 @@
    "url": "https://www.hankyung.com/article/2026111854291",
    "title": "한투, KDB 대신 카디프생명 인수 추진",
    "time": "11/18 17:19",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46470055.1.jpg"
   },
   {
    "id": "a17",
@@ -138,7 +155,8 @@
    "url": "https://www.hankyung.com/article/202611184888i",
    "title": "'메가커피' 보라티알, '갈아만든 배' 제조사 해태htb 품는다",
    "time": "11/18 14:58",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46464408.1.jpg"
   },
   {
    "id": "a18",
@@ -146,7 +164,8 @@
    "url": "https://www.hankyung.com/article/2026111836187",
    "title": "[속보] 산업은행, 한국투자금융지주와 KDB생명 매각협상 결렬",
    "time": "11/18 09:02",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZK.45443318.1.jpg"
   },
   {
    "id": "a19",
@@ -154,7 +173,8 @@
    "url": "https://www.hankyung.com/article/202611183556i",
    "title": "도이체방크 6억달러 의심거래 파문…주가 6% 급락",
    "time": "11/18 08:47",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46461565.1.jpg"
   },
   {
    "id": "a20",
@@ -162,7 +182,8 @@
    "url": "https://www.g-enews.com/article/Industry/2026/11/202611181813546425ea14faf6f5_1",
    "title": "한화에어로, 독자 발사체 개발해 위성 발사까지…2028년 첫 발사 목표",
    "time": "11/18 18:29",
-   "src": "글로벌이코노믹"
+   "src": "글로벌이코노믹",
+   "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026111818162402859ea14faf6f5175197343.jpg"
   }
  ]
 }

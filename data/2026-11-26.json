@@ -3,6 +3,7 @@
  "edition": "A",
  "label": "DAILY MARKET NEWS",
  "title": "11월 26일 목요일, 좋은 아침입니다",
+ "theme": "美 관세 우려에 코스피 다시 급락",
  "items": [
   {
    "id": "a01",
@@ -10,7 +11,8 @@
    "url": "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070",
    "title": "뉴욕증시 혼조…급락분 만회했지만 엔비디아는 6% 하락",
    "time": "11/26 03:49",
-   "src": "ABC News"
+   "src": "ABC News",
+   "img": "https://i.abcnewsfe.com/a/9d32aac7-a2d0-47a6-806a-3cffa9910a1d/nyse-1-rt-gmh-261125_1795619229400_hpMain_16x9.jpg?w=1600"
   },
   {
    "id": "a02",
@@ -18,7 +20,8 @@
    "url": "https://www.rte.ie/news/business/2026/1125/1600623-world-oil-prices/",
    "title": "후티 반군 \"사우디 정유시설 공격\" 주장에 국제유가 1% 넘게 상승",
    "time": "11/25 21:54",
-   "src": "Reuters·RTÉ"
+   "src": "Reuters·RTÉ",
+   "img": "https://www.rte.ie/images/0014310a-1600.jpg"
   },
   {
    "id": "a03",
@@ -26,7 +29,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slide-over-2-100822079.html",
    "title": "美 신규 관세 우려에 나스닥 선물 2% 넘게 하락…물가지표 주목",
    "time": "11/25 19:08",
-   "src": "Reuters·Yahoo Finance"
+   "src": "Reuters·Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/d26c02b940f190fd28942db8100aeb0bf1eb7da4e8ee0efc4d29cc235fd35464/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F6a340928119bc863e5503b9725f694fa.jpg_up.jpg"
   },
   {
    "id": "a04",
@@ -34,7 +38,8 @@
    "url": "https://www.hankyung.com/article/2026112502471",
    "title": "10월 가계대출 금리 연 5% 돌파…주담대는 14년7개월 만에 최고",
    "time": "11/25 17:45",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46545146.1.jpg"
   },
   {
    "id": "a05",
@@ -42,7 +47,8 @@
    "url": "https://www.hankyung.com/article/202611259727i",
    "title": "AI 투자 1.5조달러의 착시…돈만큼 늘지 않는 연산능력 [김주완의 글로벌머니 X파일]",
    "time": "11/25 17:00",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46541559.1.jpg"
   },
   {
    "id": "a06",
@@ -50,7 +56,8 @@
    "url": "https://view.asiae.co.kr/article/2026112515344210505",
    "title": "코스피, 308.52P 내린 4697.51 마감(6.16%↓)",
    "time": "11/25 15:34",
-   "src": "아시아경제"
+   "src": "아시아경제",
+   "img": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news_2026.png"
   },
   {
    "id": "a07",
@@ -58,7 +65,8 @@
    "url": "https://www.wsls.com/news/politics/2026/11/25/us-ready-to-slap-tariffs-on-china-eu-and-others-over-subsidized-production-ap-sources-say/",
    "title": "美, 과잉생산 보조금 문제로 中·EU 등에 관세 부과 채비…AP 취재원",
    "time": "11/25 09:52",
-   "src": "AP·WSLS"
+   "src": "AP·WSLS",
+   "img": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/WCKS5TMRDNABJAM5EYX2PNVKOM.jpg?api_key=wsls_8c3a4bc35af7684e"
   },
   {
    "id": "a08",
@@ -66,7 +74,8 @@
    "url": "https://www.hankyung.com/article/2026112503211",
    "title": "[단독] 가상자산 영토확장 노린다…금융사 절반 \"거래소 지분 인수할 것\"",
    "time": "11/25 17:59",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46545189.1.jpg"
   },
   {
    "id": "a09",
@@ -74,7 +83,8 @@
    "url": "https://www.hankyung.com/article/2026112502491",
    "title": "서울 구금고 지각변동…국민銀, 11곳 맡아 첫 1위로",
    "time": "11/25 17:44",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46545147.1.jpg"
   },
   {
    "id": "a10",
@@ -82,7 +92,8 @@
    "url": "https://www.hankyung.com/article/2026112502501",
    "title": "생보사 실적 악화에…보험사 올 순익 9000억 줄어",
    "time": "11/25 17:43",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a11",
@@ -90,7 +101,8 @@
    "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
    "title": "2조 달러 반도체 랠리 지워진다…역사가 말해주는 다음 국면은",
    "time": "11/25 23:53",
-   "src": "Yahoo Finance"
+   "src": "Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/354b35c568659a62f797ea3a57e5623195670daa1181c205abde3c9309d62ee3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F4f227f33-2d67-421a-8dd0-0fb2e363e579"
   },
   {
    "id": "a12",
@@ -98,7 +110,8 @@
    "url": "https://www.hankyung.com/article/2026112502371",
    "title": "에쓰오일, 9조 들인 초대형 석화단지 완공",
    "time": "11/25 17:43",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46545171.1.jpg"
   },
   {
    "id": "a13",
@@ -106,7 +119,8 @@
    "url": "https://www.hankyung.com/article/2026112502281",
    "title": "불붙은 한·일 로봇 경쟁…\"휴머노이드 실전 배치 속도전\"",
    "time": "11/25 17:41",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46545177.1.jpg"
   },
   {
    "id": "a14",
@@ -114,7 +128,8 @@
    "url": "https://www.fnnews.com/news/202611242138446923",
    "title": "삼성 휴머노이드 '한 손에 모터 20개'…로봇손 밸류체인 뜬다",
    "time": "11/25 08:28",
-   "src": "파이낸셜뉴스"
+   "src": "파이낸셜뉴스",
+   "img": "https://image.fnnews.com/resource/media/image/2026/11/24/202611242144189662_e.jpeg"
   },
   {
    "id": "a15",
@@ -122,7 +137,8 @@
    "url": "https://www.hankyung.com/article/2026112502291",
    "title": "삼성디스플레이, 3000억 투자…'ams오스람' 최대주주 된다",
    "time": "11/25 17:40",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a16",
@@ -130,7 +146,8 @@
    "url": "https://www.hankyung.com/article/2026112476371",
    "title": "[단독] 다올證 인수전, DB·유진·LF 참전하나",
    "time": "11/24 17:50",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46532686.1.jpg"
   },
   {
    "id": "a17",
@@ -138,7 +155,8 @@
    "url": "https://www.hankyung.com/article/2026112477551",
    "title": "[단독] 'IB 특화' 다올투자증권 경영권 판다",
    "time": "11/24 17:48",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a18",
@@ -146,7 +164,8 @@
    "url": "https://www.hankyung.com/article/2026112503141",
    "title": "외국인 태운 우주선 쏜 中…美와 스페이스 패권전쟁",
    "time": "11/25 17:56",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46545343.1.jpg"
   }
  ]
 }

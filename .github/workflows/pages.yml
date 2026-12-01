@@ -19,6 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Fill article images for recent issues (og:image URLs only, not committed)
+        run: python3 tools/fill_images.py --write --recent 3
+        continue-on-error: true
       - name: Build site (validates data/*.json; fails on bad data)
         run: python3 build.py
       - uses: actions/upload-pages-artifact@v5

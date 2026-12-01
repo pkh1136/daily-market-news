@@ -3,6 +3,7 @@
  "edition": "A",
  "label": "DAILY MARKET NEWS",
  "title": "11월 23일 월요일, 좋은 아침입니다",
+ "theme": "나스닥 급락 충격, 증안펀드 투입 채비",
  "items": [
   {
    "id": "a01",
@@ -10,7 +11,8 @@
    "url": "https://www.foxnews.com/live-news/ai-news-markets-correction-11-22-26",
    "title": "기술주 매도세, 엔비디아·앤트로픽·나스닥 강타",
    "time": "11/22 21:50",
-   "src": "Fox News"
+   "src": "Fox News",
+   "img": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/11/3e43e2c6b449a343db307aecba1d9e79.jpg"
   },
   {
    "id": "a02",
@@ -18,7 +20,8 @@
    "url": "https://www.hankyung.com/article/202611222641i",
    "title": "'검은 월요일' 공포 덮치자…18년 만에 '증안펀드' 투입 준비",
    "time": "11/22 20:44",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZN.46508859.1.jpg"
   },
   {
    "id": "a03",
@@ -26,7 +29,8 @@
    "url": "https://journalarta.com/en/2026/11/22/nasdaq-falls-ai-stock-selloff-nvidia-anthropic/",
    "title": "나스닥 5.2% 급락…AI 주식 매도세 확산",
    "time": "11/22 20:03",
-   "src": "JournalArta"
+   "src": "JournalArta",
+   "img": "https://journalarta.com/wp-content/uploads/2026/11/jensen-huang-donald-trump-gedung-putih-2025-ja-discover-1200x675.jpg"
   },
   {
    "id": "a04",
@@ -34,7 +38,8 @@
    "url": "https://www.hankyung.com/article/2026112224601",
    "title": "수출 늘면 코스피도 올랐는데…'10년 공식' 흔들린 까닭",
    "time": "11/22 18:07",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZK.46481846.1.jpg"
   },
   {
    "id": "a05",
@@ -42,7 +47,8 @@
    "url": "https://www.hankyung.com/article/2026112224171",
    "title": "환율·채권…원·달러 환율, 연말 1380원대 전망",
    "time": "11/22 17:23",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZN.46401950.1.jpg"
   },
   {
    "id": "a06",
@@ -50,7 +56,8 @@
    "url": "https://www.hankyung.com/article/2026112098626",
    "title": "AI 불확실성 vs 美 블랙프라이데이 기대…코스피 변동성 장세 [주간전망]",
    "time": "11/22 08:00",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46492431.1.jpg"
   },
   {
    "id": "a07",
@@ -58,7 +65,8 @@
    "url": "https://www.hankyung.com/article/2026112225537",
    "title": "정부, 증시안정펀드 즉시 가동 위한 준비작업 착수한다",
    "time": "11/22 18:22",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZA.46508901.1.jpg"
   },
   {
    "id": "a08",
@@ -66,7 +74,8 @@
    "url": "https://www.hankyung.com/article/2026112224331",
    "title": "10년 만에 한한령 풀리나…K컬처 ETF, 수익률 질주",
    "time": "11/22 17:27",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/99.28467384.1.jpg"
   },
   {
    "id": "a09",
@@ -74,7 +83,8 @@
    "url": "https://www.hankyung.com/article/202611222010i",
    "title": "엔비디아 저가 매수했다가 '낭패'…서학개미, 보름 새 6.6조원 증발",
    "time": "11/22 15:10",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46508274.1.jpg"
   },
   {
    "id": "a10",
@@ -82,7 +92,8 @@
    "url": "https://www.hankyung.com/article/2026112115757",
    "title": "대만은 공매도 빗장 걸었는데…개미들 \"우리 당국은 뭐하나\"",
    "time": "11/21 19:57",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46502418.1.jpg"
   },
   {
    "id": "a11",
@@ -90,7 +101,8 @@
    "url": "https://www.forbes.com/sites/jimosman/2026/11/22/nvidia-stock-has-a-cockroach-problem-what-comes-next-could-be-worse/",
    "title": "엔비디아 주가의 '바퀴벌레' 문제…다음은 더 나쁠 수도",
    "time": "11/23 02:37",
-   "src": "Forbes"
+   "src": "Forbes",
+   "img": ""
   },
   {
    "id": "a12",
@@ -98,7 +110,8 @@
    "url": "https://www.hankyung.com/article/2026112225121",
    "title": "믿었던 'AI 신화' 깨지나…108조 폭탄 전망에 개미들 '패닉'",
    "time": "11/22 17:40",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZA.46498175.1.jpg"
   },
   {
    "id": "a13",
@@ -106,7 +119,8 @@
    "url": "https://www.hankyung.com/article/2026112225211",
    "title": "AI호황 떠받친 '테크노달러'가 흔들린다",
    "time": "11/22 17:38",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a14",
@@ -114,7 +128,8 @@
    "url": "https://www.hankyung.com/article/202611211619i",
    "title": "지지선 붕괴된 엔비디아…\"100달러 밑으로 갈수도\"",
    "time": "11/21 21:18",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46394694.1.jpg"
   },
   {
    "id": "a15",
@@ -122,7 +137,8 @@
    "url": "https://www.hankyung.com/article/2026112224831",
    "title": "IMM 컨소시엄, 현대LNG해운 매각 완료",
    "time": "11/22 17:58",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a16",
@@ -130,7 +146,8 @@
    "url": "https://www.hankyung.com/article/2026112224211",
    "title": "'회계사·공무원 학원' 나무아카데미·한림법학원 매물로",
    "time": "11/22 17:50",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a17",
@@ -138,7 +155,8 @@
    "url": "https://www.hankyung.com/article/202611211620i",
    "title": "\"사상 최대 IPO가 쏘아 올린 유동성 발작\"…앤트로픽 쇼크와 AI 거품론의 진실",
    "time": "11/21 21:22",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46502718.1.jpg"
   },
   {
    "id": "a18",
@@ -146,7 +164,8 @@
    "url": "https://www.hankyung.com/article/202611211583i",
    "title": "'구원투수'에서 '폭락 주범'으로…앤트로픽 시총 1090억 달러 증발에 월가 '네 탓 공방'",
    "time": "11/21 19:58",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46502411.1.jpg"
   }
  ]
 }

@@ -3,6 +3,7 @@
  "edition": "A",
  "label": "DAILY MARKET NEWS",
  "title": "11월 30일 월요일, 좋은 아침입니다",
+ "theme": "증안펀드 납입 결정, 흔들리는 증시에 대비",
  "items": [
   {
    "id": "a01",
@@ -10,7 +11,8 @@
    "url": "https://www.yahoo.com/news/articles/opec-set-keep-oil-output-145757018.html",
    "title": "OPEC+, 2027년 핵심 결정 진전 못 해…내부 균열 부각",
    "time": "11/30 04:13",
-   "src": "Reuters·Yahoo"
+   "src": "Reuters·Yahoo",
+   "img": "https://s.yimg.com/lo/mysterio/api/fceee653cd2bdc37eee6cf0fcb6ee04cacb732ce8afc800d556bb583e1088907/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F0e09b5b29286446ae492e2953f125761.jpg_up.jpg"
   },
   {
    "id": "a02",
@@ -18,7 +20,8 @@
    "url": "https://www.hankyung.com/article/2026112971911",
    "title": "흔들리는 증시…'안전자산' 달러·금으로 피신하라",
    "time": "11/29 17:43",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/99.42817616.1.jpg"
   },
   {
    "id": "a03",
@@ -26,7 +29,8 @@
    "url": "https://www.hankyung.com/article/2026112971961",
    "title": "한은, AI 확산 반영한 잠재성장률 공개",
    "time": "11/29 17:39",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46582342.1.jpg"
   },
   {
    "id": "a04",
@@ -34,7 +38,8 @@
    "url": "https://www.hankyung.com/article/2026112750256",
    "title": "젠슨 황 한마디에 또 출렁?…오천피 회복 여부 가를 '변수' [주간전망]",
    "time": "11/29 08:00",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46530692.1.jpg"
   },
   {
    "id": "a05",
@@ -42,7 +47,8 @@
    "url": "https://www.brecorder.com/news/40451211/oil-notches-first-weekly-gain-in-november-on-supply-fears?v=neqgfEZS5ail3qSyPY37Hwxt",
    "title": "국제유가, 11월 들어 첫 주간 상승…공급 우려",
    "time": "11/29 06:20",
-   "src": "Reuters·Business Recorder"
+   "src": "Reuters·Business Recorder",
+   "img": "https://i.brecorder.com/large/2025/05/682a56915bf96.gif"
   },
   {
    "id": "a06",
@@ -50,7 +56,8 @@
    "url": "https://www.hankyung.com/article/2026112974177",
    "title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
    "time": "11/29 20:43",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZK.46545110.1.jpg"
   },
   {
    "id": "a07",
@@ -58,7 +65,8 @@
    "url": "https://www.hankyung.com/article/2026112972611",
    "title": "4대 시중은행 수장, 이번주 모두 결정",
    "time": "11/29 18:09",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a08",
@@ -66,7 +74,8 @@
    "url": "https://www.hankyung.com/article/2026112971901",
    "title": "9천피때 진입한 ELS 투자자…손실 구간 진입할라 '발동동'",
    "time": "11/29 17:41",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/99.44359360.1.jpg"
   },
   {
    "id": "a09",
@@ -74,7 +83,8 @@
    "url": "https://www.hankyung.com/article/202611275103i",
    "title": "예고된 '주가누르기 방지법안'…타깃될 종목 골라보니",
    "time": "11/29 07:20",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46566442.1.png"
   },
   {
    "id": "a10",
@@ -82,7 +92,8 @@
    "url": "https://www.hankyung.com/article/2026112972661",
    "title": "반도체 호황에 더 번 돈 576조…기업 57%·정부 31%·가계 7% 돌아가",
    "time": "11/29 18:15",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46581619.1.jpg"
   },
   {
    "id": "a11",
@@ -90,7 +101,8 @@
    "url": "https://www.hankyung.com/article/2026112972591",
    "title": "삼성, CES서 손끝까지 인간 닮은 로봇 공개",
    "time": "11/29 18:10",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46581653.1.jpg"
   },
   {
    "id": "a12",
@@ -98,7 +110,8 @@
    "url": "https://www.hankyung.com/article/2026112972571",
    "title": "세계 메모리 시장 1조달러 육박…1년새 4배로 급성장",
    "time": "11/29 18:09",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a13",
@@ -106,7 +119,8 @@
    "url": "https://www.hankyung.com/article/2026112972701",
    "title": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다",
    "time": "11/29 18:21",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46581641.1.jpg"
   },
   {
    "id": "a14",
@@ -114,7 +128,8 @@
    "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
    "title": "엔비디아 CEO, 中 스파이 의혹 관련 의회 증언 나선다",
    "time": "11/29 06:07",
-   "src": "Spectrum News"
+   "src": "Spectrum News",
+   "img": "https://s7d2.scene7.com/is/image/TWCNews/Jensen_Huang_Stand_with_Jensen_letter"
   },
   {
    "id": "a15",
@@ -122,7 +137,8 @@
    "url": "https://www.hankyung.com/article/2026112972551",
    "title": "GS, 15조 데이터센터 첫삽…허태수 \"글로벌 AI허브로\"",
    "time": "11/29 18:10",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46581651.1.jpg"
   },
   {
    "id": "a16",
@@ -130,7 +146,8 @@
    "url": "https://www.hankyung.com/article/2026112972601",
    "title": "SK, 'K-AI 얼라이언스' 구상…100조 규모 AI생태계 구축",
    "time": "11/29 18:09",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a17",
@@ -138,7 +155,8 @@
    "url": "https://www.hankyung.com/article/2026112861537",
    "title": "300만원 육박하던 하이닉스가 111만원…결국 꺼낸 '승부수' [분석+]",
    "time": "11/28 17:41",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46565608.1.jpg"
   },
   {
    "id": "a18",
@@ -146,7 +164,8 @@
    "url": "https://www.fnnews.com/news/202611281001389053",
    "title": "공모주 냉기 속 이어지는 연말 IPO…다음 주 8곳 기관 평가",
    "time": "11/28 10:06",
-   "src": "파이낸셜뉴스"
+   "src": "파이낸셜뉴스",
+   "img": "https://image.fnnews.com/resource/media/image/2026/10/28/202610281033165482_e.jpg"
   },
   {
    "id": "a19",
@@ -154,7 +173,8 @@
    "url": "https://www.hankyung.com/article/202611274926i",
    "title": "우주항공·바이오·로봇 ETF '고공행진'…개미는 지수 반등 베팅",
    "time": "11/28 07:00",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46565447.1.jpg"
   },
   {
    "id": "a20",
@@ -162,7 +182,8 @@
    "url": "https://www.hankyung.com/article/2026112753501",
    "title": "\"담보 잡은 AI칩, 우주 보낸다고?\"…스페이스X 채권단 제동",
    "time": "11/27 17:29",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46567590.1.jpg"
   }
  ]
 }

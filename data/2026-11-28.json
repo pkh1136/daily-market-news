@@ -3,6 +3,7 @@
  "edition": "B",
  "label": "WEEKEND ISSUE BRIEF",
  "title": "11월 28일 토요일, 주말에 읽어볼 만한 이슈",
+ "theme": "젤렌스키의 호소와 길어지는 이란 전쟁",
  "items": [
   {
    "id": "b01",
@@ -10,7 +11,8 @@
    "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/zelenskyy-urges-the-us-to-pressure-putin-calling-trumps-my-friend-remark-strange/",
    "title": "젤렌스키, 미국에 푸틴 압박 촉구…트럼프의 '친구' 발언 두고 \"이상하다\"",
    "time": "11/27 20:32",
-   "src": "AP·CTV News"
+   "src": "AP·CTV News",
+   "img": "https://www.ctvnews.ca/resizer/v2/EG6TOLQXJBZY4WGEGDV4GFN67I.jpg?smart=true&auth=0d2bb98508c9dc6867980f42ea0ac14bf8efd0ceaddac65d074bea38ac9838bd&width=1200&height=630"
   },
   {
    "id": "b02",
@@ -18,7 +20,8 @@
    "url": "https://www.hankyung.com/article/2026112753387",
    "title": "시위 나갔다 사형 선고받은 20대…이란 여성들 '생지옥'",
    "time": "11/27 19:22",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZA.46406571.1.jpg"
   },
   {
    "id": "b03",
@@ -26,7 +29,8 @@
    "url": "https://www.hankyung.com/article/2026112752937",
    "title": "'살인율 98% 급감' 벤치마킹 위해 '이곳' 몰려든 중남미 정상들",
    "time": "11/27 17:21",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZA.46464823.1.jpg"
   },
   {
    "id": "b04",
@@ -34,7 +38,8 @@
    "url": "https://www.hankyung.com/article/2026112747927",
    "title": "젠슨 황 감싼 트럼프…\"전혀 문제없어\" 안보 우려 일축",
    "time": "11/27 14:45",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/02.46523438.1.jpg"
   },
   {
    "id": "b05",
@@ -42,7 +47,8 @@
    "url": "https://www.hankyung.com/article/202611274730i",
    "title": "이스라엘 야권, 네타냐후 교체 속도…야당 2곳과 연정 합의",
    "time": "11/27 14:21",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46564902.1.jpg"
   },
   {
    "id": "b06",
@@ -50,7 +56,8 @@
    "url": "https://www.hankyung.com/article/202611274130i",
    "title": "英 정부, 밥콕社에 15조원 핵잠수함 정비 맡겼다…\"창사 최대 계약\"",
    "time": "11/27 09:59",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46562667.1.jpg"
   },
   {
    "id": "b07",
@@ -58,7 +65,8 @@
    "url": "https://www.koreatimes.co.kr/world/20261128/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week",
    "title": "급락했던 AI주 반등에 월가 상승 마감…변동성 컸던 한 주",
    "time": "11/28 01:44",
-   "src": "Reuters·The Korea Times"
+   "src": "Reuters·The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/11/28/e947b3d7-0b04-49b1-a4bf-771b6f7be828.jpg"
   },
   {
    "id": "b08",
@@ -66,7 +74,8 @@
    "url": "https://www.hankyung.com/article/2026112755087",
    "title": "이란 전쟁에 기름값 치솟더니…유럽 항공사들 줄줄이 문 닫는다",
    "time": "11/27 18:54",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46567264.1.jpg"
   },
   {
    "id": "b09",
@@ -74,7 +83,8 @@
    "url": "https://www.hankyung.com/article/2026112754431",
    "title": "낸드 이어 D램값도 하락하나",
    "time": "11/27 17:45",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b10",
@@ -82,7 +92,8 @@
    "url": "https://www.hankyung.com/article/2026112753511",
    "title": "새 ECB 수장 데 코스, 유럽 물가 잡나",
    "time": "11/27 17:29",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b11",
@@ -90,7 +101,8 @@
    "url": "https://www.hankyung.com/article/2026112753541",
    "title": "도쿄전력 \"전력망에 10조엔 투자…美 데이터센터 유치\"",
    "time": "11/27 17:28",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b12",
@@ -98,7 +110,8 @@
    "url": "https://www.hankyung.com/article/2026112754371",
    "title": "재무·기획통 지고 현장·기술통 뜬다…신임 CEO 63%가 이공계",
    "time": "11/27 17:54",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46567555.1.jpg"
   },
   {
    "id": "b13",
@@ -106,7 +119,8 @@
    "url": "https://www.hankyung.com/article/202611273730i",
    "title": "Fed vs 시장, 누가 먼저 물러서나 [빈난새의 빈틈없이 마켓]",
    "time": "11/27 08:19",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/99.46539447.1.jpg"
   },
   {
    "id": "b14",
@@ -114,7 +128,8 @@
    "url": "https://www.hankyung.com/article/2026112632371",
    "title": "트럼프, 젠슨 황 복귀 바란 까닭 [한경 프리미엄9 TODAY]",
    "time": "11/26 18:06",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46558490.1.jpg"
   },
   {
    "id": "b15",
@@ -122,7 +137,8 @@
    "url": "https://www.hankyung.com/article/2026112631341",
    "title": "혼돈의 시대…2027 대예측",
    "time": "11/26 18:00",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b16",
@@ -130,7 +146,8 @@
    "url": "https://biz.sbs.co.kr/article/20000349299",
    "title": "[다음 주 경제일정] 젠슨 황, 美 의회 청문회 출석…美 11월 고용지표도 주목",
    "time": "11/27 10:46",
-   "src": "SBS Biz"
+   "src": "SBS Biz",
+   "img": "https://img.biz.sbs.co.kr/upload/2026/11/27/8OB1795746254180.jpg"
   },
   {
    "id": "b17",
@@ -138,7 +155,8 @@
    "url": "https://www.hankyung.com/article/202611262497i",
    "title": "반등 시도했지만 강보합…증권가선 \"급등도 약세장의 일부다\" 경고",
    "time": "11/27 08:29",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/99.43757865.1.jpg"
   },
   {
    "id": "b18",
@@ -146,7 +164,8 @@
    "url": "https://www.hankyung.com/article/202611262998i",
    "title": "금리보다 유가가 핵심 변수… '80달러 vs 130달러' 극과 극 전망 [2027년 대전망]",
    "time": "11/27 08:01",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46556794.1.jpg"
   },
   {
    "id": "b19",
@@ -154,7 +173,8 @@
    "url": "https://www.hankyung.com/article/202611273609i",
    "title": "오늘부터 풀리는 삼전닉스 배당금 44조원…증시 마중물 될까",
    "time": "11/27 07:40",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46549221.1.jpg"
   },
   {
    "id": "b20",
@@ -162,7 +182,8 @@
    "url": "https://www.hankyung.com/article/2026112753501",
    "title": "\"담보 잡은 AI칩, 우주 보낸다고?\"…스페이스X 채권단 제동",
    "time": "11/27 17:29",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46567590.1.jpg"
   }
  ]
 }

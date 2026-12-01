@@ -3,6 +3,7 @@
  "edition": "B",
  "label": "WEEKEND ISSUE BRIEF",
  "title": "11월 21일 토요일, 주말에 읽어볼 만한 이슈",
+ "theme": "미·중·러 정상회담, 요란했지만 성과는 미미",
  "items": [
   {
    "id": "b01",
@@ -10,7 +11,8 @@
    "url": "https://www.euronews.com/2026/11/20/trump-accuses-iran-of-dishonesty-while-defending-putin-ties",
    "title": "트럼프, 푸틴과의 관계 옹호하고 이란은 불성실하다고 비판",
    "time": "11/21 03:55",
-   "src": "Euronews"
+   "src": "Euronews",
+   "img": "https://images.euronews.com/articles/stories/10/00/20/96/1200x675_cmsv2_3a56aa46-3dab-5407-b76c-355314e65330-10002096.jpg"
   },
   {
    "id": "b02",
@@ -18,7 +20,8 @@
    "url": "https://www.hankyung.com/article/202611211034i",
    "title": "미중러 회담 트럼프 \"3대 핵보유국 책임 논의했다\" [이상은의 워싱턴나우]",
    "time": "11/21 03:29",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46498278.1.jpg"
   },
   {
    "id": "b03",
@@ -26,7 +29,8 @@
    "url": "https://www.houstonpublicmedia.org/npr/2026/11/20/nx-s1-6047594/trump-to-hold-press-conference-after-meeting-with-xi-and-putin/",
    "title": "트럼프, 시진핑·푸틴과의 회담 성과 내세웠지만 구체적 결과는 미미",
    "time": "11/21 00:00",
-   "src": "NPR·휴스턴퍼블릭미디어"
+   "src": "NPR·휴스턴퍼블릭미디어",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5742x3827+0+0/resize/5742x3827!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd9%2F6666a29741a3a9cd3bf00907418d%2Fgettyimages-2306087994.jpg"
   },
   {
    "id": "b04",
@@ -34,7 +38,8 @@
    "url": "https://www.al-monitor.com/originals/2026/11/trump-eyes-2027-see-what-happens-iran",
    "title": "트럼프 \"이란 결정 서두를 것 없다\"…내년을 바라본다",
    "time": "11/20 06:35",
-   "src": "Al-Monitor"
+   "src": "Al-Monitor",
+   "img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-11/2026-11-19T121326Z_2_LYNXNPEMAI1B8_RTROPTP_3_APEC-SUMMIT.JPG?h=c7ad779f&itok=V-OCvvtH"
   },
   {
    "id": "b05",
@@ -42,7 +47,8 @@
    "url": "https://www.aljazeera.com/news/2026/11/19/european-leaders-unite-in-berlin-to-reaffirm-support-for-ukraine",
    "title": "쿠슈너 \"러시아, 우크라이나에 대한 나토식 안전보장에 무난한 반응\"",
    "time": "11/20 04:40",
-   "src": "Al Jazeera"
+   "src": "Al Jazeera",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-19T181515Z_1222114708_RC25ROAMOK1I_RTRMADP_3_UKRAINE-CRISIS-GERMANY-1795112208.jpg?resize=1920%2C1440"
   },
   {
    "id": "b06",
@@ -50,7 +56,8 @@
    "url": "https://www.aljazeera.com/news/2026/11/19/putin-pitches-arctic-route-calls-for-investment-will-it-work",
    "title": "푸틴, 북극 항로 띄우며 투자 호소…통할까",
    "time": "11/20 00:16",
-   "src": "Al Jazeera"
+   "src": "Al Jazeera",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2022/06/2012-07-20T120000Z_747181912_GM1E87K1G1W01_RTRMADP_3_TRAVEL-SVALBARD.jpg?resize=1920%2C1440"
   },
   {
    "id": "b07",
@@ -58,7 +65,8 @@
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/19/iran-war-live-saudi-led-coalition-strikes-yemen-ships-on-fire-in-hormuz",
    "title": "이란 전쟁 속보: 후티 공격에 리야드 타워 피격, 사우디 당국 발표",
    "time": "11/19 09:01",
-   "src": "Al Jazeera"
+   "src": "Al Jazeera",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/2025-08-30T074128Z_279192352_RC24HGAAKIRL_RTRMADP_3_SAUDI-CITY-FINANCE-1795102039.jpg?resize=1920%2C1440"
   },
   {
    "id": "b08",
@@ -66,7 +74,8 @@
    "url": "https://www.hankyung.com/article/202611211036i",
    "title": "앤트로픽 상장은 '마지막 불꽃놀이'...FT의 경고 [월가 업&다운]",
    "time": "11/21 02:25",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46485676.1.jpg"
   },
   {
    "id": "b09",
@@ -74,7 +83,8 @@
    "url": "https://fortune.com/2026/11/20/ai-stocks-selloff-anthropic-record-ipo-wall-street-split-top/",
    "title": "앤트로픽 사상 최대 IPO 이후 AI주 급락…월가는 '고점인가' 놓고 의견 갈려",
    "time": "11/21 00:19",
-   "src": "Fortune"
+   "src": "Fortune",
+   "img": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2305321358-e1795159337996.jpg?resize=1200,600"
   },
   {
    "id": "b10",
@@ -82,7 +92,8 @@
    "url": "https://www.hankyung.com/article/2026112007151",
    "title": "구리 물량 다 빨아들이는 美…재고 바닥난 中선 가격 급등",
    "time": "11/20 18:25",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b11",
@@ -90,7 +101,8 @@
    "url": "https://www.hankyung.com/article/202611208957i",
    "title": "호르무즈 우회에 2400억달러…IEA \"전쟁 이전 복귀 어려워\"",
    "time": "11/20 08:14",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46489491.1.jpg"
   },
   {
    "id": "b12",
@@ -98,7 +110,8 @@
    "url": "https://www.hankyung.com/article/202611209364i",
    "title": "앤트로픽 주주가 되신 걸 축하합니다 [이번주 WSJ]",
    "time": "11/20 09:56",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b13",
@@ -106,7 +119,8 @@
    "url": "https://www.hankyung.com/article/202611209337i",
    "title": "트럼프, 반미 축의 두 정상과 만나다 [이번주 WSJ]",
    "time": "11/20 09:47",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b14",
@@ -114,7 +128,8 @@
    "url": "https://www.hankyung.com/article/2026111982931",
    "title": "[천자칼럼] 한한령 10년",
    "time": "11/19 17:51",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b15",
@@ -122,7 +137,8 @@
    "url": "https://www.hankyung.com/article/2026111982891",
    "title": "수출 1조달러 '쾌거' … 안주 말고 포스트 반도체 키울 때",
    "time": "11/19 17:49",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "b16",
@@ -130,7 +146,8 @@
    "url": "https://www.hankyung.com/article/2026112004446",
    "title": "\"월요일엔 또 무슨 악몽이\"…삼전닉스 개미들 멘탈도 '바닥' [분석+]",
    "time": "11/20 22:00",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46451600.1.jpg"
   },
   {
    "id": "b17",
@@ -138,7 +155,8 @@
    "url": "https://www.hankyung.com/article/202611198067i",
    "title": "[2027 대전망] 무너진 오천피…\"내가 산 가격 잊어라\" 2조 큰손의 조언",
    "time": "11/20 18:33",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46387697.1.jpg"
   },
   {
    "id": "b18",
@@ -146,7 +164,8 @@
    "url": "https://www.ajunews.com/view/20261120164429410",
    "title": "[주간증시전망] 실적은 견조한데…코스피 5000선 회복할까, 美 물가·수급 주목",
    "time": "11/20 16:44",
-   "src": "아주경제"
+   "src": "아주경제",
+   "img": "https://image.ajunews.com/content/image/2026/11/20/20261120164451776999.jpg"
   }
  ]
 }

@@ -243,7 +243,7 @@ class Site:
         return f"{self.base}/{rel}" if rel else f"{self.base}/"
 
     def page(self, *, rel_path, root, title, description, content, tab,
-             bar_date, head_extra="", body_class=""):
+             bar_date, bar_right="", head_extra="", body_class=""):
         cfg = self.cfg
         if cfg.get("contact_url") and is_http(cfg["contact_url"]):
             contact = f'<a href="{esc(cfg["contact_url"])}" {EXT}>{esc(cfg.get("contact_label") or "연락하기")}</a>'
@@ -261,6 +261,8 @@ class Site:
             "site_name": esc(self.name),
             "latest_href": root + self.latest.path,
             "bar_date": esc(bar_date),
+            "bar_right": esc(bar_right),
+            "tagline": esc(cfg.get("tagline", "")),
             "cur_today": cur["today"],
             "cur_archive": cur["archive"],
             "cur_search": cur["search"],
@@ -271,30 +273,84 @@ class Site:
         })
 
 
-def thumb_html(it, cls):
+# 제목에서 나라를 찾아 사진이 없을 때 국기 이미지를 쓴다. (코드, 이름, 정규식) — 제목에서 가장 먼저 나오는 나라.
+COUNTRIES = [
+    ("us", "미국", r"미국|美|미(?=·)|트럼프|워싱턴|백악관|월가|뉴욕증시|나스닥|다우|S&P|연준|\bFed\b|루비오|파월"),
+    ("cn", "중국", r"중국|中(?=[\s,·…'\"]|$|국|國)|중(?=·)|시진핑|베이징|화웨이|딥시크|선전에서"),
+    ("jp", "일본", r"일본|日(?=[\s,·…'\"])|도쿄|엔화|닛케이"),
+    ("ru", "러시아", r"러시아|러(?=[\s,·…'\"])|푸틴|크렘린|모스크바"),
+    ("ua", "우크라이나", r"우크라이나|우크라|젤렌스키|키이우"),
+    ("ir", "이란", r"이란(?![다])|하메네이|테헤란|호르무즈"),
+    ("il", "이스라엘", r"이스라엘|네타냐후|가자지구"),
+    ("sa", "사우디아라비아", r"사우디|리야드"),
+    ("ye", "예멘", r"후티|예멘"),
+    ("kp", "북한", r"북한|北(?=[\s,·…'\"])|김정은|평양"),
+    ("tw", "대만", r"대만|타이완|TSMC"),
+    ("gb", "영국", r"영국|英(?=[\s,·…'\"])|런던"),
+    ("de", "독일", r"독일|베를린"),
+    ("fr", "프랑스", r"프랑스|마크롱"),
+    ("id", "인도네시아", r"인도네시아"),
+    ("in", "인도", r"인도(?!네시아)|모디"),
+    ("eu", "유럽연합", r"유럽|\bEU\b|\bECB\b|유로존|브뤼셀"),
+    ("vn", "베트남", r"베트남"),
+    ("tr", "튀르키예", r"튀르키예|터키"),
+    ("pk", "파키스탄", r"파키스탄"),
+    ("iq", "이라크", r"이라크"),
+    ("br", "브라질", r"브라질"),
+    ("mx", "멕시코", r"멕시코"),
+    ("ca", "캐나다", r"캐나다"),
+    ("au", "호주", r"호주"),
+    ("hk", "홍콩", r"홍콩"),
+    ("sg", "싱가포르", r"싱가포르"),
+]
+COUNTRY_RE = [(c, n, re.compile(p)) for c, n, p in COUNTRIES]
+FLAG_URL = "https://flagcdn.com/{code}.svg"
+
+
+def country_of(title):
+    best = None
+    for code, name, rx in COUNTRY_RE:
+        m = rx.search(title)
+        if m and (best is None or m.start() < best[0]):
+            best = (m.start(), code, name)
+    return best[1:] if best else None
+
+
+def thumb_html(it, cls, *, lazy=True, link=True):
+    """썸네일: 기사 사진 → (실패 시) 국기 → (실패 시) 활자 타일 순서로 겹쳐 둔다."""
     kw = (it.get("kw") or "").strip()
+    en = CATEGORIES[it["cat"]][1]
     big = kw or it["cat"]
-    small = it["cat"] if kw else ""
-    tile = (f'<span class="tile" aria-hidden="true">'
-            + (f'<span class="tile-cat">{esc(small)}</span>' if small else "")
-            + f'<span class="tile-kw">{esc(big)}</span></span>')
-    img = ""
+    tile = (f'<span class="tile" aria-hidden="true"><span class="tile-cat">{esc(en)}</span>'
+            f'<span class="tile-kw">{esc(big)}</span></span>')
+    layers = ""
+    ctry = country_of(it["title"])
+    load = ' loading="lazy"' if lazy else ' fetchpriority="high"'
+    if ctry:
+        layers += (f'<span class="flag"><img src="{FLAG_URL.format(code=ctry[0])}" alt=""{load} decoding="async" '
+                   f'onerror="this.parentNode.remove()"><span class="flag-name">{esc(kw or ctry[1])}</span></span>')
     if it.get("img"):
-        img = (f'<img src="{esc(it["img"])}" alt="" loading="lazy" decoding="async" '
-               f'referrerpolicy="no-referrer" onerror="this.remove()">')
+        layers += (f'<img class="photo" src="{esc(it["img"])}" alt=""{load} decoding="async" '
+                   f'referrerpolicy="no-referrer" onerror="this.remove()">')
+    inner = tile + layers
+    if not link:
+        return f'<span class="thumb cat-{cls}">{inner}</span>'
     return (f'<a class="thumb cat-{cls}" href="{esc(it["url"])}" {EXT} tabindex="-1" '
-            f'aria-hidden="true">{tile}{img}</a>')
+            f'aria-hidden="true">{inner}</a>')
 
 
-def item_html(it, cls):
+def story_html(it, kind, *, lazy=True):
+    """kind: lead(1면 머리기사) / feature(섹션 대표) / card(나머지)."""
+    cls, en = CATEGORIES[it["cat"]]
+    tag = "h2" if kind == "lead" else "h3"
     return (
-        '<li class="item">'
-        + thumb_html(it, cls)
-        + '<div class="item-body">'
-        + f'<span class="dot" aria-hidden="true">·</span> '
-        + f'<a class="item-title" href="{esc(it["url"])}" {EXT}>{esc(it["title"])}</a>'
-        + f' <span class="item-meta">— {esc(it["src"])} · {esc(it["time"])}</span>'
-        + "</div></li>"
+        f'<article class="st st-{kind} cat-{cls}">'
+        + thumb_html(it, cls, lazy=lazy)
+        + '<div class="st-body">'
+        + (f'<p class="kicker">{esc(it["cat"])}</p>' if kind == "lead" else "")
+        + f'<{tag} class="st-h"><a href="{esc(it["url"])}" {EXT}>{esc(it["title"])}</a></{tag}>'
+        + f'<p class="st-meta"><span class="src">{esc(it["src"])}</span> · <time>{esc(it["time"])}</time></p>'
+        + "</div></article>"
     )
 
 
@@ -309,10 +365,17 @@ def markets_html(markets):
     )
     return (
         '<section class="markets" aria-labelledby="markets-h">'
-        '<h2 class="kicker" id="markets-h">Markets</h2>'
+        '<h2 class="rail-h" id="markets-h">Markets</h2>'
         '<table><thead><tr><th scope="col">지표</th><th scope="col" class="num">값</th>'
         f'<th scope="col" class="num">등락</th></tr></thead><tbody>{rows}</tbody></table></section>'
     )
+
+
+def pick_lead(iss):
+    for it in iss.items:
+        if it.get("img"):
+            return it
+    return iss.items[0]
 
 
 def build_issue(site, idx):
@@ -321,30 +384,35 @@ def build_issue(site, idx):
     prev_i = site.issues[idx - 1] if idx > 0 else None
     next_i = site.issues[idx + 1] if idx + 1 < len(site.issues) else None
     here = f"{iss.date:%m%d}.html"
+    lead = pick_lead(iss)
 
     toc = "".join(
         f'<li class="cat-{CATEGORIES[c][0]}"><a href="#cat-{esc(c)}">'
-        f'<span class="toc-name">{esc(c)}</span> <span class="toc-n">{len(items)}</span></a></li>'
+        f'<span class="toc-name">{esc(c)}</span><span class="toc-n">{len(items)}</span></a></li>'
         for c, items in iss.sections
     )
     sections = []
     for c, items in iss.sections:
         cls, en = CATEGORIES[c]
+        rest = [it for it in items if it is not lead] or items
+        feat = next((it for it in rest if it.get("img")), rest[0])
+        others = [it for it in rest if it is not feat]
         sections.append(
-            f'<section class="story cat-{cls}" id="cat-{esc(c)}">'
-            f'<span class="chip">{esc(en)}</span>'
-            f'<h2 class="story-h">{esc(c)}</h2>'
-            f'<ul class="items">{"".join(item_html(it, cls) for it in items)}</ul>'
-            f'<a class="permalink" href="#cat-{esc(c)}">🔗 이 섹션 링크</a>'
-            "</section>"
+            f'<section class="sec cat-{cls}" id="cat-{esc(c)}">'
+            f'<header class="sec-head"><span class="chip">{esc(en)}</span>'
+            f'<h2 class="sec-h">{esc(c)}</h2>'
+            f'<a class="permalink" href="#cat-{esc(c)}">🔗 이 섹션 링크</a></header>'
+            f'<div class="sec-body">{story_html(feat, "feature")}'
+            + (f'<div class="sec-list">{"".join(story_html(it, "card") for it in others)}</div>' if others else "")
+            + "</div></section>"
         )
 
     def nav_link(other, cls, label):
         if not other:
-            return f'<span class="pn {cls} disabled">{label}<span class="pn-t">없음</span></span>'
+            return f'<span class="pn {cls} disabled"><span class="pn-l">{label}</span><span class="pn-t">없음</span></span>'
         href = f"../{other.date:%Y}/{other.date:%m%d}.html"
-        return (f'<a class="pn {cls}" href="{href}">{label}'
-                f'<span class="pn-t">{esc(other.md)} · {esc(other.theme)}</span></a>')
+        return (f'<a class="pn {cls}" href="{href}"><span class="pn-l">{label} · {esc(other.md)}</span>'
+                f'<span class="pn-t">{esc(other.theme)}</span></a>')
 
     content = render(load_tpl("issue.html"), {
         "here": here,
@@ -352,9 +420,10 @@ def build_issue(site, idx):
         "label": esc(iss.label),
         "edition": esc(EDITIONS[iss.edition]),
         "edition_code": esc(iss.edition),
-        "date_ko": esc(iss.date_ko),
+        "count": len(iss.items),
         "theme": esc(iss.theme),
         "greeting": esc(iss.title) if iss.title != iss.theme else "",
+        "lead": story_html(lead, "lead", lazy=False),
         "markets": markets_html(iss.markets),
         "toc": toc,
         "sections": "".join(sections),
@@ -394,7 +463,8 @@ def build_issue(site, idx):
     ])
     write(iss.path, site.page(
         rel_path=iss.path, root=root, title=title, description=desc, content=content,
-        tab="today" if iss is site.latest else "", bar_date=iss.date_ko, head_extra=head,
+        tab="today" if iss is site.latest else "", bar_date=iss.date_ko,
+        bar_right=f"제{iss.no}호 · {EDITIONS[iss.edition]}", head_extra=head,
         body_class="page-issue",
     ))
 
@@ -406,21 +476,27 @@ def build_archive(site):
         years.setdefault(iss.date.year, []).append(iss)
     blocks = []
     for year, lst in years.items():
-        cards = []
+        rows = []
         for iss in lst:
-            chips = "".join(f'<li class="cat-{CATEGORIES[c][0]}">{esc(c)}</li>' for c in iss.cats)
-            heads = "".join(f"<li>{esc(it['title'])}</li>" for it in iss.items[:5])
-            cards.append(
-                f'<li class="card"><a href="{iss.date:%Y}/{iss.date:%m%d}.html">'
-                f'<div class="card-top"><time datetime="{iss.date.isoformat()}">{esc(iss.date_dot)}</time>'
-                f'<span class="ed ed-{esc(iss.edition)}">{esc(EDITIONS[iss.edition])}</span></div>'
-                f'<p class="card-theme">{esc(iss.theme)}</p>'
-                f'<ul class="card-cats" aria-label="카테고리">{chips}</ul>'
-                f'<ul class="card-heads" aria-label="대표 제목">{heads}</ul>'
+            d = iss.date
+            cats = " · ".join(esc(c) for c in iss.cats)
+            heads = "".join(f"<li>{esc(it['title'])}</li>" for it in iss.items[:3])
+            lead = pick_lead(iss)
+            rows.append(
+                f'<li class="arow"><a href="{d:%Y}/{d:%m%d}.html">'
+                f'<div class="adate"><time datetime="{d.isoformat()}"><span class="ad-d">{d.day}</span>'
+                f'<span class="ad-m">{d.month}월 · {WEEKDAYS[d.weekday()]}</span></time>'
+                f'<span class="ad-no">제{iss.no}호</span></div>'
+                f'<div class="abody"><p class="a-ed"><span class="ed ed-{esc(iss.edition)}">{esc(EDITIONS[iss.edition])}</span>'
+                f'<span class="a-n">기사 {len(iss.items)}건</span></p>'
+                f'<h3 class="a-theme">{esc(iss.theme)}</h3>'
+                f'<p class="a-cats">{cats}</p>'
+                f'<ul class="a-heads" aria-label="대표 제목">{heads}</ul></div>'
+                f'{thumb_html(lead, CATEGORIES[lead["cat"]][0], link=False)}'
                 "</a></li>"
             )
-        blocks.append(f'<section class="year"><h2 class="year-h">{year}</h2>'
-                      f'<ol class="cards">{"".join(cards)}</ol></section>')
+        blocks.append(f'<section class="year"><h2 class="year-h"><span>{year}</span></h2>'
+                      f'<ol class="arows">{"".join(rows)}</ol></section>')
     content = render(load_tpl("archive.html"), {
         "count": len(site.issues),
         "years": "".join(blocks),
@@ -431,7 +507,8 @@ def build_archive(site):
             f'<meta property="og:url" content="{esc(site.abs("newsletters/"))}">')
     write(rel, site.page(rel_path=rel, root=root, title=f"{site.name} · 지난 호",
                          description=f"{site.name} 지난 호 {len(site.issues)}개", content=content,
-                         tab="archive", bar_date=site.latest.date_ko, head_extra=head,
+                         tab="archive", bar_date=site.latest.date_ko,
+                         bar_right=f"지금까지 {len(site.issues)}개 호", head_extra=head,
                          body_class="page-archive"))
 
 
@@ -506,6 +583,8 @@ def main():
     with open(os.path.join(ROOT, "site.json"), encoding="utf-8") as f:
         cfg = json.load(f)
     issues = load_issues()
+    for n, iss in enumerate(issues, 1):
+        iss.no = n  # 제N호
     site = Site(cfg, issues)
 
     if os.path.isdir(OUT):

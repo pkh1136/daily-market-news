@@ -3,6 +3,7 @@
  "edition": "A",
  "label": "DAILY MARKET NEWS",
  "title": "12월 1일 화요일, 좋은 아침입니다",
+ "theme": "코스피 6% 급등, 연말 랠리 기대 커져",
  "items": [
   {
    "id": "a01",
@@ -10,7 +11,8 @@
    "url": "https://www.hankyung.com/article/202612010276i",
    "title": "커지는 연말 랠리 기대감...강세장 2막 시작?[박신영의 개장전 요것만]",
    "time": "12/01 00:49",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46594615.1.jpg"
   },
   {
    "id": "a02",
@@ -18,7 +20,8 @@
    "url": "https://www.hankyung.com/article/202612010275i",
    "title": "美분석가,\"조정 끝,주식 사라\"믿어도될까?…美증시는 상승",
    "time": "12/01 00:29",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46594441.1.jpg"
   },
   {
    "id": "a03",
@@ -26,7 +29,8 @@
    "url": "https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes",
    "title": "코스피 6% 넘게 급등…외국인 매수·증시안정기금 기대감",
    "time": "11/30 16:24",
-   "src": "Korea Times"
+   "src": "Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/c79f4f96-dabc-4f6c-9f79-7477ad378348.jpg"
   },
   {
    "id": "a04",
@@ -34,7 +38,8 @@
    "url": "https://wtvbam.com/2026/11/29/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports/",
    "title": "유가 소폭 상승했지만 5개월 만에 첫 월간 하락 눈앞…중동 수출 영향",
    "time": "11/30 10:43",
-   "src": "Reuters·WTVB"
+   "src": "Reuters·WTVB",
+   "img": ""
   },
   {
    "id": "a05",
@@ -42,7 +47,8 @@
    "url": "https://www.hankyung.com/article/2026113078767",
    "title": "\"닷컴버블 붕괴보다 심하다\"…외신도 코스피 폭등락 조명",
    "time": "11/30 08:52",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46585495.1.jpg"
   },
   {
    "id": "a06",
@@ -50,7 +56,8 @@
    "url": "https://www.hankyung.com/article/2026113099291",
    "title": "低PBR 기업 상속세 가중…기업가치 제고 노력땐 예외",
    "time": "11/30 18:11",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a07",
@@ -58,7 +65,8 @@
    "url": "https://www.hankyung.com/article/2026113099441",
    "title": "차기 국민은행장 서기원 내정…5대銀 첫 70년대생 행장",
    "time": "11/30 18:03",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46592338.1.jpg"
   },
   {
    "id": "a08",
@@ -66,7 +74,8 @@
    "url": "https://www.hankyung.com/article/2026113080246",
    "title": "증안펀드 확대 가동 기대감…증권주 동반 급등",
    "time": "11/30 09:21",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZA.46561855.1.jpg"
   },
   {
    "id": "a09",
@@ -74,7 +83,8 @@
    "url": "https://www.hankyung.com/article/2026112974877",
    "title": "내 노후자금 어쩌나…\"국민연금, 석 달 만에 202조 날아갔다\"",
    "time": "11/29 21:37",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AD.46412465.1.jpg"
   },
   {
    "id": "a10",
@@ -82,7 +92,8 @@
    "url": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/",
    "title": "밀반입 엔비디아 칩에 美 규제 강화…中 AI 반도체난 심화",
    "time": "12/01 03:32",
-   "src": "Asia Times"
+   "src": "Asia Times",
+   "img": "https://asiatimes.com/wp-content/uploads/2026/06/DGX-Station.jpg"
   },
   {
    "id": "a11",
@@ -90,7 +101,8 @@
    "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html",
    "title": "월가, 사이버먼데이에 반도체주 쇼핑…엔비디아만 빼고",
    "time": "12/01 01:05",
-   "src": "Yahoo Finance"
+   "src": "Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/ab79c3f8063ea7bd97dc715224008cb44d5bd892d3b5125c242f6b98792e53e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F2d4135ea-5d97-482a-9fdb-ef388358e19a"
   },
   {
    "id": "a12",
@@ -98,7 +110,8 @@
    "url": "https://www.hankyung.com/article/202611309833i",
    "title": "첨단칩도,'증류'도 막힌 中…내년에 美·中 AI격차 더 벌어진다",
    "time": "11/30 19:48",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/ZA.46567633.1.jpg"
   },
   {
    "id": "a13",
@@ -106,7 +119,8 @@
    "url": "https://www.hankyung.com/article/2026113098361",
    "title": "美 데이터센터 규제에 韓 반사이익 보나",
    "time": "11/30 18:18",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a14",
@@ -114,7 +128,8 @@
    "url": "https://www.hankyung.com/article/2026113080746",
    "title": "인탑스 上·삼현 9% 급등…로봇주 동반 강세",
    "time": "11/30 09:26",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.35580872.1.jpg"
   },
   {
    "id": "a15",
@@ -122,7 +137,8 @@
    "url": "https://www.hankyung.com/article/202611300108i",
    "title": "롯데관광개발, 나인앤컴퍼니 인수 PEF에 400억 출자...VIP 가족 겨냥",
    "time": "11/30 19:32",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.45559755.1.jpg"
   },
   {
    "id": "a16",
@@ -130,7 +146,8 @@
    "url": "https://www.hankyung.com/article/2026113099351",
    "title": "VIG·글랜우드 '차기 리더' 줄줄이 독립",
    "time": "11/30 18:05",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a17",
@@ -138,7 +155,8 @@
    "url": "https://www.hankyung.com/article/2026113098081",
    "title": "공모주 혹한기에…AI 보안주만 흥행 대박",
    "time": "11/30 17:25",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": ""
   },
   {
    "id": "a18",
@@ -146,7 +164,8 @@
    "url": "https://www.hankyung.com/article/2026113080606",
    "title": "DL, 이해욱 회장 갑질 논란에 장 초반 6%대 '급락'",
    "time": "11/30 09:36",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AD.46279552.1.jpg"
   },
   {
    "id": "a19",
@@ -154,7 +173,8 @@
    "url": "https://www.hankyung.com/article/2026113081581",
    "title": "테슬라·스페이스X 연내 합병 속도…역대급 빅딜 눈앞에",
    "time": "11/30 15:39",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/AA.46586714.1.jpg"
   },
   {
    "id": "a20",
@@ -162,7 +182,8 @@
    "url": "https://www.hankyung.com/article/2026113080136",
    "title": "로켓 '세빛' 시험비행 성공 소식에…이노스페이스 상한가",
    "time": "11/30 09:14",
-   "src": "한국경제"
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202611/01.46585801.1.jpg"
   }
  ]
 }

@@ -1,18 +1,25 @@
-<article class="paper issue">
-  <header class="greet">
-    <p class="greet-links"><a href="{{here}}">웹에서 보기</a> · <a href="{{archive_href}}">지난 호</a></p>
-    <p class="label"><span>{{label}}</span><span class="ed ed-{{edition_code}}">{{edition}}</span></p>
-    <p class="greet-date">{{date_ko}}</p>
-    <h1 class="theme">{{theme}}</h1>
-    <p class="hello">{{greeting}}</p>
+<article class="issue">
+  <header class="front">
+    <p class="front-meta">
+      <span class="label">{{label}}</span>
+      <span class="ed ed-{{edition_code}}">{{edition}}</span>
+      <span class="front-n">기사 {{count}}건</span>
+      <span class="greet-links"><a href="{{here}}">웹에서 보기</a> · <a href="{{archive_href}}">지난 호</a></span>
+    </p>
+    <h1 class="banner">{{theme}}</h1>
+    <p class="deck">{{greeting}}</p>
   </header>
 
-  {{markets}}
-
-  <nav class="toc" aria-labelledby="toc-h">
-    <h2 class="kicker" id="toc-h">Today's Stories</h2>
-    <ol>{{toc}}</ol>
-  </nav>
+  <div class="front-grid">
+    <div class="front-lead">{{lead}}</div>
+    <aside class="rail">
+      {{markets}}
+      <nav class="toc" aria-labelledby="toc-h">
+        <h2 class="rail-h" id="toc-h">Today's Stories</h2>
+        <ol>{{toc}}</ol>
+      </nav>
+    </aside>
+  </div>
 
   {{sections}}
 

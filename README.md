@@ -60,7 +60,15 @@ git push
 | `time` | ✔ | `MM/DD HH:MM` 표시용 문자열. |
 | `src` | ✔ | 출처(언론사). |
 | `kw` | | 썸네일 대체 타일에 크게 쓰는 키워드. |
-| `img` | | 썸네일 이미지 URL(http/https). 없거나 로드에 실패하면 카테고리 색 타일로 대체합니다. 이미지 파일은 저장소에 넣지 않습니다. |
+| `img` | | 썸네일 이미지 URL(http/https). 없으면 빌드 때 기사 원문의 대표 이미지(og:image) 주소를 찾아 씁니다. `""`는 "대표 이미지 없음"으로 표시된 값입니다. 이미지 파일은 저장소에 넣지 않습니다. |
+
+### 썸네일 순서
+
+1. 기사 사진(`img`, 또는 빌드 때 찾은 og:image)
+2. 사진이 없거나 로드에 실패하면, 제목에 나라 이름(미국·중국·이란·우크라이나 등)이 있으면 그 나라 국기(flagcdn.com)
+3. 그것도 없으면 카테고리 색과 `kw`(없으면 카테고리명)를 얹은 활자 타일
+
+`tools/fill_images.py`가 og:image 주소를 찾습니다. GitHub Actions는 빌드 전에 최근 3개 호에서 `img`가 없는 기사만 조회하고, 그 결과는 커밋하지 않습니다. 지난 호까지 저장소에 기록하려면 로컬에서 `python tools/fill_images.py --write`를 실행한 뒤 커밋하세요.
 
 - `items`는 카테고리별로 연속 배치하고, 그 순서가 화면 순서입니다. 카테고리 안에서는 최신순으로 둡니다.
 - 모든 텍스트는 HTML 이스케이프되어 들어갑니다. 외부 링크는 새 창(`noopener noreferrer`)으로 열립니다.
@@ -82,6 +90,7 @@ python -m http.server 8000 -d _site
 data/YYYY-MM-DD.json   하루치 데이터 (매일 추가)
 site.json              사이트 이름, base_url, 푸터 문구, 연락 링크(contact_url)
 build.py               데이터 검사 + _site/ 생성
+tools/fill_images.py   기사 대표 이미지(og:image) 주소 채우기
 templates/             base.html, issue.html, archive.html, search.html ({{변수}} 치환)
 static/                style.css, app.js, favicon.svg
 .github/workflows/pages.yml
