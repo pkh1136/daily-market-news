@@ -26,14 +26,15 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 SEOUL = (37.5665, 126.9780)
 MAX_GAP_DAYS = 6  # 이보다 오래된 종가밖에 없으면 비워 둔다
 
-# (표시 이름, 출처, 코드)
+# (표시 이름, 출처, 코드, 실패 시 Yahoo 대체 코드)
 INDICES = [
-    ("코스피", "naver", "KOSPI"),
-    ("코스닥", "naver", "KOSDAQ"),
-    ("다우존스", "yahoo", "^DJI"),
-    ("나스닥", "yahoo", "^IXIC"),
-    ("S&P500", "yahoo", "^GSPC"),
+    ("코스피", "naver", "KOSPI", "^KS11"),
+    ("코스닥", "naver", "KOSDAQ", "^KQ11"),
+    ("다우존스", "yahoo", "^DJI", None),
+    ("나스닥", "yahoo", "^IXIC", None),
+    ("S&P500", "yahoo", "^GSPC", None),
 ]
+NAMES = [n for n, *_ in INDICES]
 
 WMO = {
     0: ("☀️", "맑음"), 1: ("🌤️", "대체로 맑음"), 2: ("⛅", "구름 조금"), 3: ("☁️", "흐림"),
@@ -88,7 +89,7 @@ def series_yahoo(sym):
 
 def markets_for(day, series):
     rows = []
-    for name, _, code in INDICES:
+    for name, _, code, _alt in INDICES:
         s = series.get(code) or {}
         prior = [d for d in s if d < day]
         if not prior:
@@ -153,17 +154,27 @@ def main():
             docs.pop(f, None)
     if not docs:
         return
-    need_m = [f for f, d in docs.items() if not d.get("markets") or d["date"] in a.force_markets]
+    def incomplete(d):  # 비었거나, 자동으로 채운 지수 중 빠진 것이 있으면 다시 채운다
+        m = d.get("markets") or []
+        auto = m and all(isinstance(x, dict) and x.get("asof") for x in m)
+        return not m or (auto and {x.get("name") for x in m} != set(NAMES))
+    need_m = [f for f, d in docs.items() if incomplete(d) or d["date"] in a.force_markets]
     need_w = [f for f, d in docs.items() if not d.get("weather") or d["date"] in a.force_weather]
     print(f"{len(docs)}개 호, 지수 필요 {len(need_m)}, 날씨 필요 {len(need_w)}", file=sys.stderr)
 
     series = {}
     if need_m:
-        for name, src, code in INDICES:
+        for name, src, code, alt in INDICES:
             try:
                 series[code] = series_naver(code) if src == "naver" else series_yahoo(code)
             except Exception as e:  # noqa: BLE001
                 print(f"지수 {name} 가져오기 실패: {type(e).__name__} {e}", file=sys.stderr)
+                if alt:
+                    try:
+                        series[code] = series_yahoo(alt)
+                        print(f"  → {name}: Yahoo {alt}로 대체", file=sys.stderr)
+                    except Exception as e2:  # noqa: BLE001
+                        print(f"  → {name} 대체도 실패: {type(e2).__name__} {e2}", file=sys.stderr)
     wx = {}
     if need_w:
         days = [dt.date.fromisoformat(docs[f]["date"]) for f in need_w]
