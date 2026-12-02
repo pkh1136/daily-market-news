@@ -119,6 +119,7 @@ class Issue:
         for it in self.items:
             # 표시용 제목(정규화). 원문 제목은 it["title"] 에 그대로 둔다.
             it["_t"] = normalize_title(it["title"])
+            it["_dt"] = item_datetime(it.get("time"), self.date)  # KST, 연도는 호 날짜로 추정
         # 카테고리별로 묶되 처음 등장한 순서를 지킨다.
         self.sections = []
         index = {}
@@ -337,7 +338,10 @@ def story_html(it, kind, *, lazy=True):
         + '<div class="st-body">'
         + (f'<p class="kicker">{esc(it["cat"])}</p>' if kind == "lead" else "")
         + f'<{tag} class="st-h"><a href="{esc(it["url"])}" {EXT}>{esc(it["_t"])}</a></{tag}>'
-        + f'<p class="st-meta"><span class="src">{esc(it["src"])}</span> · <time>{esc(it["time"])}</time></p>'
+        + f'<p class="st-meta"><span class="src">{esc(it["src"])}</span> · '
+        + (f'<time datetime="{it["_dt"].isoformat()}">{esc(it["time"])}</time>' if it.get("_dt")
+           else f'<span>{esc(it["time"])}</span>')
+        + '</p>'
         + "</div></article>"
     )
 
@@ -510,6 +514,17 @@ def markets_html(markets, issue_date):
     )
 
 
+def issue_description(iss):
+    """meta description: 한 줄 제목 + 대표 지수(데이터에서 직접) + 분류별 기사 수. 기사 문장은 쓰지 않는다."""
+    parts = [iss.theme.rstrip(". ") + "."]
+    mk = {m.get("name"): m for m in iss.markets if m.get("value") not in (None, "", "–")}
+    idx = [f'{n} {mk[n]["value"]}({mk[n]["change"]})' for n in ("코스피", "S&P500") if n in mk]
+    if idx:
+        parts.append(", ".join(idx) + ".")
+    parts.append(" · ".join(f"{c} {len(items)}" for c, items in iss.sections) + f" 등 기사 {len(iss.items)}건.")
+    return " ".join(parts)
+
+
 def pick_lead(iss):
     for it in iss.items:
         if it.get("img"):
@@ -546,11 +561,15 @@ def build_issue(site, idx):
             + "</div></section>"
         )
 
-    def nav_link(other, cls, label):
+    def rel_href(other):
+        return f"../{other.date:%Y}/{other.date:%m%d}.html"
+
+    def nav_link(other, cls, label, none_label):
         if not other:
-            return f'<span class="pn {cls} disabled"><span class="pn-l">{label}</span><span class="pn-t">없음</span></span>'
-        href = f"../{other.date:%Y}/{other.date:%m%d}.html"
-        return (f'<a class="pn {cls}" href="{href}"><span class="pn-l">{label} · {esc(other.md)}</span>'
+            return (f'<span class="pn {cls} disabled" aria-disabled="true">'
+                    f'<span class="pn-l">{none_label}</span></span>')
+        return (f'<a class="pn {cls}" href="{rel_href(other)}" rel="{cls}" data-key="{cls}">'
+                f'<span class="pn-l">{label} · {esc(other.md)}</span>'
                 f'<span class="pn-t">{esc(other.theme)}</span></a>')
 
     content = render(load_tpl("issue.html"), {
@@ -566,20 +585,24 @@ def build_issue(site, idx):
         "markets": markets_html(iss.markets, iss.date),
         "toc": toc,
         "sections": "".join(sections),
-        "prev": nav_link(prev_i, "prev", "← 이전 호"),
-        "next": nav_link(next_i, "next", "다음 호 →"),
+        "prev": nav_link(prev_i, "prev", "← 이전 호", "이전 호 없음"),
+        "next": nav_link(next_i, "next", "다음 호 →", "다음 호 없음"),
     })
 
     url = site.abs(iss.path)
     title = f"{site.name} · {iss.md} · {iss.theme}"
-    desc = " · ".join(iss.cats)
+    desc = issue_description(iss)
+    image = lead.get("img") or ""
+    published = f"{iss.date.isoformat()}T07:00:00+09:00"
     ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": title,
+        "description": desc,
         "url": url,
-        "datePublished": iss.date.isoformat(),
+        "datePublished": published,
         "inLanguage": "ko",
+        **({"image": image} if image else {}),
         "isPartOf": {"@type": "WebSite", "name": site.name, "url": site.abs("")},
         "mainEntity": {
             "@type": "ItemList",
@@ -597,7 +620,14 @@ def build_issue(site, idx):
         f'<meta property="og:description" content="{esc(desc)}">',
         f'<meta property="og:url" content="{esc(url)}">',
         f'<meta property="og:locale" content="ko_KR">',
-        f'<meta property="article:published_time" content="{iss.date.isoformat()}">',
+        f'<meta property="article:published_time" content="{published}">',
+        *([f'<meta property="og:image" content="{esc(image)}">'] if image else []),
+        f'<meta name="twitter:card" content="{"summary_large_image" if image else "summary"}">',
+        f'<meta name="twitter:title" content="{esc(title)}">',
+        f'<meta name="twitter:description" content="{esc(desc)}">',
+        *([f'<meta name="twitter:image" content="{esc(image)}">'] if image else []),
+        *([f'<link rel="prev" href="{rel_href(prev_i)}">'] if prev_i else []),
+        *([f'<link rel="next" href="{rel_href(next_i)}">'] if next_i else []),
         f'<script type="application/ld+json">{json_ld(ld)}</script>',
     ])
     write(iss.path, site.page(
@@ -686,7 +716,7 @@ def build_root_files(site):
 """)
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site.abs('sitemap.xml')}\n")
 
-    urls = [(site.abs(""), site.latest.date), (site.abs("newsletters/"), site.latest.date),
+    urls = [(site.abs("newsletters/"), site.latest.date),
             (site.abs("search/"), site.latest.date)]
     urls += [(site.abs(i.path), i.date) for i in reversed(site.issues)]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -715,6 +745,47 @@ def build_root_files(site):
                  "  </entry>"]
     feed.append("</feed>")
     write("feed.xml", "\n".join(feed) + "\n")
+
+    # RSS 2.0 (제목·링크·요약 description 만)
+    import email.utils
+    def rfc822(d):
+        return email.utils.format_datetime(dt.datetime(d.year, d.month, d.day, 7, 0, tzinfo=KST))
+    rss = ['<?xml version="1.0" encoding="utf-8"?>',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+           "<channel>",
+           f"  <title>{esc(site.name)}</title>",
+           f"  <link>{esc(site.abs('newsletters/'))}</link>",
+           f"  <description>{esc(site.cfg.get('description', site.name))}</description>",
+           "  <language>ko</language>",
+           f'  <atom:link href="{esc(site.abs("rss.xml"))}" rel="self" type="application/rss+xml"/>',
+           f"  <lastBuildDate>{rfc822(site.latest.date)}</lastBuildDate>"]
+    for iss in list(reversed(site.issues))[:FEED_LIMIT]:
+        u = site.abs(iss.path)
+        rss += ["  <item>",
+                f"    <title>{esc(iss.md)} · {esc(iss.theme)}</title>",
+                f"    <link>{esc(u)}</link>",
+                f'    <guid isPermaLink="true">{esc(u)}</guid>',
+                f"    <description>{esc(issue_description(iss))}</description>",
+                f"    <pubDate>{rfc822(iss.date)}</pubDate>",
+                "  </item>"]
+    rss += ["</channel>", "</rss>"]
+    write("rss.xml", "\n".join(rss) + "\n")
+
+    # /latest/ : 항상 최신 호로 가는 고정 주소
+    write("latest/index.html", f"""<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(site.name)} · 최신 호</title>
+<meta http-equiv="refresh" content="0; url=../{latest}">
+<link rel="canonical" href="{esc(site.abs(latest))}">
+<meta name="robots" content="noindex">
+<script>location.replace("../{latest}" + location.hash);</script>
+</head>
+<body><p><a href="../{latest}">최신 호({esc(site.latest.date_ko)}) 열기</a></p></body>
+</html>
+""")
     write(".nojekyll", "")
 
 

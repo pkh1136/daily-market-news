@@ -15,6 +15,17 @@
     }
   });
 
+  // ← / → : 이전 호 / 다음 호 (입력 중이거나 보조키를 누른 경우는 무시)
+  document.addEventListener("keydown", function (e) {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var t = e.target;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    var rel = e.key === "ArrowLeft" ? "prev" : e.key === "ArrowRight" ? "next" : null;
+    if (!rel) return;
+    var link = document.querySelector('a.pn[rel="' + rel + '"]');
+    if (link) { e.preventDefault(); location.href = link.href; }
+  });
+
   // ---------- 검색 ----------
   var input = document.getElementById("q");
   var results = document.getElementById("results");
