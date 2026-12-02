@@ -330,7 +330,7 @@ def story_html(it, kind, *, lazy=True):
     cls, en = CATEGORIES[it["cat"]]
     tag = "h2" if kind == "lead" else "h3"
     return (
-        f'<article class="st st-{kind} cat-{cls}">'
+        f'<article class="st st-{kind} cat-{cls}" data-cat="{esc(it["cat"])}" data-id="{esc(it["id"])}">'
         + thumb_html(it, cls, lazy=lazy)
         + '<div class="st-body">'
         + (f'<p class="kicker">{esc(it["cat"])}</p>' if kind == "lead" else "")
@@ -425,7 +425,7 @@ def build_issue(site, idx):
     lead = pick_lead(iss)
 
     toc = "".join(
-        f'<li class="cat-{CATEGORIES[c][0]}"><a href="#cat-{esc(c)}">'
+        f'<li class="cat-{CATEGORIES[c][0]}" data-cat="{esc(c)}" data-n="{len(items)}"><a href="#cat-{esc(c)}">'
         f'<span class="toc-name">{esc(c)}</span><span class="toc-n">{len(items)}</span></a></li>'
         for c, items in iss.sections
     )
@@ -436,7 +436,7 @@ def build_issue(site, idx):
         feat = next((it for it in rest if it.get("img")), rest[0])
         others = [it for it in rest if it is not feat]
         sections.append(
-            f'<section class="sec cat-{cls}" id="cat-{esc(c)}">'
+            f'<section class="sec cat-{cls}" id="cat-{esc(c)}" data-cat="{esc(c)}">'
             f'<header class="sec-head"><span class="chip">{esc(en)}</span>'
             f'<h2 class="sec-h">{esc(c)}</h2>'
             f'<a class="permalink" href="#cat-{esc(c)}">🔗 이 섹션 링크</a></header>'

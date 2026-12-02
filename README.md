@@ -19,6 +19,28 @@ git commit -m "2026-12-03 호"
 git push
 ```
 
+## 자동 검증 (`tools/validate.py`)
+
+GitHub Actions는 `python3 -m unittest discover -s tests` → `build.py` → `tools/validate.py` 순서로 실행하고, error가 하나라도 있으면 배포하지 않습니다. 로컬에서도 `python build.py; python tools/validate.py`로 같은 검사를 할 수 있습니다.
+
+| 코드 | 수준 | 검사 |
+|---|---|---|
+| COUNT_HEADER | error | 헤더 "기사 N건" = 본문 기사 수 = 데이터 기사 수 |
+| COUNT_TOC | error | 목차 섹션별 건수(합계 포함) = 섹션별 실제 기사 수 |
+| SECTION_EMPTY | error | 빈 섹션, 목차와 본문 섹션 불일치 |
+| REQUIRED | error | 제목·링크·매체·시각·분류 누락 |
+| URL_SCHEME | error | 기사 링크가 http(s)가 아님 |
+| DUP_URL | error | 같은 호 안 기사 URL 중복 |
+| MARKET_MATH | error | 종가−등락=전일 종가, 등락률 재계산 오차 0.01%p 이내, ▲▼ 방향 |
+| IMG_ALT | error | img에 alt 속성 없음(장식용은 `alt=""`로 명시) |
+| PREVNEXT | error | 이전/다음 호 링크(`rel=prev/next` 포함) 대상 파일 없음 |
+| HTTP_LINK | warning | https가 아닌 http 링크 |
+| DUP_TITLE | warning | 같은 호 안 제목 중복 |
+| FUTURE_TIME | warning | 기사 시각이 발행 시각(호 날짜 07:00 KST)보다 뒤 |
+| TIME_FORMAT | warning | 기사 시각이 `MM/DD HH:MM` 형식이 아님 |
+| SOURCE_SHARE | warning | 한 매체 비중 60% 초과 |
+| MARKET_MISSING | warning | 시황표 값 수집 실패("–" 표시), 산술 검증용 등락 포인트 없음 |
+
 ## 데이터 스키마 (`data/YYYY-MM-DD.json`)
 
 ```json
