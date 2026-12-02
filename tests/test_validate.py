@@ -36,6 +36,18 @@ class ValidateTest(unittest.TestCase):
         m = [{"name": "코스닥", "value": "731.72", "change": "-0.66%", "delta": "-4.83", "dir": "up"}]
         self.assertIn("MARKET_MATH", codes(issue(markets=m)))
 
+    def test_yield_bp(self):
+        ok = [{"name": "국고채 3년", "value": "3.687%", "change": "+1.5bp", "delta": "+1.5", "dir": "up",
+               "unit": "pct", "prev": 3.672}]
+        self.assertEqual(codes(issue(markets=ok)), [])
+        bad = [dict(ok[0], prev=3.60)]
+        self.assertIn("MARKET_MATH", codes(issue(markets=bad)))
+
+    def test_integer_display_rounding(self):
+        m = [{"name": "비트코인", "value": "59,536", "change": "-0.71%", "delta": "-424", "dir": "down",
+              "prev": 59959.48}]
+        self.assertEqual(codes(issue(markets=m)), [])
+
     def test_market_missing_value(self):
         m = [{"name": "국고채 3년", "value": "–", "change": "–", "dir": "flat"}]
         self.assertEqual(codes(issue(markets=m)), ["MARKET_MISSING"])

@@ -139,7 +139,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .deck:empty { display: none; }
 
 .front-grid {
-  display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(250px, 1fr); gap: 32px;
+  display: grid; grid-template-columns: minmax(0, 2fr) minmax(310px, 1fr); gap: 32px;
   padding: 26px 0 30px; border-bottom: 2px solid var(--rule);
 }
 .rail { border-left: 1px solid var(--line); padding-left: 28px; display: flex; flex-direction: column; gap: 26px; }
@@ -209,7 +209,7 @@ a.thumb:hover .photo, a.thumb:hover .flag img { transform: scale(1.03); }
 .mk-flag { width: 18px; height: 13px; object-fit: cover; flex: none; box-shadow: 0 0 0 1px var(--line); }
 .mk-note { display: block; margin: 2px 0 0 25px; font-size: 11px; font-weight: 500; color: var(--muted); }
 .markets .num { text-align: right; }
-.mk-val { font-size: 14px; font-weight: 600; padding-left: 8px !important; }
+.mk-val { font-size: 14px; font-weight: 600; padding-left: 8px !important; white-space: nowrap; }
 .chg { white-space: nowrap; padding-left: 10px !important; }
 .mk-pct { display: block; font-size: 13px; font-weight: 700; }
 .mk-pct span { font-size: 9px; }
@@ -217,6 +217,29 @@ a.thumb:hover .photo, a.thumb:hover .flag img { transform: scale(1.03); }
 .chg.up { color: var(--up); }
 .chg.down { color: var(--down); }
 .chg.flat { color: var(--flat); }
+.mk-group th {
+  padding: 12px 0 4px; font-size: 11px; font-weight: 800; letter-spacing: .08em; color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+.markets tbody:first-of-type .mk-group th { padding-top: 6px; }
+.mk-flag-none { display: inline-block; width: 18px; height: 13px; box-shadow: none; }
+.mk-missing { color: var(--muted); }
+.is-missing th { color: var(--muted); }
+.mk-note { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
+.spark { display: block; overflow: visible; }
+.spark polyline { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.spark .sp-all { stroke: var(--muted); stroke-width: 1; opacity: .55; }
+.spark .sp-5 { stroke-width: 1.6; }
+.spark.up .sp-5, .spark.up circle { stroke: var(--up); fill: var(--up); }
+.spark.down .sp-5, .spark.down circle { stroke: var(--down); fill: var(--down); }
+.spark.flat .sp-5, .spark.flat circle { stroke: var(--flat); fill: var(--flat); }
+.spark .sp-5 { fill: none; }
+.mk-streak { font-size: 11px; font-weight: 700; }
+.mk-streak.up { color: var(--up); }
+.mk-streak.down { color: var(--down); }
+.mk-basis, .mk-legend, .mk-foot { margin-top: 8px; font-size: 11px; line-height: 1.55; color: var(--muted); }
+.mk-legend .up { color: var(--up); font-weight: 700; }
+.mk-legend .down { color: var(--down); font-weight: 700; }
 .toc ol { border-top: 1px solid var(--rule); }
 .toc li { border-bottom: 1px solid var(--line); }
 .toc a {

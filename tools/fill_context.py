@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""각 호(data/YYYY-MM-DD.json)에 전 거래일 지수 종가(markets)와 서울 날씨(weather)를 채운다.
+"""각 호(data/YYYY-MM-DD.json)에 전 거래일 시황(markets)과 서울 날씨(weather)를 채운다.
 
-  python tools/fill_context.py                     # 모든 호, 비어 있는 것만 (결과만 출력)
-  python tools/fill_context.py --write             # data/*.json 에 기록
-  python tools/fill_context.py --write --recent 7  # 최근 7개 호만 (빌드 때 사용)
-  python tools/fill_context.py --write --force-markets 2026-12-02   # 그 날짜의 markets 를 다시 계산
+  python tools/fill_context.py                       # 비어 있는 것만 (결과만 출력)
+  python tools/fill_context.py --write               # data/*.json 에 기록
+  python tools/fill_context.py --write --recent 7    # 최근 7개 호만 (빌드 때 사용)
+  python tools/fill_context.py --write --force-markets 2026-12-02   # 그 날짜 markets 를 다시 계산
+  python tools/fill_context.py --write --backfill    # 확장 지표(환율·금리 등)를 과거 호에도 채움 (승인 후에만)
 
-- 지수: 아침에 나오는 호이므로, 호 날짜보다 앞선 가장 최근 거래일의 종가를 쓴다.
-  코스피·코스닥은 네이버 금융, 다우존스·나스닥·S&P500은 Yahoo Finance 일별 시세.
-- 날씨: Open-Meteo 일별 예보(서울 시청 좌표)에서 호 날짜의 날씨·최저/최고기온·강수확률.
-표준 라이브러리만 사용. 가져오지 못한 값은 비워 둔다(빌드는 막지 않는다).
+시황
+- 아침에 나오는 호이므로, 호 날짜보다 앞선 가장 최근 거래일의 종가를 쓴다.
+- 출처는 기존 두 곳만 쓴다: 네이버 금융(국내 지수·원/달러·국고채·미 국채), Yahoo Finance 일별 시세(그 밖).
+- 기본 지표 5종(CORE)은 모든 호에, 확장 지표(EXTENDED)는 EXTENDED_FROM 이후 호에만 채운다
+  (과거 호 데이터는 --backfill 을 줄 때만 바꾼다).
+- 값을 가져오지 못하면 행을 지우지 않고 값 "–" 로 남기고 경고를 출력한다.
+- 행마다 close/prev(숫자)·delta·change·asof·hist(최근 20거래일 종가)를 기록해 tools/validate.py 가 산술을 검산한다.
+날씨: Open-Meteo 일별 예보(서울 시청 좌표).
+표준 라이브러리만 사용.
 """
 import argparse
 import datetime as dt
@@ -17,28 +23,42 @@ import glob
 import json
 import os
 import sys
+import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Referer": "https://m.stock.naver.com/"}
 SEOUL = (37.5665, 126.9780)
-MAX_GAP_DAYS = 6  # 이보다 오래된 종가밖에 없으면 비워 둔다
+MAX_GAP_DAYS = 6       # 이보다 오래된 종가밖에 없으면 "–"
+HIST_N = 20            # 스파크라인용 최근 종가 개수
+EXTENDED_FROM = dt.date(2026, 12, 2)
 
-# (표시 이름, 출처, 코드, 실패 시 Yahoo 대체 코드)
-INDICES = [
-    ("코스피", "naver", "KOSPI", "^KS11"),
-    ("코스닥", "naver", "KOSDAQ", "^KQ11"),
-    ("다우존스", "yahoo", "^DJI", None),
-    ("나스닥", "yahoo", "^IXIC", None),
-    ("S&P500", "yahoo", "^GSPC", None),
+# 이름, 그룹, 국가(국기), 단위, 출처, 코드, 대체(Yahoo), 소수 자릿수
+#   단위: pt(지수) / krw(원) / usd($) / pct(금리 %, 변동은 bp)
+CORE = [
+    ("코스피", "index", "kr", "pt", "naver_index", "KOSPI", "^KS11", 2),
+    ("코스닥", "index", "kr", "pt", "naver_index", "KOSDAQ", "^KQ11", 2),
+    ("다우존스", "index", "us", "pt", "yahoo", "^DJI", None, 2),
+    ("나스닥", "index", "us", "pt", "yahoo", "^IXIC", None, 2),
+    ("S&P500", "index", "us", "pt", "yahoo", "^GSPC", None, 2),
 ]
-NAMES = [n for n, *_ in INDICES]
-
-
-def src_of(name):
-    return next(s for n, s, *_ in INDICES if n == name)
+EXTENDED = [
+    ("필라델피아 반도체", "index", "us", "pt", "yahoo", "^SOX", None, 2),
+    ("원/달러", "fxrate", "kr", "krw", "naver_fx", "FX_USDKRW", "KRW=X", 2),
+    ("국고채 3년", "fxrate", "kr", "pct", "naver_bond", "KR3YT=RR", None, 3),
+    ("국고채 10년", "fxrate", "kr", "pct", "naver_bond", "KR10YT=RR", None, 3),
+    ("미 국채 10년", "fxrate", "us", "pct", "naver_bond", "US10YT=RR", "^TNX", 3),
+    ("달러인덱스", "fxrate", "us", "pt", "yahoo", "DX-Y.NYB", None, 2),
+    ("WTI", "cmdty", "us", "usd", "yahoo", "CL=F", None, 2),
+    ("금", "cmdty", "us", "usd", "yahoo", "GC=F", None, 1),
+    ("VIX", "cmdty", "us", "pt", "yahoo", "^VIX", None, 2),
+    ("비트코인", "cmdty", None, "usd", "yahoo", "BTC-USD", None, 0),
+]
+SPECS = CORE + EXTENDED
+CORE_NAMES = [s[0] for s in CORE]
 
 WMO = {
     0: ("☀️", "맑음"), 1: ("🌤️", "대체로 맑음"), 2: ("⛅", "구름 조금"), 3: ("☁️", "흐림"),
@@ -54,6 +74,10 @@ WMO = {
 }
 
 
+def warn(msg):
+    print("경고:", msg, file=sys.stderr)
+
+
 def get_json(url, timeout=20):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
         return json.load(r)
@@ -63,58 +87,97 @@ def num(s):
     return float(str(s).replace(",", ""))
 
 
-def series_naver(code, pages=2):
-    """{date: (close, pct, point_change)}"""
+# ---------------------------------------------------------------- 시세: {date: close}  (등락은 연속 종가로 계산)
+def series_naver_index(code):
     out = {}
-    for page in range(1, pages + 1):
-        rows = get_json(f"https://m.stock.naver.com/api/index/{code}/price?pageSize=60&page={page}")
+    for page in (1, 2):
+        for r in get_json(f"https://m.stock.naver.com/api/index/{code}/price?pageSize=60&page={page}"):
+            out[dt.date.fromisoformat(r["localTradedAt"][:10])] = num(r["closePrice"])
+    return out
+
+
+def series_naver_market(category, code):
+    out = {}
+    for page in (1, 2, 3):
+        q = urllib.parse.urlencode({"category": category, "reutersCode": code, "page": page})
+        d = get_json(f"https://m.stock.naver.com/front-api/marketIndex/prices?{q}")
+        rows = d.get("result") or []
         for r in rows:
-            close, pct = num(r["closePrice"]), num(r["fluctuationsRatio"])
-            pt = abs(num(r["compareToPreviousClosePrice"])) * (1 if pct >= 0 else -1)
-            out[dt.date.fromisoformat(r["localTradedAt"])] = (close, pct, pt)
+            day = dt.date.fromisoformat(r["localTradedAt"][:10])
+            out.setdefault(day, num(r["closePrice"]))
+        if not rows:
+            break
     return out
 
 
 def series_yahoo(sym):
-    q = urllib.request.quote(sym, safe="")
-    d = get_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{q}?range=6mo&interval=1d")
-    r = d["chart"]["result"][0]
+    q = urllib.parse.quote(sym, safe="")
+    r = get_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{q}?range=6mo&interval=1d")["chart"]["result"][0]
     off = r["meta"].get("gmtoffset", 0)
-    closes = r["indicators"]["quote"][0]["close"]
-    pts = []
-    for t, c in zip(r["timestamp"], closes):
+    out = {}
+    for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]):
         if c is None:
             continue
-        day = (dt.datetime.fromtimestamp(t + off, dt.timezone.utc)).date()
-        pts.append((day, float(c)))
-    out = {}
-    for (d0, c0), (d1, c1) in zip(pts, pts[1:]):
-        out[d1] = (c1, (c1 / c0 - 1) * 100, c1 - c0)
+        day = dt.datetime.fromtimestamp(t + off, dt.timezone.utc).date()
+        out.setdefault(day, float(c))  # 같은 날짜가 두 번이면 앞의 것(확정 일봉), 뒤는 진행 중인 봉
     return out
 
 
-def markets_for(day, series):
-    rows = []
-    for name, _, code, _alt in INDICES:
-        s = series.get(code) or {}
-        prior = [d for d in s if d < day]
-        if not prior:
-            continue
-        d = max(prior)
-        if (day - d).days > MAX_GAP_DAYS:
-            continue
-        close, pct, pt = s[d]
-        pct = round(pct, 2)
-        rows.append({
-            "name": name,
-            "value": f"{close:,.2f}",
-            "change": f"{pct:+.2f}%",
-            "delta": f"{pt:+,.2f}",
-            "dir": "up" if pct > 0 else "down" if pct < 0 else "flat",
-            "asof": d.isoformat(),
-            "cc": "kr" if src_of(name) == "naver" else "us",
-        })
-    return rows
+def fetch(spec):
+    name, _g, _cc, _u, src, code, alt, _nd = spec
+    try:
+        if src == "naver_index":
+            return series_naver_index(code), "네이버"
+        if src == "naver_fx":
+            return series_naver_market("exchange", code), "네이버(하나은행 고시)"
+        if src == "naver_bond":
+            return series_naver_market("bond", code), "네이버"
+        return series_yahoo(code), "Yahoo"
+    except Exception as e:  # noqa: BLE001
+        warn(f"{name} 가져오기 실패: {type(e).__name__} {e}")
+        if alt:
+            try:
+                s = series_yahoo(alt)
+                warn(f"  → {name}: Yahoo {alt}로 대체")
+                return s, "Yahoo"
+            except Exception as e2:  # noqa: BLE001
+                warn(f"  → {name} 대체도 실패: {type(e2).__name__} {e2}")
+        return {}, None
+
+
+def fmt(x, nd):
+    return f"{x:,.{nd}f}"
+
+
+def row_for(day, spec, series, srcname):
+    name, group, cc, unit, *_rest, nd = spec
+    base = {"name": name, "group": group, "unit": unit}
+    if cc:
+        base["cc"] = cc
+    days = sorted(d for d in series if d < day)
+    if len(days) < 2 or (day - days[-1]).days > MAX_GAP_DAYS:
+        warn(f"{day} {name}: 종가 없음 → '–'")
+        return {**base, "value": "–", "change": "–", "dir": "flat"}
+    d1, d0 = days[-1], days[-2]
+    c1, c0 = series[d1], series[d0]
+    delta = c1 - c0
+    if unit == "pct":   # 금리: 변동을 bp 로
+        bp = round(delta * 100, 1)
+        change = f"{bp:+.1f}bp"
+        delta_s = f"{bp:+.1f}"
+        dir_ = "up" if bp > 0 else "down" if bp < 0 else "flat"
+        value = f"{c1:.{nd}f}%"
+    else:
+        pct = round(delta / c0 * 100, 2)
+        dl = round(delta, nd)
+        change = f"{pct:+.2f}%"
+        delta_s = f"{dl:+,.{nd}f}"
+        dir_ = "up" if dl > 0 else "down" if dl < 0 else "flat"
+        value = fmt(c1, nd)
+    hist = [round(series[d], 4) for d in days[-HIST_N:]]
+    return {**base, "value": value, "change": change, "delta": delta_s, "dir": dir_,
+            "close": round(c1, 4), "prev": round(c0, 4), "asof": d1.isoformat(),
+            "hist": hist, "src": srcname}
 
 
 def weather_series(first, last):
@@ -140,10 +203,33 @@ def weather_series(first, last):
     return out
 
 
+def wanted_specs(day, backfill):
+    return SPECS if (backfill or day >= EXTENDED_FROM) else CORE
+
+
+def needs_markets(d, backfill):
+    """비었거나, 자동으로 채운 표인데 원하는 지표가 빠졌거나, 검산용 필드가 없거나, '–' 행이 있으면 다시 채운다."""
+    m = d.get("markets") or []
+    if not m:
+        return True
+    auto = all(isinstance(x, dict) and x.get("asof") for x in m if x.get("value") != "–")
+    if not auto:
+        return False  # 사람이 직접 넣은 표는 건드리지 않는다
+    day = dt.date.fromisoformat(d["date"])
+    names = {x.get("name") for x in m}
+    want = {s[0] for s in wanted_specs(day, backfill)}
+    if not want <= names:
+        return True
+    if any(x.get("value") == "–" for x in m):
+        return True
+    return day >= EXTENDED_FROM and any("prev" not in x or "hist" not in x for x in m)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--recent", type=int, default=0)
+    ap.add_argument("--backfill", action="store_true", help="확장 지표를 과거 호에도 채움(승인 후에만)")
     ap.add_argument("--force-markets", nargs="*", default=[], metavar="YYYY-MM-DD")
     ap.add_argument("--force-weather", nargs="*", default=[], metavar="YYYY-MM-DD")
     a = ap.parse_args()
@@ -162,44 +248,33 @@ def main():
             docs.pop(f, None)
     if not docs:
         return
-    def incomplete(d):  # 비었거나, 자동으로 채운 지수 중 빠진 것이 있으면 다시 채운다
-        m = d.get("markets") or []
-        auto = m and all(isinstance(x, dict) and x.get("asof") for x in m)
-        return not m or (auto and ({x.get("name") for x in m} != set(NAMES)
-                                   or any("delta" not in x for x in m)))
-    need_m = [f for f, d in docs.items() if incomplete(d) or d["date"] in a.force_markets]
+    need_m = [f for f, d in docs.items() if needs_markets(d, a.backfill) or d["date"] in a.force_markets]
     need_w = [f for f, d in docs.items() if not d.get("weather") or d["date"] in a.force_weather]
-    print(f"{len(docs)}개 호, 지수 필요 {len(need_m)}, 날씨 필요 {len(need_w)}", file=sys.stderr)
+    print(f"{len(docs)}개 호, 시황 필요 {len(need_m)}, 날씨 필요 {len(need_w)}", file=sys.stderr)
 
     series = {}
     if need_m:
-        for name, src, code, alt in INDICES:
-            try:
-                series[code] = series_naver(code) if src == "naver" else series_yahoo(code)
-            except Exception as e:  # noqa: BLE001
-                print(f"지수 {name} 가져오기 실패: {type(e).__name__} {e}", file=sys.stderr)
-                if alt:
-                    try:
-                        series[code] = series_yahoo(alt)
-                        print(f"  → {name}: Yahoo {alt}로 대체", file=sys.stderr)
-                    except Exception as e2:  # noqa: BLE001
-                        print(f"  → {name} 대체도 실패: {type(e2).__name__} {e2}", file=sys.stderr)
+        specs = {s for f in need_m for s in wanted_specs(dt.date.fromisoformat(docs[f]["date"]), a.backfill)}
+        for spec in SPECS:
+            if spec in specs:
+                series[spec[0]] = fetch(spec)
     wx = {}
     if need_w:
         days = [dt.date.fromisoformat(docs[f]["date"]) for f in need_w]
         try:
             wx = weather_series(min(days), max(days))
         except Exception as e:  # noqa: BLE001
-            print(f"날씨 가져오기 실패: {type(e).__name__} {e}", file=sys.stderr)
+            warn(f"날씨 가져오기 실패: {type(e).__name__} {e}")
 
     changed = set()
     for f in need_m:
         d = docs[f]
-        rows = markets_for(dt.date.fromisoformat(d["date"]), series)
-        if rows:
+        day = dt.date.fromisoformat(d["date"])
+        rows = [row_for(day, s, *series.get(s[0], ({}, None))) for s in wanted_specs(day, a.backfill)]
+        if any(r["value"] != "–" for r in rows):
             d["markets"] = rows
             changed.add(f)
-        print(d["date"], "markets", " | ".join(f'{r["name"]} {r["value"]} {r["change"]} ({r["asof"]})' for r in rows) or "없음")
+        print(d["date"], "markets", " | ".join(f'{r["name"]} {r["value"]} {r["change"]}' for r in rows))
     for f in need_w:
         d = docs[f]
         w = wx.get(dt.date.fromisoformat(d["date"]))

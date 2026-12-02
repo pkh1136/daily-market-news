@@ -109,10 +109,16 @@ def check_data(d, fname, rep):
             rep.add("MARKET_MISSING", where, "등락 포인트(delta) 없어 산술 검증 생략")
             continue
         delta = num(m["delta"])
-        if m.get("unit") == "bp":  # 금리: 값(%)과 변동(bp)
+        # 표시 자릿수만큼의 반올림 오차는 허용한다(예: 비트코인은 정수 표시)
+        dec = len(str(m["value"]).replace("%", "").split(".")[1]) if "." in str(m["value"]) else 0
+        tol = 1.01 * 10 ** -dec
+        if m.get("unit") == "pct":  # 금리: 값(%)과 변동(bp)
             prev = val - delta / 100
-            if m.get("prev") is not None and abs(prev - float(m["prev"])) > 0.005:
+            if m.get("prev") is not None and abs(prev - float(m["prev"])) > tol + 0.0005:
                 rep.add("MARKET_MATH", where, f"값-변동={prev:.3f} ≠ 전일 {m['prev']}")
+            want = {"up": delta > 0, "down": delta < 0, "flat": delta == 0}.get(m.get("dir"))
+            if want is False:
+                rep.add("MARKET_MATH", where, f"dir={m.get('dir')} 인데 변동 {delta:+}bp")
             continue
         prev = val - delta
         if prev <= 0:
@@ -125,7 +131,7 @@ def check_data(d, fname, rep):
         calc = delta / prev * 100
         if abs(calc - pct) > 0.01 + 1e-9:
             rep.add("MARKET_MATH", where, f"표기 {pct:+.2f}% vs 재계산 {calc:+.4f}% (전일 {prev:,.2f})")
-        if m.get("prev") is not None and abs(prev - float(m["prev"])) > 0.011:
+        if m.get("prev") is not None and abs(prev - float(m["prev"])) > 2 * tol:
             rep.add("MARKET_MATH", where, f"종가-등락={prev:,.2f} ≠ 기록된 전일 {float(m['prev']):,.2f}")
         want = {"up": delta > 0, "down": delta < 0, "flat": delta == 0}.get(m.get("dir"))
         if want is False:

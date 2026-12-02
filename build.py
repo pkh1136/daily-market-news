@@ -14,7 +14,9 @@ import shutil
 import sys
 from urllib.parse import urlsplit
 
-from textutil import country_of, normalize_title, item_datetime, KST
+from textutil import country_of, normalize_title, item_datetime, KST, COUNTRY_NAMES
+
+COUNTRY_KO = {**COUNTRY_NAMES, "kr": "한국"}
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT, "data")
@@ -355,6 +357,8 @@ def weather_html(w):
 
 MARKET_CC = {"코스피": "kr", "KOSPI": "kr", "코스닥": "kr", "KOSDAQ": "kr",
              "다우존스": "us", "나스닥": "us", "S&P500": "us", "S&P 500": "us"}
+MARKET_GROUPS = [("index", "주가지수"), ("fxrate", "환율·금리"), ("cmdty", "원자재·위험지표")]
+DIR_WORD = {"up": "상승", "down": "하락", "flat": "보합"}
 
 
 def asof_date(m, issue_date):
@@ -378,34 +382,131 @@ def ko_day(d, weekday=True):
     return f"{d.month}월 {d.day}일" + (f"({WEEKDAYS[d.weekday()]})" if weekday else "")
 
 
+def us_dst(d):
+    """미국 서머타임: 3월 둘째 일요일 ~ 11월 첫째 일요일."""
+    def nth_sunday(month, n):
+        first = dt.date(d.year, month, 1)
+        return first + dt.timedelta(days=(6 - first.weekday()) % 7 + 7 * (n - 1))
+    return nth_sunday(3, 2) <= d < nth_sunday(11, 1)
+
+
+def us_close_kst(d):
+    """미국 장 마감(16:00 ET)을 한국시간으로: 다음 날 06:00(서머타임이면 05:00)."""
+    return d + dt.timedelta(days=1), (5 if us_dst(d) else 6)
+
+
+def streak(hist):
+    """연속 상승/하락 거래일 수: (+n | -n | 0)."""
+    if not hist or len(hist) < 2:
+        return 0
+    diffs = [b - a for a, b in zip(hist, hist[1:])]
+    sign = 1 if diffs[-1] > 0 else -1 if diffs[-1] < 0 else 0
+    if sign == 0:
+        return 0
+    n = 0
+    for x in reversed(diffs):
+        if (x > 0 and sign > 0) or (x < 0 and sign < 0):
+            n += 1
+        else:
+            break
+    return n * sign
+
+
+def sparkline(hist, dir_, w=64, h=16):
+    """외부 라이브러리 없이 인라인 SVG. 최근 20거래일, 마지막 5거래일 구간은 진하게."""
+    pts = [float(x) for x in (hist or []) if isinstance(x, (int, float))]
+    if len(pts) < 3:
+        return ""
+    lo, hi = min(pts), max(pts)
+    span = (hi - lo) or 1
+    step = w / (len(pts) - 1)
+    xy = [(round(i * step, 1), round(h - 1 - (p - lo) / span * (h - 2), 1)) for i, p in enumerate(pts)]
+    poly = " ".join(f"{x},{y}" for x, y in xy)
+    last5 = " ".join(f"{x},{y}" for x, y in xy[-5:])
+    lx, ly = xy[-1]
+    return (f'<svg class="spark {esc(dir_)}" viewBox="0 0 {w} {h}" width="{w}" height="{h}" aria-hidden="true" focusable="false">'
+            f'<polyline class="sp-all" points="{poly}"/><polyline class="sp-5" points="{last5}"/>'
+            f'<circle cx="{lx}" cy="{ly}" r="1.8"/></svg>')
+
+
+def market_row(m, d, common):
+    arrow = {"up": "▲", "down": "▼", "flat": "–"}
+    dir_ = m.get("dir") if m.get("dir") in arrow else "flat"
+    missing = m.get("value") in (None, "", "–")
+    cc = m.get("cc") or MARKET_CC.get(m["name"])
+    flag = (f'<img class="mk-flag" src="https://flagcdn.com/w40/{esc(cc)}.png" alt="{esc(COUNTRY_KO.get(cc, cc))}" '
+            f'width="18" height="13" loading="lazy" decoding="async">' if cc else '<span class="mk-flag mk-flag-none" aria-hidden="true"></span>')
+    sub = []
+    if d and common and d != common:
+        sub.append(f'{esc(ko_day(d, False))} 종가')
+    if m.get("group", "index") == "index" and not missing:
+        s = streak(m.get("hist"))
+        sl = sparkline(m.get("hist"), dir_)
+        if sl:
+            sub.append(sl)
+        if abs(s) >= 2:
+            sub.append(f'<span class="mk-streak {"up" if s > 0 else "down"}">{abs(s)}일 연속 {"상승" if s > 0 else "하락"}</span>')
+    note = f'<span class="mk-note">{" ".join(sub)}</span>' if sub else ""
+    if missing:
+        val = '<td class="num mk-val mk-missing">–</td>'
+        chg = '<td class="num chg flat"><span class="mk-pct">–</span><span class="sr-only">값 없음</span></td>'
+    else:
+        delta = m.get("delta")
+        unit_suffix = "bp" if m.get("unit") == "pct" else ""
+        pt = (f'<span class="mk-pt">{esc(delta)}{unit_suffix}</span>' if delta and m.get("unit") != "pct" else "")
+        val = f'<td class="num mk-val">{esc(m["value"])}</td>'
+        chg = (f'<td class="num chg {esc(dir_)}"><span class="mk-pct"><span aria-hidden="true">{arrow[dir_]}</span>'
+               f'<span class="sr-only">{DIR_WORD[dir_]}</span> {esc(m["change"])}</span>{pt}</td>')
+    return (f'<tr class="{"is-missing" if missing else ""}"><th scope="row"><span class="mk-name">{flag}{esc(m["name"])}</span>{note}</th>'
+            f'{val}{chg}</tr>')
+
+
 def markets_html(markets, issue_date):
-    """investing.com식: 국기+지수명, 종가, 등락률(아래에 포인트). 가장 최근 종가일은 머리에 한 번,
-    그보다 이른 날의 종가(휴장 등)만 그 줄에 따로 표시."""
+    """시황표. 가장 최근 종가일은 머리에 한 번, 그보다 이른 날의 종가(휴장 등)만 그 줄에 따로 표시.
+    한국·미국 장 마감 기준 시각과 색 범례를 표 아래에 둔다."""
     if not markets:
         return ""
-    arrow = {"up": "▲", "down": "▼", "flat": "–"}
     dates = [asof_date(m, issue_date) for m in markets]
     known = [d for d in dates if d]
-    common = max(known) if known else None  # 가장 최근 종가일을 머리에, 그보다 이른 줄(휴장 등)만 따로 표시
-    rows = []
+    common = max(known) if known else None
+    groups = {}
     for m, d in zip(markets, dates):
-        cc = m.get("cc") or MARKET_CC.get(m["name"])
-        flag = (f'<img class="mk-flag" src="https://flagcdn.com/w40/{esc(cc)}.png" alt="" width="18" height="13" '
-                f'loading="lazy">' if cc else "")
-        note = f'<span class="mk-note">{esc(ko_day(d, False))} 종가</span>' if d and common and d != common else ""
-        delta = f'<span class="mk-pt">{esc(m["delta"])}</span>' if m.get("delta") else ""
-        rows.append(
-            f'<tr><th scope="row"><span class="mk-name">{flag}{esc(m["name"])}</span>{note}</th>'
-            f'<td class="num mk-val">{esc(m["value"])}</td>'
-            f'<td class="num chg {esc(m["dir"])}"><span class="mk-pct"><span aria-hidden="true">{arrow[m["dir"]]}</span> '
-            f'{esc(m["change"])}</span>{delta}</td></tr>'
-        )
+        groups.setdefault(m.get("group", "index"), []).append((m, d))
+    bodies = []
+    multi = len(groups) > 1
+    for key, label in MARKET_GROUPS:
+        rows = groups.get(key)
+        if not rows:
+            continue
+        head = (f'<tr class="mk-group"><th scope="rowgroup" colspan="3">{esc(label)}</th></tr>' if multi else "")
+        bodies.append(f'<tbody>{head}{"".join(market_row(m, d, common) for m, d in rows)}</tbody>')
+    # 기준 시각
+    kr_d = max((d for m, d in zip(markets, dates) if d and (m.get("cc") or MARKET_CC.get(m["name"])) == "kr"
+                and m.get("group", "index") == "index"), default=None)
+    us_d = max((d for m, d in zip(markets, dates) if d and (m.get("cc") or MARKET_CC.get(m["name"])) == "us"
+                and m.get("group", "index") == "index"), default=None)
+    basis = []
+    if kr_d:
+        basis.append(f'한국 {esc(ko_day(kr_d))} 15:30 KST 장 마감')
+    if us_d:
+        kd, kh = us_close_kst(us_d)
+        basis.append(f'미국 {esc(ko_day(us_d))} 16:00 ET 마감(한국시간 {esc(ko_day(kd, False))} {kh:02d}:00)')
+    extra = ""
+    if multi:
+        extra = ('<p class="mk-foot">환율은 하나은행 고시, 금리는 장 마감 수익률(변동 bp=0.01%p), '
+                 '원자재·달러인덱스는 뉴욕 선물·지수 종가, 비트코인은 UTC 일봉 종가.</p>')
     stamp = f'<span class="mk-asof">{esc(ko_day(common))} 종가</span>' if common else ""
+    cap = f'{ko_day(common)} 종가 기준 시황' if common else "시황"
     return (
         '<section class="markets" aria-labelledby="markets-h">'
         f'<div class="mk-head"><h2 class="rail-h" id="markets-h">Markets</h2>{stamp}</div>'
-        '<table><thead class="sr-only"><tr><th scope="col">지수</th><th scope="col">종가</th>'
-        f'<th scope="col">등락</th></tr></thead><tbody>{"".join(rows)}</tbody></table></section>'
+        f'<table><caption class="sr-only">{esc(cap)}</caption>'
+        '<thead class="sr-only"><tr><th scope="col">지표</th><th scope="col">종가</th>'
+        f'<th scope="col">등락</th></tr></thead>{"".join(bodies)}</table>'
+        f'<p class="mk-basis">{" · ".join(basis)}</p>'
+        '<p class="mk-legend"><span class="up">▲ 상승</span> <span class="down">▼ 하락</span> '
+        '<span class="muted">· 한국식 색 표기(상승 빨강, 하락 파랑)</span></p>'
+        f'{extra}</section>'
     )
 
 
