@@ -80,6 +80,7 @@
   if (!input || !results) return;
   var status = document.getElementById("status");
   var catSel = document.getElementById("cat");
+  var srcSel = document.getElementById("src");
   var root = document.documentElement.getAttribute("data-root") || "";
   var data = [];
   var LIMIT = 200;
@@ -115,14 +116,16 @@
   function run() {
     var q = input.value.trim().toLowerCase();
     var cat = catSel ? catSel.value : "";
+    var src = srcSel ? srcSel.value : "";
     var terms = q.split(/\s+/).filter(Boolean);
     results.textContent = "";
-    if (!terms.length && !cat) {
+    if (!terms.length && !cat && !src) {
       status.textContent = "기사 " + data.length + "건에서 제목을 검색합니다.";
       return;
     }
     var hits = data.filter(function (r) {
       if (cat && r.c !== cat) return false;
+      if (src && r.s !== src) return false;
       var t = r.t.toLowerCase();
       return terms.every(function (w) { return t.indexOf(w) !== -1; });
     });
@@ -137,9 +140,9 @@
       if (href) { a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; }
       highlight(a, r.t, terms);
       li.appendChild(a);
-      var meta = el("span", "r-meta", r.s + " · " + r.c + " · ");
-      var issue = el("a", null, fmtDate(r.d) + " 호");
-      issue.href = root + r.p + "#cat-" + encodeURIComponent(r.c);
+      var meta = el("span", "r-meta", r.s + " · " + r.c + (r.tm ? " · " + r.tm : "") + " · ");
+      var issue = el("a", null, fmtDate(r.d) + " 호에서 보기");
+      issue.href = root + r.p + (r.i ? "#art-" + encodeURIComponent(r.i) : "");
       meta.appendChild(issue);
       li.appendChild(meta);
       frag.appendChild(li);
@@ -151,6 +154,7 @@
     var p = new URLSearchParams();
     if (input.value.trim()) p.set("q", input.value.trim());
     if (catSel && catSel.value) p.set("cat", catSel.value);
+    if (srcSel && srcSel.value) p.set("src", srcSel.value);
     var s = p.toString();
     history.replaceState(null, "", location.pathname + (s ? "?" + s : ""));
   }
@@ -161,6 +165,7 @@
     timer = setTimeout(function () { run(); syncUrl(); }, 120);
   });
   if (catSel) catSel.addEventListener("change", function () { run(); syncUrl(); });
+  if (srcSel) srcSel.addEventListener("change", function () { run(); syncUrl(); });
   input.form.addEventListener("submit", function (e) { e.preventDefault(); run(); syncUrl(); });
 
   fetch(root + "search.json", { cache: "no-cache" })
@@ -170,9 +175,16 @@
       var cats = [];
       data.forEach(function (r) { if (cats.indexOf(r.c) === -1) cats.push(r.c); });
       cats.forEach(function (c) { catSel.appendChild(new Option(c, c)); });
+      if (srcSel) {
+        var cnt = {};
+        data.forEach(function (r) { cnt[r.s] = (cnt[r.s] || 0) + 1; });
+        Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a] || a.localeCompare(b); })
+          .forEach(function (s) { srcSel.appendChild(new Option(s + " (" + cnt[s] + ")", s)); });
+      }
       var params = new URLSearchParams(location.search);
       input.value = params.get("q") || "";
       if (params.get("cat")) catSel.value = params.get("cat");
+      if (srcSel && params.get("src")) srcSel.value = params.get("src");
       run();
       if (!input.value) input.focus();
     })

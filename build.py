@@ -37,6 +37,9 @@ CATEGORIES = {
     "읽을거리": ("reads", "Reads"),
     "전망": ("outlook", "Outlook"),
 }
+# 섹션 앵커(ASCII). 예전 한글 앵커(#cat-시장)도 계속 동작하도록 섹션 안에 별칭 id 를 함께 둔다.
+SLUGS = {"시장": "market", "증권·금융": "finance", "산업": "industry", "기업·IB": "corp-ib", "우주항공": "space",
+         "세계정치": "world-politics", "글로벌경제": "global-economy", "읽을거리": "reads", "전망": "outlook"}
 EDITIONS = {"A": "시황판", "B": "이슈판"}
 WEEKDAYS = "월화수목금토일"
 REQUIRED_TOP = ("date", "edition", "label", "title", "items")
@@ -317,11 +320,12 @@ def thumb_html(it, cls, *, lazy=True, link=True):
     ctry = country_of(it["title"])
     load = ' loading="lazy"' if lazy else ' fetchpriority="high"'
     if ctry:
-        layers += (f'<span class="flag"><img src="{FLAG_URL.format(code=ctry[0])}" alt="{esc(ctry[1])} 국기"{load} decoding="async" '
+        layers += (f'<span class="flag"><img src="{FLAG_URL.format(code=ctry[0])}" alt="{esc(ctry[1])} 국기" width="600" height="400"{load} decoding="async" '
                    f'onerror="this.parentNode.remove()"><span class="flag-name">{esc(kw or ctry[1])}</span></span>')
     if it.get("img"):
-        layers += (f'<img class="photo" src="{esc(it["img"])}" alt=""{load} decoding="async" '
-                   f'referrerpolicy="no-referrer" onerror="this.remove()">')
+        # 장식용(의도적으로 alt=""): 바로 옆 제목 링크가 같은 기사를 가리키므로 화면 읽기에서 중복 낭독하지 않는다.
+        layers += (f'<img class="photo" src="{esc(it["img"])}" alt="" data-decorative="true" width="600" height="400"'
+                   f'{load} decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">')
     inner = tile + layers
     if not link:
         return f'<span class="thumb cat-{cls}">{inner}</span>'
@@ -654,7 +658,7 @@ def build_issue(site, idx):
     topics = assign_topics(iss)
 
     toc = "".join(
-        f'<li class="cat-{CATEGORIES[c][0]}" data-cat="{esc(c)}" data-n="{len(items)}"><a href="#cat-{esc(c)}">'
+        f'<li class="cat-{CATEGORIES[c][0]}" data-cat="{esc(c)}" data-n="{len(items)}"><a href="#{SLUGS[c]}">'
         f'<span class="toc-name">{esc(c)}</span><span class="toc-n">{len(items)}</span></a></li>'
         for c, items in iss.sections
     )
@@ -665,10 +669,11 @@ def build_issue(site, idx):
         feat = next((it for it in rest if it.get("img")), rest[0])
         others = [it for it in rest if it is not feat]
         sections.append(
-            f'<section class="sec cat-{cls}" id="cat-{esc(c)}" data-cat="{esc(c)}">'
-            f'<header class="sec-head"><span class="chip">{esc(en)}</span>'
-            f'<h2 class="sec-h">{esc(c)}</h2>'
-            f'<a class="permalink" href="#cat-{esc(c)}">🔗 이 섹션 링크</a></header>'
+            f'<section class="sec cat-{cls}" id="{SLUGS[c]}" aria-labelledby="h-{SLUGS[c]}" data-cat="{esc(c)}">'
+            f'<span class="anchor-alias" id="cat-{esc(c)}" aria-hidden="true"></span>'
+            f'<header class="sec-head"><span class="chip" aria-hidden="true">{esc(en)}</span>'
+            f'<h2 class="sec-h" id="h-{SLUGS[c]}">{esc(c)}</h2>'
+            f'<a class="permalink" href="#{SLUGS[c]}">🔗 이 섹션 링크</a></header>'
             f'<div class="sec-body">{story_html(feat, "feature")}'
             + (f'<div class="sec-list">{"".join(story_html(it, "card") for it in others)}</div>' if others else "")
             + "</div></section>"
@@ -802,7 +807,7 @@ def build_search(site):
     for iss in reversed(site.issues):
         for it in iss.items:
             entries.append({"d": iss.date.isoformat(), "c": it["cat"], "t": it["_t"],
-                            "s": it["src"], "u": it["url"], "p": iss.path})
+                            "s": it["src"], "u": it["url"], "p": iss.path, "i": it["id"], "tm": it["time"]})
     with open(os.path.join(OUT, "search.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(entries, f, ensure_ascii=False, separators=(",", ":"))
     rel = "search/index.html"
