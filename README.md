@@ -93,6 +93,33 @@ GitHub Actions는 `python3 -m unittest discover -s tests` → `build.py` → `to
 
 GitHub Actions는 빌드 전에 최근 7개 호에 사진 주소·지수·날씨를 채우고, 바뀐 `data/*.json`을 `github-actions[bot]` 이름으로 main에 다시 커밋합니다. 그래서 로컬에서 push하기 전에는 `git pull`을 먼저 하세요.
 
+### 선택 필드 (기사)
+
+| 키 | 설명 |
+|---|---|
+| `summary` | 60~120자 자체 문장 요약. 있으면 제목 아래에 표시하고 "오늘의 핵심"에도 씁니다. 원문 문장을 옮기지 않고, 수치·고유명사는 원문에 있는 것만 씁니다. 없어도 레이아웃은 그대로입니다. |
+| `title_orig` | 해외 기사의 원문 제목. 출처에 라틴 문자가 있는 기사에는 "번역 제목" 배지가 붙고, 이 값은 배지의 툴팁(`title`, `data-original-title`)에 들어갑니다. |
+
+표시용 제목은 빌드 때 정규화합니다(마침표 3개 이상 → `…`, 연속 공백 정리). 데이터의 `title`은 원문 그대로 둡니다.
+
+### 오늘의 일정 (`data/calendar/YYYY-MM-DD.json`, 수동 입력)
+
+자동 수집 소스가 없어 수동 입력용입니다. 파일이 없거나 `events`가 비어 있으면 "Today's Calendar" 블록 전체를 숨깁니다.
+
+```json
+{
+  "date": "2026-12-03",
+  "events": [
+    {"time": "08:00", "kind": "지표", "country": "kr", "title": "11월 소비자물가", "url": "https://..."},
+    {"time": "22:15", "kind": "지표", "country": "us", "title": "ADP 고용"},
+    {"kind": "IPO", "title": "OO 공모주 청약 마감"},
+    {"kind": "휴장", "country": "jp", "title": "일본 증시 휴장"}
+  ]
+}
+```
+
+`kind`는 지표·실적·IPO·배당락·휴장 등 자유 문자열이고, `time`이 없으면 "종일"로 표시합니다.
+
 ### 썸네일 순서
 
 1. 기사 사진(`img`, 또는 빌드 때 찾은 og:image)

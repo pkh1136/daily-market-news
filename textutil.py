@@ -88,6 +88,63 @@ def normalize_title(t):
     return s.strip()
 
 
+# ---------------------------------------------------------------- 토픽(제목 키워드)
+# 제목에서 2개 이상의 기사에 함께 나오는 낱말을 토픽으로 뽑는다. 형태소 분석기 없이 조사만 떼어 낸다.
+_PARTICLES = ("에서는", "으로는", "에게", "에서", "으로", "까지", "부터", "보다", "처럼", "이란", "라며",
+              "은", "는", "이", "가", "을", "를", "의", "에", "도", "와", "과", "로", "만", "엔", "발", "서")
+TOPIC_STOP = set("""
+단독 속보 분석 종합 포토 마감시황 개장전 요것만 박신영의 이상은의 워싱턴나우 김주완의 월가 업 다운 이번주 주간전망
+오늘 내일 올해 내년 지난 이번 다음 최대 최고 최저 사상 역대 첫 만에 위해 대한 관련 속 뒤 앞 후 전 중 등 및 또
+우려 기대 전망 시장 증시 투자 주가 주식 상승 하락 급등 급락 반등 연속 돌파 확대 강화 검토 추진 발표 공개 개최 결정
+나서 나선다 한다 했다 된다 있다 없다 않다 위한 따른 대비 이후 이전 하루 이틀 거래일 마감 출발 기록 가능 가능성
+vs VS 기업 달라 목표 결국 이유 사실 무엇 어디 사람 정도 모두 다시 이제 지금 여전히 계속
+""".split())
+# 표시 이름 바로잡기(성·이름이 띄어 쓰인 인물 등)
+TOPIC_ALIAS = {"젠슨": "젠슨 황"}
+
+
+def _tokens(title):
+    out = set()
+    for w in re.findall(r"[가-힣A-Za-z0-9&]+", title or ""):
+        for p in _PARTICLES:
+            if len(w) > len(p) + 1 and w.endswith(p):
+                w = w[: -len(p)]
+                break
+        if len(w) < 2 or w in TOPIC_STOP or re.fullmatch(r"[\d.,]+[가-힣%]*", w) or re.search(r"\d", w):
+            continue
+        out.add(w)
+    return out
+
+
+def extract_topics(items, limit=8, min_count=2):
+    """[(토픽, [item_id...])] — 기사 수 많은 순. 한 토픽이 다른 토픽에 포함되고 기사 묶음이 같으면 긴 쪽만 남긴다."""
+    titles = {it["id"]: (it.get("title") or "") for it in items}
+    cand = set()
+    for t in titles.values():
+        cand |= _tokens(t)
+    groups = {}
+    for w in cand:
+        ids = [i for i, t in titles.items() if w in t]
+        if len(ids) >= min_count:
+            groups[w] = ids
+    for w in list(groups):
+        for o in groups:
+            if o != w and w in o and groups[o] == groups.get(w):
+                groups.pop(w, None)
+                break
+    ranked = sorted(groups.items(), key=lambda kv: (-len(kv[1]), -len(kv[0]), kv[0]))
+    return ranked[:limit]
+
+
+def is_translated(item):
+    """해외 매체 기사(출처에 라틴 문자, 제목은 한글) → 한국어로 옮긴 제목으로 본다."""
+    src, title = item.get("src") or "", item.get("title") or ""
+    return bool(re.search(r"[A-Za-z]", src)) and bool(re.search(r"[가-힣]", title)) and src not in KOREAN_LATIN_SOURCES
+
+
+KOREAN_LATIN_SOURCES = {"SBS Biz", "KBS", "MBC", "JTBC", "YTN", "MBN", "TV조선", "KDI"}
+
+
 # ---------------------------------------------------------------- 기사 시각
 def item_datetime(time_str, issue_date):
     """'MM/DD HH:MM' (KST) → datetime(+09:00). 연도는 호 날짜 기준으로 추정한다:

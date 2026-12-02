@@ -15,6 +15,54 @@
     }
   });
 
+  // 기사 '링크 복사': 이 페이지의 기사 위치 주소를 복사
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button.copy-link");
+    if (!b) return;
+    var url = location.href.split("#")[0] + b.getAttribute("data-href");
+    var done = function () {
+      var t = b.textContent; b.textContent = "복사됨"; b.classList.add("copied");
+      setTimeout(function () { b.textContent = t; b.classList.remove("copied"); }, 1600);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, function () {});
+    else { window.prompt("이 주소를 복사하세요", url); }
+  });
+
+  // 토픽 칩: 누르면 그 토픽 기사만 보기 (다시 누르거나 '전체 기사 보기'로 해제)
+  var topicsNav = document.getElementById("topics");
+  if (topicsNav) {
+    var clearBtn = topicsNav.querySelector(".topic-clear");
+    var setTopic = function (key) {
+      var on = !!key;
+      document.body.classList.toggle("is-filtered", on);
+      [].forEach.call(document.querySelectorAll("article.st"), function (a) {
+        var keys = (a.getAttribute("data-topics") || "").split(" ");
+        a.classList.toggle("match", on && keys.indexOf(key) !== -1);
+      });
+      [].forEach.call(document.querySelectorAll("section.sec"), function (s) {
+        s.classList.toggle("no-match", on && !s.querySelector("article.st.match"));
+      });
+      [].forEach.call(topicsNav.querySelectorAll("a.topic"), function (c) {
+        var cur = c.getAttribute("data-topic") === key;
+        c.classList.toggle("on", cur);
+        c.setAttribute("aria-pressed", cur ? "true" : "false");
+      });
+      clearBtn.hidden = !on;
+      topicsNav.setAttribute("data-active", key || "");
+    };
+    document.addEventListener("click", function (e) {
+      var c = e.target.closest && e.target.closest("a.topic, a.rel-link");
+      if (c) {
+        e.preventDefault();
+        var key = c.getAttribute("data-topic");
+        setTopic(topicsNav.getAttribute("data-active") === key && c.classList.contains("topic") ? "" : key);
+        topicsNav.scrollIntoView({ block: "start" });
+        return;
+      }
+      if (e.target === clearBtn) setTopic("");
+    });
+  }
+
   // ← / → : 이전 호 / 다음 호 (입력 중이거나 보조키를 누른 경우는 무시)
   document.addEventListener("keydown", function (e) {
     if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;

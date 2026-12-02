@@ -14,7 +14,8 @@ import shutil
 import sys
 from urllib.parse import urlsplit
 
-from textutil import country_of, normalize_title, item_datetime, KST, COUNTRY_NAMES
+from textutil import (country_of, normalize_title, item_datetime, KST, COUNTRY_NAMES,
+                      extract_topics, is_translated, TOPIC_ALIAS)
 
 COUNTRY_KO = {**COUNTRY_NAMES, "kr": "한국"}
 
@@ -332,18 +333,129 @@ def story_html(it, kind, *, lazy=True):
     """kind: lead(1면 머리기사) / feature(섹션 대표) / card(나머지)."""
     cls, en = CATEGORIES[it["cat"]]
     tag = "h2" if kind == "lead" else "h3"
+    tkeys = " ".join(k for k, _l, _n in it.get("_topics", []))
+    orig = (it.get("title_orig") or "").strip()
+    badge = ""
+    if is_translated(it):
+        tip = f' title="원문: {esc(orig)}" data-original-title="{esc(orig)}"' if orig else ""
+        badge = f'<span class="tr-badge"{tip}>번역 제목</span>'
+    summary = (it.get("summary") or "").strip()
+    rel = ""
+    if it.get("_topics"):
+        k, label, n = it["_topics"][0]
+        rel = (f' · <a class="rel-link" href="#topics" data-topic="{esc(k)}">'
+               f'{esc(label)} 관련 기사 {n}건</a>')
     return (
-        f'<article class="st st-{kind} cat-{cls}" data-cat="{esc(it["cat"])}" data-id="{esc(it["id"])}">'
+        f'<article class="st st-{kind} cat-{cls}" id="art-{esc(it["id"])}" data-cat="{esc(it["cat"])}" '
+        f'data-id="{esc(it["id"])}" data-topics="{esc(tkeys)}">'
         + thumb_html(it, cls, lazy=lazy)
         + '<div class="st-body">'
         + (f'<p class="kicker">{esc(it["cat"])}</p>' if kind == "lead" else "")
         + f'<{tag} class="st-h"><a href="{esc(it["url"])}" {EXT}>{esc(it["_t"])}</a></{tag}>'
-        + f'<p class="st-meta"><span class="src">{esc(it["src"])}</span> · '
+        + (f'<p class="st-sum">{esc(summary)}</p>' if summary else "")
+        + f'<p class="st-meta"><span class="src">{esc(it["src"])}</span>{badge} · '
         + (f'<time datetime="{it["_dt"].isoformat()}">{esc(it["time"])}</time>' if it.get("_dt")
            else f'<span>{esc(it["time"])}</span>')
+        + rel
+        + f' · <button type="button" class="copy-link" data-href="#art-{esc(it["id"])}">링크 복사</button>'
         + '</p>'
         + "</div></article>"
     )
+
+
+def assign_topics(iss):
+    """토픽 칩용: [(key, 표시이름, [ids])] 를 만들고 기사마다 속한 토픽을 기록한다."""
+    topics = []
+    for n, (w, ids) in enumerate(extract_topics(iss.items)):
+        topics.append((f"t{n}", TOPIC_ALIAS.get(w, w), ids))
+    by_id = {it["id"]: it for it in iss.items}
+    for key, label, ids in topics:
+        for i in ids:
+            by_id[i].setdefault("_topics", []).append((key, label, len(ids)))
+    return topics
+
+
+def topics_html(topics, iss):
+    if not topics:
+        return ""
+    chips = "".join(
+        f'<a class="topic" href="#art-{esc(ids[0])}" data-topic="{esc(k)}">{esc(label)}<span class="topic-n">{len(ids)}</span></a>'
+        for k, label, ids in topics
+    )
+    return (f'<nav class="topics" id="topics" aria-label="이번 호 토픽"><span class="topics-h">토픽</span>{chips}'
+            f'<button type="button" class="topic-clear" hidden>전체 기사 보기</button></nav>')
+
+
+def brief_html(iss, topics):
+    """오늘의 핵심 3줄: 1줄 지수(수치는 데이터에서 직접) + 2줄 이슈(토픽 묶음). 문장은 템플릿."""
+    lines = []
+    mk = {m.get("name"): m for m in iss.markets if m.get("value") not in (None, "", "–")}
+    arrow = {"up": "▲", "down": "▼", "flat": "–"}
+
+    def piece(name, label=None):
+        m = mk.get(name)
+        if not m:
+            return None
+        s = streak(m.get("hist"))
+        tail = f", {abs(s)}거래일 연속 {'상승' if s > 0 else '하락'}" if abs(s) >= 2 else ""
+        return (f'{esc(label or name)} {esc(m["value"])}'
+                f'<span class="chg {esc(m.get("dir", "flat"))}">({arrow.get(m.get("dir"), "")}{esc(m["change"].lstrip("+-"))}{tail})</span>')
+
+    kr = [p for p in (piece("코스피"), piece("코스닥")) if p]
+    us = [p for p in (piece("S&P500"), piece("나스닥")) if p]
+    if kr or us:
+        txt = []
+        if kr:
+            txt.append(" · ".join(kr))
+        if us:
+            txt.append("뉴욕 " + " · ".join(us))
+        lines.append(f'<li><span class="brief-k">지수</span><span class="brief-v">{" / ".join(txt)}</span></li>')
+    by_id = {it["id"]: it for it in iss.items}
+    for key, label, ids in topics[:2]:
+        first = by_id[ids[0]]
+        head = esc(first.get("summary") or first["_t"])
+        more = f" 외 {len(ids) - 1}건" if len(ids) > 1 else ""
+        lines.append(f'<li><span class="brief-k">{esc(label)}</span><span class="brief-v">'
+                     f'<a href="#art-{esc(ids[0])}">{head}</a><span class="muted">{more}</span></span></li>')
+    if not lines:
+        return ""
+    return ('<section class="brief" aria-labelledby="brief-h"><h2 class="rail-h" id="brief-h">오늘의 핵심</h2>'
+            f'<ol class="brief-list">{"".join(lines)}</ol></section>')
+
+
+CAL_KINDS = {"지표": "Data", "실적": "Earnings", "IPO": "IPO", "배당락": "Ex-div", "휴장": "Holiday"}
+
+
+def load_calendar(day):
+    """data/calendar/YYYY-MM-DD.json (수동 입력). 없거나 비면 None → 블록 전체를 숨긴다."""
+    p = os.path.join(DATA_DIR, "calendar", f"{day.isoformat()}.json")
+    if not os.path.exists(p):
+        return None
+    try:
+        with open(p, encoding="utf-8-sig") as f:
+            d = json.load(f)
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"경고: {p} 읽기 실패: {e}", file=sys.stderr)
+        return None
+    ev = [e for e in (d.get("events") or []) if isinstance(e, dict) and e.get("title")]
+    return ev or None
+
+
+def calendar_html(events):
+    if not events:
+        return ""
+    rows = []
+    for e in events:
+        cc = e.get("country")
+        flag = (f'<img class="mk-flag" src="https://flagcdn.com/w40/{esc(cc)}.png" alt="{esc(COUNTRY_KO.get(cc, cc))}" '
+                f'width="18" height="13" loading="lazy" decoding="async">' if cc else "")
+        link = esc(e["title"])
+        if e.get("url") and is_http(e["url"]):
+            link = f'<a href="{esc(e["url"])}" {EXT}>{link}</a>'
+        rows.append(f'<li><span class="cal-time">{esc(e.get("time") or "종일")}</span>'
+                    f'<span class="cal-kind">{esc(e.get("kind") or "")}</span>{flag}<span class="cal-t">{link}</span></li>')
+    return ('<section class="cal" aria-labelledby="cal-h"><h2 class="rail-h" id="cal-h">Today\'s Calendar</h2>'
+            f'<ul class="cal-list">{"".join(rows)}</ul></section>')
 
 
 def weather_html(w):
@@ -539,6 +651,7 @@ def build_issue(site, idx):
     next_i = site.issues[idx + 1] if idx + 1 < len(site.issues) else None
     here = f"{iss.date:%m%d}.html"
     lead = pick_lead(iss)
+    topics = assign_topics(iss)
 
     toc = "".join(
         f'<li class="cat-{CATEGORIES[c][0]}" data-cat="{esc(c)}" data-n="{len(items)}"><a href="#cat-{esc(c)}">'
@@ -583,6 +696,9 @@ def build_issue(site, idx):
         "greeting": esc(iss.title) if iss.title != iss.theme else "",
         "lead": story_html(lead, "lead", lazy=False),
         "markets": markets_html(iss.markets, iss.date),
+        "calendar": calendar_html(load_calendar(iss.date)),
+        "brief": brief_html(iss, topics),
+        "topics": topics_html(topics, iss),
         "toc": toc,
         "sections": "".join(sections),
         "prev": nav_link(prev_i, "prev", "← 이전 호", "이전 호 없음"),

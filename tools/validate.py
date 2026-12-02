@@ -149,10 +149,10 @@ def check_html(d, fname, rep):
     where = rel
     n_items = len(d.get("items") or [])
     m = re.search(r'class="front-n" data-count="(\d+)"', h)
-    articles = re.findall(r'<article class="st [^"]*" data-cat="([^"]*)"', h)
+    articles = re.findall(r'<article class="st [^"]*"[^>]*?\sdata-cat="([^"]*)"', h)
     if not m or int(m.group(1)) != n_items or len(articles) != n_items:
         rep.add("COUNT_HEADER", where, f"헤더 {m.group(1) if m else '?'} / 본문 기사 {len(articles)} / 데이터 {n_items}")
-    toc = {c: int(n) for c, n in re.findall(r'<li class="[^"]*" data-cat="([^"]*)" data-n="(\d+)"', h)}
+    toc = {c: int(n) for c, n in re.findall(r'<li class="[^"]*"[^>]*?\sdata-cat="([^"]*)"[^>]*?\sdata-n="(\d+)"', h)}
     per = collections.Counter(articles)
     if sum(toc.values()) != len(articles):
         rep.add("COUNT_TOC", where, f"목차 합 {sum(toc.values())} ≠ 기사 {len(articles)}")
