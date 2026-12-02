@@ -41,6 +41,21 @@ EXT = 'target="_blank" rel="noopener noreferrer"'
 FEED_LIMIT = 30
 
 
+def _asset_version():
+    """style.css·app.js 내용이 바뀌면 주소(?v=)도 바뀌어 브라우저 캐시를 피한다."""
+    import hashlib
+    h = hashlib.sha1()
+    for name in ("style.css", "app.js"):
+        p = os.path.join(STATIC_DIR, name)
+        if os.path.exists(p):
+            with open(p, "rb") as f:
+                h.update(f.read())
+    return h.hexdigest()[:10]
+
+
+ASSET_VERSION = _asset_version()
+
+
 # ---------------------------------------------------------------- helpers
 def esc(value):
     return html.escape("" if value is None else str(value), quote=True)
@@ -256,6 +271,7 @@ class Site:
         canonical_rel = "" if rel_path == "index.html" else rel_path.removesuffix("index.html")
         return render(self.base_tpl, {
             "root": root,
+            "v": ASSET_VERSION,
             "title": esc(title),
             "description": esc(description),
             "canonical": esc(self.abs(canonical_rel)),
@@ -371,22 +387,59 @@ def weather_html(w):
             f'{" · ".join(parts)}</span>')
 
 
-def markets_html(markets):
+MARKET_CC = {"코스피": "kr", "KOSPI": "kr", "코스닥": "kr", "KOSDAQ": "kr",
+             "다우존스": "us", "나스닥": "us", "S&P500": "us", "S&P 500": "us"}
+
+
+def asof_date(m, issue_date):
+    """asof: 'YYYY-MM-DD' 또는 예전 형식 'MM/DD'."""
+    a = str(m.get("asof") or "")
+    try:
+        return dt.date.fromisoformat(a)
+    except ValueError:
+        pass
+    mm = re.fullmatch(r"(\d{1,2})/(\d{1,2})", a)
+    if not mm:
+        return None
+    y = issue_date.year - (1 if int(mm.group(1)) > issue_date.month else 0)
+    try:
+        return dt.date(y, int(mm.group(1)), int(mm.group(2)))
+    except ValueError:
+        return None
+
+
+def ko_day(d, weekday=True):
+    return f"{d.month}월 {d.day}일" + (f"({WEEKDAYS[d.weekday()]})" if weekday else "")
+
+
+def markets_html(markets, issue_date):
+    """investing.com식: 국기+지수명, 종가, 등락률(아래에 포인트). 가장 최근 종가일은 머리에 한 번,
+    그보다 이른 날의 종가(휴장 등)만 그 줄에 따로 표시."""
     if not markets:
         return ""
     arrow = {"up": "▲", "down": "▼", "flat": "–"}
-    rows = "".join(
-        f'<tr><th scope="row">{esc(m["name"])}'
-        + (f'<span class="asof">{esc(m["asof"])}</span>' if m.get("asof") else "")
-        + f'</th><td class="num">{esc(m["value"])}</td>'
-        f'<td class="num chg {esc(m["dir"])}"><span aria-hidden="true">{arrow[m["dir"]]}</span> {esc(m["change"])}</td></tr>'
-        for m in markets
-    )
+    dates = [asof_date(m, issue_date) for m in markets]
+    known = [d for d in dates if d]
+    common = max(known) if known else None  # 가장 최근 종가일을 머리에, 그보다 이른 줄(휴장 등)만 따로 표시
+    rows = []
+    for m, d in zip(markets, dates):
+        cc = m.get("cc") or MARKET_CC.get(m["name"])
+        flag = (f'<img class="mk-flag" src="https://flagcdn.com/w40/{esc(cc)}.png" alt="" width="18" height="13" '
+                f'loading="lazy">' if cc else "")
+        note = f'<span class="mk-note">{esc(ko_day(d, False))} 종가</span>' if d and common and d != common else ""
+        delta = f'<span class="mk-pt">{esc(m["delta"])}</span>' if m.get("delta") else ""
+        rows.append(
+            f'<tr><th scope="row"><span class="mk-name">{flag}{esc(m["name"])}</span>{note}</th>'
+            f'<td class="num mk-val">{esc(m["value"])}</td>'
+            f'<td class="num chg {esc(m["dir"])}"><span class="mk-pct"><span aria-hidden="true">{arrow[m["dir"]]}</span> '
+            f'{esc(m["change"])}</span>{delta}</td></tr>'
+        )
+    stamp = f'<span class="mk-asof">{esc(ko_day(common))} 종가</span>' if common else ""
     return (
         '<section class="markets" aria-labelledby="markets-h">'
-        '<h2 class="rail-h" id="markets-h">Markets <span class="rail-sub">전 거래일 종가</span></h2>'
-        '<table><thead><tr><th scope="col">지수</th><th scope="col" class="num">종가</th>'
-        f'<th scope="col" class="num">등락률</th></tr></thead><tbody>{rows}</tbody></table></section>'
+        f'<div class="mk-head"><h2 class="rail-h" id="markets-h">Markets</h2>{stamp}</div>'
+        '<table><thead class="sr-only"><tr><th scope="col">지수</th><th scope="col">종가</th>'
+        f'<th scope="col">등락</th></tr></thead><tbody>{"".join(rows)}</tbody></table></section>'
     )
 
 
@@ -443,7 +496,7 @@ def build_issue(site, idx):
         "theme": esc(iss.theme),
         "greeting": esc(iss.title) if iss.title != iss.theme else "",
         "lead": story_html(lead, "lead", lazy=False),
-        "markets": markets_html(iss.markets),
+        "markets": markets_html(iss.markets, iss.date),
         "toc": toc,
         "sections": "".join(sections),
         "prev": nav_link(prev_i, "prev", "← 이전 호"),

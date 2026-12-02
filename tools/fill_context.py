@@ -36,6 +36,10 @@ INDICES = [
 ]
 NAMES = [n for n, *_ in INDICES]
 
+
+def src_of(name):
+    return next(s for n, s, *_ in INDICES if n == name)
+
 WMO = {
     0: ("☀️", "맑음"), 1: ("🌤️", "대체로 맑음"), 2: ("⛅", "구름 조금"), 3: ("☁️", "흐림"),
     45: ("🌫️", "안개"), 48: ("🌫️", "안개"),
@@ -60,12 +64,14 @@ def num(s):
 
 
 def series_naver(code, pages=2):
-    """{date: (close, pct)}"""
+    """{date: (close, pct, point_change)}"""
     out = {}
     for page in range(1, pages + 1):
         rows = get_json(f"https://m.stock.naver.com/api/index/{code}/price?pageSize=60&page={page}")
         for r in rows:
-            out[dt.date.fromisoformat(r["localTradedAt"])] = (num(r["closePrice"]), num(r["fluctuationsRatio"]))
+            close, pct = num(r["closePrice"]), num(r["fluctuationsRatio"])
+            pt = abs(num(r["compareToPreviousClosePrice"])) * (1 if pct >= 0 else -1)
+            out[dt.date.fromisoformat(r["localTradedAt"])] = (close, pct, pt)
     return out
 
 
@@ -83,7 +89,7 @@ def series_yahoo(sym):
         pts.append((day, float(c)))
     out = {}
     for (d0, c0), (d1, c1) in zip(pts, pts[1:]):
-        out[d1] = (c1, (c1 / c0 - 1) * 100)
+        out[d1] = (c1, (c1 / c0 - 1) * 100, c1 - c0)
     return out
 
 
@@ -97,14 +103,16 @@ def markets_for(day, series):
         d = max(prior)
         if (day - d).days > MAX_GAP_DAYS:
             continue
-        close, pct = s[d]
+        close, pct, pt = s[d]
         pct = round(pct, 2)
         rows.append({
             "name": name,
             "value": f"{close:,.2f}",
             "change": f"{pct:+.2f}%",
+            "delta": f"{pt:+,.2f}",
             "dir": "up" if pct > 0 else "down" if pct < 0 else "flat",
-            "asof": f"{d:%m/%d}",
+            "asof": d.isoformat(),
+            "cc": "kr" if src_of(name) == "naver" else "us",
         })
     return rows
 
@@ -157,7 +165,8 @@ def main():
     def incomplete(d):  # 비었거나, 자동으로 채운 지수 중 빠진 것이 있으면 다시 채운다
         m = d.get("markets") or []
         auto = m and all(isinstance(x, dict) and x.get("asof") for x in m)
-        return not m or (auto and {x.get("name") for x in m} != set(NAMES))
+        return not m or (auto and ({x.get("name") for x in m} != set(NAMES)
+                                   or any("delta" not in x for x in m)))
     need_m = [f for f, d in docs.items() if incomplete(d) or d["date"] in a.force_markets]
     need_w = [f for f, d in docs.items() if not d.get("weather") or d["date"] in a.force_weather]
     print(f"{len(docs)}개 호, 지수 필요 {len(need_m)}, 날씨 필요 {len(need_w)}", file=sys.stderr)
