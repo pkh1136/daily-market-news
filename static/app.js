@@ -2,6 +2,20 @@
 (function () {
   "use strict";
 
+  // 인사말: 그날 호를 그날(KST) 볼 때만 시간대에 맞춰 바꾸고, 지난 호는 날짜만 남긴다.
+  function greet() {
+    var kst = new Date(Date.now() + 9 * 3600 * 1000); // UTC 필드로 읽으면 KST
+    var today = kst.toISOString().slice(0, 10), h = kst.getUTCHours();
+    var word = h >= 5 && h < 11 ? ", 좋은 아침입니다"
+             : h >= 11 && h < 17 ? ", 좋은 오후입니다" : ", 편안한 저녁 되세요";
+    document.querySelectorAll("[data-greet]").forEach(function (el) {
+      var w = el.querySelector(".greet-w");
+      if (w) w.textContent = el.getAttribute("data-greet") === today ? word : "";
+    });
+  }
+  greet();
+  setInterval(greet, 5 * 60 * 1000); // 페이지를 오래 열어 둬도 시간대가 바뀌면 따라간다
+
   // 🔗 이 섹션 링크: 앵커로 이동하면서 전체 주소를 클립보드에 복사
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a.permalink");

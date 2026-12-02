@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # 전체 기록: 호마다 '발행·업데이트 시각'을 git 커밋 시각에서 읽는다
       - name: Fill article images (og:image URLs only)
         run: python3 tools/fill_images.py --write --recent 7
         continue-on-error: true

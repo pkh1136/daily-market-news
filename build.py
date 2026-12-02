@@ -11,6 +11,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 from urllib.parse import urlsplit
 
@@ -267,13 +268,14 @@ class Site:
         self.base = cfg["base_url"].rstrip("/")
         self.issues = issues
         self.latest = issues[-1]
+        self.times = {}  # data 파일별 (발행, 업데이트) 시각 — main() 에서 git 기록으로 채운다
         self.base_tpl = load_tpl("base.html")
 
     def abs(self, rel):
         return f"{self.base}/{rel}" if rel else f"{self.base}/"
 
     def page(self, *, rel_path, root, title, description, content, tab,
-             bar_date, bar_right="", weather=None, head_extra="", body_class=""):
+             bar_date, bar_right="", weather=None, head_extra="", body_class="", bar_time=""):
         cfg = self.cfg
         if cfg.get("contact_url") and is_http(cfg["contact_url"]):
             contact = f'<a href="{esc(cfg["contact_url"])}" {EXT}>{esc(cfg.get("contact_label") or "연락하기")}</a>'
@@ -292,6 +294,7 @@ class Site:
             "site_name": esc(self.name),
             "latest_href": root + self.latest.path,
             "bar_date": esc(bar_date),
+            "bar_time": bar_time,
             "bar_right": esc(bar_right),
             "weather": weather_html(weather if weather is not None else self.latest.weather),
             "tagline": esc(cfg.get("tagline", "")),
@@ -713,7 +716,7 @@ def build_issue(site, idx):
         "edition_code": esc(iss.edition),
         "count": len(iss.items),
         "theme": esc(iss.theme),
-        "greeting": esc(iss.title) if iss.title != iss.theme else "",
+        "greeting": greeting_html(iss),
         "lead": story_html(lead, "lead", lazy=False),
         "front": (f'<div class="front-more"><h2 class="rail-h">주요 기사</h2><div class="front-more-grid">'
                   f'{"".join(story_html(it, "front") for it in front)}</div></div>' if front else ""),
@@ -772,8 +775,69 @@ def build_issue(site, idx):
         rel_path=iss.path, root=root, title=title, description=desc, content=content,
         tab="today" if iss is site.latest else "", bar_date=iss.date_ko, weather=iss.weather or {},
         bar_right=f"제{iss.no}호 · {EDITIONS[iss.edition]}", head_extra=head,
-        body_class="page-issue",
+        body_class="page-issue", bar_time=pub_line(iss, site.times),
     ))
+
+
+UPDATE_MIN_GAP = dt.timedelta(minutes=10)  # 발행 직후 보강·재업로드는 '업데이트'로 치지 않는다
+
+
+def data_times():
+    """git 기록에서 data 파일별 (첫 커밋 시각, 마지막 '사람' 커밋 시각)을 KST로 돌려준다.
+    github-actions[bot] 의 보강 커밋(사진·지수·날씨)은 업데이트로 치지 않는다.
+    git이 없거나 얕은 복제(기록이 잘린 상태)면 빈 dict — 화면에 시각을 넣지 않는다."""
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True,
+                              encoding="utf-8", timeout=60)
+    try:
+        if git("rev-parse", "--is-shallow-repository").stdout.strip() != "false":
+            return {}
+        r = git("log", "--format=@%aI\t%an", "--name-only", "--", "data")
+    except (OSError, subprocess.SubprocessError):
+        return {}
+    if r.returncode:
+        return {}
+    times, cur, bot = {}, None, False
+    for line in r.stdout.splitlines():  # 최신 커밋부터 나온다
+        if line.startswith("@"):
+            ts, _, name = line[1:].partition("\t")
+            cur, bot = dt.datetime.fromisoformat(ts).astimezone(KST), "[bot]" in name
+        elif line.strip() and cur:
+            name = os.path.basename(line.strip())
+            first, last = times.get(name, (None, None))
+            times[name] = (cur, last if last or bot else cur)
+    return times
+
+
+def pub_line(iss, times):
+    """마스트헤드 날짜 아래 '06:12 발행 · 17:16 업데이트'. 그날 처음 올라온 호에만 붙인다
+    (지난 호를 나중에 한꺼번에 올린 경우 발행 시각이 실제와 달라서 생략)."""
+    first, last = times.get(f"{iss.date.isoformat()}.json", (None, None))
+    if not first or first.date() != iss.date:
+        return ""
+    def t(d, word):
+        label = d.strftime("%H:%M") if d.date() == iss.date else f"{d.month}/{d.day} {d.strftime('%H:%M')}"
+        return f'<time datetime="{d.isoformat(timespec="minutes")}">{label}</time> {word}'
+    parts = [t(first, "발행")]
+    if last and last - first >= UPDATE_MIN_GAP:
+        parts.append(t(last, "업데이트"))
+    return f'<span class="mh-time">{" · ".join(parts)}</span>'
+
+
+GREET_RE = re.compile(r"^(?P<d>.+?),\s*좋은 아침입니다\s*$")
+
+
+def greeting_html(iss):
+    """'M월 D일 X요일, 좋은 아침입니다' 의 인사말 부분만 따로 감싼다.
+    app.js 가 그날 호를 그날 볼 때 시간대(아침·오후·저녁)에 맞춰 바꾸고, 지난 호에서는 날짜만 남긴다.
+    스크립트가 없으면 원래 문구가 그대로 보인다."""
+    if iss.title == iss.theme:
+        return ""
+    m = GREET_RE.match(iss.title)
+    if not m:
+        return esc(iss.title)
+    return (f'<span data-greet="{iss.date.isoformat()}">{esc(m["d"])}'
+            f'<span class="greet-w">, 좋은 아침입니다</span></span>')
 
 
 def build_archive(site):
@@ -964,6 +1028,7 @@ def main():
     for n, iss in enumerate(issues, 1):
         iss.no = n  # 제N호
     site = Site(cfg, issues)
+    site.times = data_times()
 
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)

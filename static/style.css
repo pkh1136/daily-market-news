@@ -91,6 +91,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .mh-left { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
 .mh-wx { font-weight: 500; color: var(--muted); white-space: nowrap; }
+.mh-time { font-weight: 500; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .wx-icon { margin-right: 4px; }
 .mh-name {
   display: inline-block; margin-top: 6px;
