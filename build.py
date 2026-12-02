@@ -354,7 +354,7 @@ def story_html(it, kind, *, lazy=True):
         f'data-id="{esc(it["id"])}" data-topics="{esc(tkeys)}">'
         + thumb_html(it, cls, lazy=lazy)
         + '<div class="st-body">'
-        + (f'<p class="kicker">{esc(it["cat"])}</p>' if kind == "lead" else "")
+        + (f'<p class="kicker">{esc(it["cat"])}</p>' if kind in ("lead", "front") else "")
         + f'<{tag} class="st-h"><a href="{esc(it["url"])}" {EXT}>{esc(it["_t"])}</a></{tag}>'
         + (f'<p class="st-sum">{esc(summary)}</p>' if summary else "")
         + f'<p class="st-meta"><span class="src">{esc(it["src"])}</span>{badge} · '
@@ -664,10 +664,23 @@ def build_issue(site, idx):
         f'<span class="toc-name">{esc(c)}</span><span class="toc-n">{len(items)}</span></a></li>'
         for c, items in iss.sections
     )
+    # 1면 주요 기사: 머리기사 아래 빈 곳을 채운다. 섹션마다 대표 기사(사진 우선) 하나씩,
+    # 섹션에 기사가 1건 이상 남을 때만 가져온다. 시황표가 길면(행 9개 이상) 4건, 짧으면 2건.
+    limit = 4 if len(iss.markets) > 8 else 2
+    front = []
+    for c, items in iss.sections:
+        rest = [it for it in items if it is not lead]
+        if len(rest) < 2 or len(front) >= limit:
+            continue
+        front.append(next((it for it in rest if it.get("img")), rest[0]))
+    if len(front) % 2:  # 두 칸 격자를 채우도록 짝수로
+        front = front[:-1]
+    taken = {id(lead)} | {id(it) for it in front}
+
     sections = []
     for c, items in iss.sections:
         cls, en = CATEGORIES[c]
-        rest = [it for it in items if it is not lead] or items
+        rest = [it for it in items if id(it) not in taken] or items
         feat = next((it for it in rest if it.get("img")), rest[0])
         others = [it for it in rest if it is not feat]
         sections.append(
@@ -702,6 +715,8 @@ def build_issue(site, idx):
         "theme": esc(iss.theme),
         "greeting": esc(iss.title) if iss.title != iss.theme else "",
         "lead": story_html(lead, "lead", lazy=False),
+        "front": (f'<div class="front-more"><h2 class="rail-h">주요 기사</h2><div class="front-more-grid">'
+                  f'{"".join(story_html(it, "front") for it in front)}</div></div>' if front else ""),
         "markets": markets_html(iss.markets, iss.date),
         "calendar": calendar_html(load_calendar(iss.date)),
         "brief": brief_html(iss, topics),
