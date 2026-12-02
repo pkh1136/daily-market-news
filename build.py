@@ -114,6 +114,9 @@ class Issue:
         ok = isinstance(w, dict) and all(isinstance(w.get(k), (int, float)) for k in ("tmin", "tmax"))
         self.weather = w if ok else None
         self.items = data["items"]
+        for it in self.items:
+            # 표시용 제목(정규화). 원문 제목은 it["title"] 에 그대로 둔다.
+            it["_t"] = normalize_title(it["title"])
         # 카테고리별로 묶되 처음 등장한 순서를 지킨다.
         self.sections = []
         index = {}
@@ -331,7 +334,7 @@ def story_html(it, kind, *, lazy=True):
         + thumb_html(it, cls, lazy=lazy)
         + '<div class="st-body">'
         + (f'<p class="kicker">{esc(it["cat"])}</p>' if kind == "lead" else "")
-        + f'<{tag} class="st-h"><a href="{esc(it["url"])}" {EXT}>{esc(it["title"])}</a></{tag}>'
+        + f'<{tag} class="st-h"><a href="{esc(it["url"])}" {EXT}>{esc(it["_t"])}</a></{tag}>'
         + f'<p class="st-meta"><span class="src">{esc(it["src"])}</span> · <time>{esc(it["time"])}</time></p>'
         + "</div></article>"
     )
@@ -481,7 +484,7 @@ def build_issue(site, idx):
             "@type": "ItemList",
             "numberOfItems": len(iss.items),
             "itemListElement": [
-                {"@type": "ListItem", "position": n, "name": it["title"], "url": it["url"]}
+                {"@type": "ListItem", "position": n, "name": it["_t"], "url": it["url"]}
                 for n, it in enumerate(iss.items, 1)
             ],
         },
@@ -515,7 +518,7 @@ def build_archive(site):
         for iss in lst:
             d = iss.date
             cats = " · ".join(esc(c) for c in iss.cats)
-            heads = "".join(f"<li>{esc(it['title'])}</li>" for it in iss.items[:3])
+            heads = "".join(f"<li>{esc(it['_t'])}</li>" for it in iss.items[:3])
             lead = pick_lead(iss)
             rows.append(
                 f'<li class="arow"><a href="{d:%Y}/{d:%m%d}.html">'
@@ -551,7 +554,7 @@ def build_search(site):
     entries = []
     for iss in reversed(site.issues):
         for it in iss.items:
-            entries.append({"d": iss.date.isoformat(), "c": it["cat"], "t": it["title"],
+            entries.append({"d": iss.date.isoformat(), "c": it["cat"], "t": it["_t"],
                             "s": it["src"], "u": it["url"], "p": iss.path})
     with open(os.path.join(OUT, "search.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(entries, f, ensure_ascii=False, separators=(",", ":"))
