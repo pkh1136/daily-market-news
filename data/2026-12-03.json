@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-03",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 3일 목요일, 좋은 아침입니다",
+ "theme": "엔비디아 청문회 앞둔 월가, 코스피 5거래일 연속 상승",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq",
+   "title": "월가 혼조…엔비디아 약세에 나스닥 부담",
+   "time": "12/03 05:02",
+   "src": "Reuters·Kitco",
+   "kw": "월가",
+   "summary": "엔비디아 하락과 상원 청문회 부담에 나스닥은 내렸지만 S&P 500과 다우지수는 올랐다. 의료 업종은 암젠 투자의견 상향에 힘입어 강세를 보였다.",
+   "title_orig": "Wall Street mixed; Nvidia weighs on Nasdaq"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612025894i",
+   "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+   "time": "12/03 00:16",
+   "src": "한국경제",
+   "kw": "개장전"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=201310",
+   "title": "[마감] 코스피, 美 반도체 훈풍에 1.22% 상승…닷새째 올라 5340선",
+   "time": "12/02 16:36",
+   "src": "알파경제",
+   "kw": "코스피",
+   "summary": "미국 반도체주 급등과 외국인 순매수에 힘입어 코스피가 닷새 연속 올랐다. 장중 상승폭은 엔비디아 CEO 청문회 경계심과 미국 금리 부담으로 줄었다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.aol.com/articles/oil-prices-extend-gains-shipping-022130000.html",
+   "title": "걸프 해상 공격 확산에 유가 랠리 이어져",
+   "time": "12/02 11:21",
+   "src": "Reuters·AOL",
+   "kw": "국제유가",
+   "img": "https://hermes.media.transform.aol.com/0bd53650a0dfe6bf84d9b7ff88e88f37cd2374bb/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/02/8e5ed61c-cade-3928-ab10-1b68ac975395/18e32c80-a987-4d3b-a8be-c97f9d206ea0.jpg",
+   "summary": "호르무즈 해협을 지나는 선박에 대한 공격이 이어지면서 국제유가가 전날에 이어 올랐다. 브렌트유는 배럴당 95.43달러 수준에서 거래됐다.",
+   "title_orig": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026120121136",
+   "title": "1320원대 안착한 환율…연말 '24조 역외송금' 변수될까 [분석+]",
+   "time": "12/01 22:00",
+   "src": "한국경제",
+   "kw": "환율",
+   "img": "https://img.hankyung.com/photo/202612/ZN.46597247.1.jpg",
+   "summary": "원·달러 환율이 11분기 만의 최저 수준까지 내려왔다. 사상 최대 경상수지 흑자가 받치는 가운데 연말 외국인 배당 송금 수요가 변수로 꼽힌다."
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120256627",
+   "title": "증안펀드 투자 사령탑에 강면욱 전 국민연금 기금운용본부장",
+   "time": "12/02 19:14",
+   "src": "한국경제",
+   "kw": "증안펀드"
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120254141",
+   "title": "예금 경쟁에…5대 은행 예대금리차 4年來 최소",
+   "time": "12/02 17:36",
+   "src": "한국경제",
+   "kw": "예대금리차",
+   "img": "https://img.hankyung.com/photo/202612/AA.46617378.1.jpg",
+   "summary": "10월 신규 기준 5대 은행의 예대금리차가 0.94%포인트로 좁혀졌다. 예금 유치 경쟁이 영향을 줬고, 금리 상승폭은 대기업이 가계의 절반 수준이다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://view.asiae.co.kr/article/2026120209423198308",
+   "title": "미공개 M&A 정보로 200억 '꿀꺽'…상장사·PEF 임원 등 11명 적발",
+   "time": "12/02 11:00",
+   "src": "아시아경제",
+   "kw": "불공정거래",
+   "img": "https://cphoto.asiae.co.kr/listimglink/1/2026120209412331309_1796172083.png",
+   "summary": "상장사·PEF 임원 등 11명이 미공개 M&A 정보를 가족과 지인에게 흘려 약 200억원대 이익을 챙긴 혐의로 압수수색을 받았다. 증권계좌 지급정지도 이뤄졌다."
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612023960i",
+   "title": "애플·아멕스·코카콜라… 국내 '버핏 ETF'에는 뭐 들었나 [워런 버핏 별세]",
+   "time": "12/02 10:24",
+   "src": "한국경제",
+   "kw": "버핏 ETF",
+   "summary": "워런 버핏의 부고가 전해진 가운데 버크셔해서웨이 등을 담은 국내 ETF가 미국 증시가 흔들린 최근에도 낙폭이 작아 주목받고 있다."
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120233896",
+   "title": "\"정부 한 번만 더 믿어볼까\"…개미들 코스닥 레버리지에 9200억 '베팅' [종목+]",
+   "time": "12/02 08:40",
+   "src": "한국경제",
+   "kw": "코스닥",
+   "img": "https://img.hankyung.com/photo/202612/01.46608915.1.png",
+   "summary": "코스닥지수가 610선까지 밀리자 바닥 인식이 퍼졌다. 개인 자금이 한 달간 레버리지 ETF에 9200억원 유입돼 정부 부양책에 따른 반등을 노린 매수로 풀이된다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.irishtimes.com/business/2026/12/02/jensen-huang-admits-nvidia-chips-were-smuggled-into-china/",
+   "title": "젠슨 황, 엔비디아 칩 中 우회 유출 인정",
+   "time": "12/02 21:08",
+   "src": "Irish Times",
+   "kw": "엔비디아",
+   "summary": "엔비디아 CEO 젠슨 황이 의회 청문회에서 자사 칩이 중국으로 밀반출됐음을 처음 인정했다. 의원들은 모호한 답변을 비판했고 밀수 방지 입법에 대한 반대도 누그러졌다고 전했다.",
+   "title_orig": "Jensen Huang admits Nvidia chips were smuggled into China"
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120253791",
+   "title": "삼전닉스 내년 영업이익 1000조 돌파",
+   "time": "12/02 17:38",
+   "src": "한국경제",
+   "kw": "삼전닉스",
+   "img": "https://img.hankyung.com/photo/202612/AA.46616235.1.jpg",
+   "summary": "HBM 등 AI 메모리 품귀가 길어지면서 삼성전자와 SK하이닉스 두 회사의 내년 합산 영업이익이 1000조 원을 넘길 것이라는 전망이다. 미국 빅테크의 투자 속도 조절이 변수다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612025319i",
+   "title": "새벽 어둠 뚫은 2.5만명·크레인 60여대…평택 삼성 팹 가보니 [르포]",
+   "time": "12/02 17:32",
+   "src": "한국경제",
+   "kw": "반도체",
+   "img": "https://img.hankyung.com/photo/202612/01.46590623.1.jpg",
+   "summary": "AI 투자 정점 우려에도 삼성전자와 SK하이닉스 같은 메모리 업체들이 HBM 수요에 맞추려 신규 공장 증설을 서두르고 있다. 평택 공사 현장은 새벽에도 인력으로 붐볐다."
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612023861i",
+   "title": "가온전선·산일전기 두자릿수 급등, 왜?…\"美 인허가 빗장 풀린다\"",
+   "time": "12/02 10:48",
+   "src": "한국경제",
+   "kw": "전력기기",
+   "img": "https://img.hankyung.com/photo/202612/01.46575059.1.jpg",
+   "summary": "미국 의회가 전력 인프라 인허가 개편 법안을 통과시키고 엔비디아가 AI 투자 정점 우려를 일축하자 전력기기와 반도체 관련주가 함께 올랐다."
+  },
+  {
+   "id": "a15",
+   "cat": "산업",
+   "url": "https://www.ajunews.com/view/20261201150138385",
+   "title": "가전·車 경계 허문 로봇…삼성·LG·현대차 '휴머노이드 삼국지'",
+   "time": "12/02 06:00",
+   "src": "아주경제",
+   "kw": "휴머노이드",
+   "img": "https://image.ajunews.com/content/image/2026/12/01/20261201152635543037.png",
+   "summary": "삼성전자·LG전자·현대차그룹이 내년부터 휴머노이드 시장에서 본격 경쟁한다. CES 2027에서 삼성과 LG가 신형을 공개하고, 현대차는 아틀라스를 내년 초 미국 공장에 실증 배치할 계획이다."
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409555",
+   "title": "유진투자증권, 3002억원에 다올투자증권 지분 인수",
+   "time": "12/02 19:52",
+   "src": "투데이코리아",
+   "kw": "증권사 M&A",
+   "img": "https://cdn.todaykorea.co.kr/news/photo/202612/409555_313785_149.jpg",
+   "summary": "다올투자증권 지분 절반을 3002억원에 사들이는 계약을 유진투자증권이 맺었다. 실사와 금융당국 승인을 거쳐 마무리되며 약 2년 내외 뒤 합병을 추진할 계획이다."
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120255081",
+   "title": "'M&A 본능' 부활한 유진…\"AI시대, 판 뒤집을 마지막 기회\"",
+   "time": "12/02 17:51",
+   "src": "한국경제",
+   "kw": "유진 M&A",
+   "img": "https://img.hankyung.com/photo/202612/99.45294197.1.jpg",
+   "summary": "유진그룹은 우리금융지주 투자로 마련한 자금을 바탕으로 다올투자증권 인수에 나서며, 레미콘 중심에서 금융·미디어로 사업 비중을 옮기고 있다."
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120241456",
+   "title": "\"빚 갚기용\"…엘앤에프, 2000억 CB 발행에 장중 8%대 급락",
+   "time": "12/02 11:02",
+   "src": "한국경제",
+   "kw": "CB 발행",
+   "img": "https://img.hankyung.com/photo/202612/01.44465717.1.jpg"
+  },
+  {
+   "id": "a19",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612012343i",
+   "title": "크래프톤, AI 신사업에 5270억원 투자…데이터센터 직접 짓는다",
+   "time": "12/01 16:11",
+   "src": "한국경제",
+   "kw": "AI 투자",
+   "img": "https://img.hankyung.com/photo/202612/01.46602643.1.jpg",
+   "summary": "크래프톤은 AI 데이터센터 전담 자회사에 2500억원을 출자하고 GPU 확보에 2770억원을 투입한다. 자체 AI 모델 개발과 사업화도 함께 추진한다."
+  },
+  {
+   "id": "a20",
+   "cat": "우주항공",
+   "url": "https://www.sidae.com/article/2026120213312619475",
+   "title": "세빛은 떴는데…이노스페이스 '본업' 언제 뜨나",
+   "time": "12/03 06:00",
+   "src": "시대",
+   "kw": "이노스페이스",
+   "img": "https://menu.sidae.com/moneyweek/thumb/2026/12/02/00/2026120213312619475_1.jpg",
+   "summary": "이노스페이스는 준궤도 로켓 세빛 시험비행에 성공했지만, 핵심인 한빛-나노 위성 발사 상업화는 내년 상반기로 밀렸다. 매출 공백 속 연구개발비 부담이 이어지고 있다."
+  }
+ ]
+}
