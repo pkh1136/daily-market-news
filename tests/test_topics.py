@@ -26,14 +26,15 @@ class TopicTest(unittest.TestCase):
         for w in ("단독", "급등", "5000억달러"):
             self.assertNotIn(w, t)
 
-    def test_issue_1202_has_nvidia_cluster_of_4(self):
-        path = os.path.join(ROOT, "data", "2026-12-02.json")
-        if not os.path.exists(path):
-            self.skipTest("data 없음")
-        with open(path, encoding="utf-8") as f:
-            d = json.load(f)
-        top = dict(extract_topics(d["items"]))
-        self.assertEqual(len(top.get("엔비디아", [])), 4)
+    def test_cluster_from_mixed_titles(self):
+        # data/ 파일은 예약 작업이 매일 덮어쓰므로 테스트는 고정된 예시 제목만 쓴다.
+        t = dict(extract_topics(items(
+            "엔비디아 칩 유출 인정…코스피 약세",
+            "루트닉, 엔비디아 수출 문제로 의회 증언",
+            "\"엔비디아도 품나\" 빅테크 투자 경쟁",
+            "엔비디아·브로드컴이 이끈 반도체 랠리",
+            "코스닥 강보합 마감")))
+        self.assertEqual(len(t.get("엔비디아", [])), 4)
 
     def test_translated(self):
         self.assertTrue(is_translated({"src": "Reuters·AOL", "title": "엔비디아 반등"}))
