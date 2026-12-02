@@ -587,7 +587,9 @@ def markets_html(markets, issue_date):
     if not markets:
         return ""
     dates = [asof_date(m, issue_date) for m in markets]
-    known = [d for d in dates if d]
+    # 머리 날짜는 주가지수 기준(비트코인처럼 주말에도 거래되는 지표가 머리 날짜를 바꾸지 않게)
+    idx_known = [d for m, d in zip(markets, dates) if d and m.get("group", "index") == "index"]
+    known = idx_known or [d for d in dates if d]
     common = max(known) if known else None
     groups = {}
     for m, d in zip(markets, dates):
