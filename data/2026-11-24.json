@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 24일 화요일, 좋은 아침입니다",
  "theme": "젠슨 황 복귀에 엔비디아 반등, 코스피는 바닥 찾기",
+ "weather": {
+  "city": "서울",
+  "code": 2,
+  "icon": "⛅",
+  "desc": "구름 조금",
+  "tmin": -3,
+  "tmax": 5,
+  "pop": 0
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "4,708.54",
+   "change": "-3.31%",
+   "dir": "down",
+   "asof": "11/23"
+  },
+  {
+   "name": "코스닥",
+   "value": "635.45",
+   "change": "-1.58%",
+   "dir": "down",
+   "asof": "11/23"
+  },
+  {
+   "name": "다우존스",
+   "value": "49,595.31",
+   "change": "+3.01%",
+   "dir": "up",
+   "asof": "11/23"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,089.56",
+   "change": "+6.51%",
+   "dir": "up",
+   "asof": "11/23"
+  },
+  {
+   "name": "S&P500",
+   "value": "7,237.17",
+   "change": "+4.73%",
+   "dir": "up",
+   "asof": "11/23"
+  }
+ ],
  "items": [
   {
    "id": "a01",

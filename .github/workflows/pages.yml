@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # 보강한 data/*.json(사진 주소·지수·날씨)을 되돌려 커밋
   pages: write
   id-token: write
 
@@ -19,9 +19,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Fill article images for recent issues (og:image URLs only, not committed)
-        run: python3 tools/fill_images.py --write --recent 3
+      - name: Fill article images (og:image URLs only)
+        run: python3 tools/fill_images.py --write --recent 7
         continue-on-error: true
+      - name: Fill index closes and Seoul weather
+        run: python3 tools/fill_context.py --write --recent 7
+        continue-on-error: true
+      - name: Commit filled data back to main
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "데이터 보강: 사진·지수·날씨"
+            git push origin HEAD:main
+          fi
       - name: Build site (validates data/*.json; fails on bad data)
         run: python3 build.py
       - uses: actions/upload-pages-artifact@v5

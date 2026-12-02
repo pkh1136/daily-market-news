@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 23일 월요일, 좋은 아침입니다",
  "theme": "나스닥 급락 충격, 증안펀드 투입 채비",
+ "weather": {
+  "city": "서울",
+  "code": 63,
+  "icon": "🌧️",
+  "desc": "비",
+  "tmin": 1,
+  "tmax": 12,
+  "pop": 100
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "4,869.96",
+   "change": "-5.21%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "코스닥",
+   "value": "645.68",
+   "change": "-5.71%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "다우존스",
+   "value": "48,147.33",
+   "change": "-1.93%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "나스닥",
+   "value": "22,617.73",
+   "change": "-5.28%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "S&P500",
+   "value": "6,910.39",
+   "change": "-3.70%",
+   "dir": "down",
+   "asof": "11/20"
+  }
+ ],
  "items": [
   {
    "id": "a01",

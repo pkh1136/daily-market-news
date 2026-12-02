@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 25일 수요일, 좋은 아침입니다",
  "theme": "새 관세 예고 속 코스피 하루 만에 5000 회복",
+ "weather": {
+  "city": "서울",
+  "code": 2,
+  "icon": "⛅",
+  "desc": "구름 조금",
+  "tmin": -4,
+  "tmax": 6,
+  "pop": 0
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,006.03",
+   "change": "+6.32%",
+   "dir": "up",
+   "asof": "11/24"
+  },
+  {
+   "name": "코스닥",
+   "value": "665.88",
+   "change": "+4.79%",
+   "dir": "up",
+   "asof": "11/24"
+  },
+  {
+   "name": "다우존스",
+   "value": "50,018.70",
+   "change": "+0.85%",
+   "dir": "up",
+   "asof": "11/24"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,733.54",
+   "change": "-1.48%",
+   "dir": "down",
+   "asof": "11/24"
+  },
+  {
+   "name": "S&P500",
+   "value": "7,201.09",
+   "change": "-0.50%",
+   "dir": "down",
+   "asof": "11/24"
+  }
+ ],
  "items": [
   {
    "id": "a01",

@@ -4,6 +4,52 @@
  "label": "WEEKEND ISSUE BRIEF",
  "title": "11월 22일 일요일, 주말에 읽어볼 만한 이슈",
  "theme": "3자 회담 뒤 AI주 투매, 월가 조정장 진입",
+ "weather": {
+  "city": "서울",
+  "code": 1,
+  "icon": "🌤️",
+  "desc": "대체로 맑음",
+  "tmin": -4,
+  "tmax": 4,
+  "pop": 0
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "4,869.96",
+   "change": "-5.21%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "코스닥",
+   "value": "645.68",
+   "change": "-5.71%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "다우존스",
+   "value": "48,147.33",
+   "change": "-1.93%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "나스닥",
+   "value": "22,617.73",
+   "change": "-5.28%",
+   "dir": "down",
+   "asof": "11/20"
+  },
+  {
+   "name": "S&P500",
+   "value": "6,910.39",
+   "change": "-3.70%",
+   "dir": "down",
+   "asof": "11/20"
+  }
+ ],
  "items": [
   {
    "id": "b01",

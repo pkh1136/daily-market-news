@@ -88,6 +88,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   display: flex; justify-content: space-between; gap: 12px;
   font-size: 12px; color: var(--muted); font-weight: 600;
 }
+.mh-left { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
+.mh-wx { font-weight: 500; color: var(--muted); white-space: nowrap; }
+.wx-icon { margin-right: 4px; }
 .mh-name {
   display: inline-block; margin-top: 6px;
   font-family: var(--serif); font-weight: 900; color: var(--ink); text-decoration: none;
@@ -195,7 +198,9 @@ a.thumb:hover .photo, a.thumb:hover .flag img { transform: scale(1.03); }
 .markets table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
 .markets th, .markets td { padding: 6px 2px; border-bottom: 1px solid var(--line); text-align: left; }
 .markets thead th { font-size: 11px; font-weight: 600; color: var(--muted); border-bottom-color: var(--rule); }
-.markets tbody th { font-weight: 700; }
+.markets tbody th { font-weight: 700; white-space: nowrap; }
+.markets .asof { margin-left: 6px; font-size: 10px; font-weight: 500; color: var(--muted); }
+.rail-sub { margin-left: 6px; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .markets .num { text-align: right; }
 .chg { font-weight: 700; white-space: nowrap; }
 .chg.up { color: var(--up); }
@@ -302,9 +307,7 @@ a.pn:hover .pn-t { text-decoration: underline; text-underline-offset: 4px; }
   max-width: 1120px; margin: 40px auto 0; padding: 22px var(--gutter) 44px;
   border-top: 4px double var(--rule); text-align: center; font-size: 12px; line-height: 1.7; color: var(--muted);
 }
-.ft-name { font-family: var(--serif); font-weight: 900; font-size: 20px; color: var(--ink); margin-bottom: 8px; }
-.site-footer a { color: var(--muted); }
-.foot-links { margin-top: 6px; }
+.ft-name { font-family: var(--serif); font-weight: 900; font-size: 20px; color: var(--ink); }
 
 /* ---------- 반응형 ---------- */
 @media (max-width: 960px) {
@@ -324,7 +327,7 @@ a.pn:hover .pn-t { text-decoration: underline; text-underline-offset: 4px; }
 }
 @media (max-width: 480px) {
   :root { --gutter: 16px; --row-w: 96px; }
-  .mh-util { font-size: 11px; }
+  .mh-util { font-size: 11px; align-items: flex-start; }
   .mh-tag { display: none; }
   .mh-nav a { padding: 8px 12px 7px; }
   .front { padding-top: 20px; }

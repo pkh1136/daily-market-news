@@ -62,6 +62,15 @@ git push
 | `kw` | | 썸네일 대체 타일에 크게 쓰는 키워드. |
 | `img` | | 썸네일 이미지 URL(http/https). 없으면 빌드 때 기사 원문의 대표 이미지(og:image) 주소를 찾아 씁니다. `""`는 "대표 이미지 없음"으로 표시된 값입니다. 이미지 파일은 저장소에 넣지 않습니다. |
 
+### 지수 종가와 날씨 (자동)
+
+`tools/fill_context.py`가 비어 있는 호에 다음을 채웁니다.
+
+- `markets`: 호 날짜 직전 거래일 종가. 코스피·코스닥은 네이버 금융, 다우존스·나스닥·S&P500은 Yahoo Finance에서 가져옵니다. 항목마다 `asof`(종가 날짜, `MM/DD`)가 붙습니다.
+- `weather`: Open-Meteo 일별 예보로 만든 그날 서울 날씨. 형식은 `{"city","code","icon","desc","tmin","tmax","pop"}`이고, 제호 날짜 아래에 표시됩니다.
+
+GitHub Actions는 빌드 전에 최근 7개 호에 사진 주소·지수·날씨를 채우고, 바뀐 `data/*.json`을 `github-actions[bot]` 이름으로 main에 다시 커밋합니다. 그래서 로컬에서 push하기 전에는 `git pull`을 먼저 하세요.
+
 ### 썸네일 순서
 
 1. 기사 사진(`img`, 또는 빌드 때 찾은 og:image)
@@ -91,6 +100,7 @@ data/YYYY-MM-DD.json   하루치 데이터 (매일 추가)
 site.json              사이트 이름, base_url, 푸터 문구, 연락 링크(contact_url)
 build.py               데이터 검사 + _site/ 생성
 tools/fill_images.py   기사 대표 이미지(og:image) 주소 채우기
+tools/fill_context.py  전 거래일 지수 종가·서울 날씨 채우기
 templates/             base.html, issue.html, archive.html, search.html ({{변수}} 치환)
 static/                style.css, app.js, favicon.svg
 .github/workflows/pages.yml

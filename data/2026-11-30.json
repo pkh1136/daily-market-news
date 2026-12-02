@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 30일 월요일, 좋은 아침입니다",
  "theme": "증안펀드 납입 결정, 흔들리는 증시에 대비",
+ "weather": {
+  "city": "서울",
+  "code": 2,
+  "icon": "⛅",
+  "desc": "구름 조금",
+  "tmin": 3,
+  "tmax": 14,
+  "pop": 2
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "4,915.68",
+   "change": "+4.34%",
+   "dir": "up",
+   "asof": "11/27"
+  },
+  {
+   "name": "코스닥",
+   "value": "708.99",
+   "change": "+8.13%",
+   "dir": "up",
+   "asof": "11/27"
+  },
+  {
+   "name": "다우존스",
+   "value": "50,774.94",
+   "change": "+1.18%",
+   "dir": "up",
+   "asof": "11/27"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,129.50",
+   "change": "+2.31%",
+   "dir": "up",
+   "asof": "11/27"
+  },
+  {
+   "name": "S&P500",
+   "value": "7,297.49",
+   "change": "+1.60%",
+   "dir": "up",
+   "asof": "11/27"
+  }
+ ],
  "items": [
   {
    "id": "a01",

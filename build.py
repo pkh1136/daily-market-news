@@ -93,6 +93,9 @@ class Issue:
         self.title = data["title"]
         self.theme = (data.get("theme") or "").strip() or self.title
         self.markets = data.get("markets") or []
+        w = data.get("weather")
+        ok = isinstance(w, dict) and all(isinstance(w.get(k), (int, float)) for k in ("tmin", "tmax"))
+        self.weather = w if ok else None
         self.items = data["items"]
         # 카테고리별로 묶되 처음 등장한 순서를 지킨다.
         self.sections = []
@@ -243,7 +246,7 @@ class Site:
         return f"{self.base}/{rel}" if rel else f"{self.base}/"
 
     def page(self, *, rel_path, root, title, description, content, tab,
-             bar_date, bar_right="", head_extra="", body_class=""):
+             bar_date, bar_right="", weather=None, head_extra="", body_class=""):
         cfg = self.cfg
         if cfg.get("contact_url") and is_http(cfg["contact_url"]):
             contact = f'<a href="{esc(cfg["contact_url"])}" {EXT}>{esc(cfg.get("contact_label") or "연락하기")}</a>'
@@ -262,6 +265,7 @@ class Site:
             "latest_href": root + self.latest.path,
             "bar_date": esc(bar_date),
             "bar_right": esc(bar_right),
+            "weather": weather_html(weather if weather is not None else self.latest.weather),
             "tagline": esc(cfg.get("tagline", "")),
             "cur_today": cur["today"],
             "cur_archive": cur["archive"],
@@ -354,20 +358,35 @@ def story_html(it, kind, *, lazy=True):
     )
 
 
+def weather_html(w):
+    """제호 날짜 아래 한 줄: ☁️ 서울 흐림 · 2° / 10° · 강수 41%"""
+    if not w:
+        return ""
+    pop = w.get("pop")
+    parts = [f'{esc(w.get("city") or "서울")} {esc(w.get("desc") or "")}'.strip(),
+             f'{round(w["tmin"])}° / {round(w["tmax"])}°']
+    if isinstance(pop, (int, float)):
+        parts.append(f"강수 {round(pop)}%")
+    return (f'<span class="mh-wx"><span class="wx-icon" aria-hidden="true">{esc(w.get("icon") or "")}</span>'
+            f'{" · ".join(parts)}</span>')
+
+
 def markets_html(markets):
     if not markets:
         return ""
     arrow = {"up": "▲", "down": "▼", "flat": "–"}
     rows = "".join(
-        f'<tr><th scope="row">{esc(m["name"])}</th><td class="num">{esc(m["value"])}</td>'
+        f'<tr><th scope="row">{esc(m["name"])}'
+        + (f'<span class="asof">{esc(m["asof"])}</span>' if m.get("asof") else "")
+        + f'</th><td class="num">{esc(m["value"])}</td>'
         f'<td class="num chg {esc(m["dir"])}"><span aria-hidden="true">{arrow[m["dir"]]}</span> {esc(m["change"])}</td></tr>'
         for m in markets
     )
     return (
         '<section class="markets" aria-labelledby="markets-h">'
-        '<h2 class="rail-h" id="markets-h">Markets</h2>'
-        '<table><thead><tr><th scope="col">지표</th><th scope="col" class="num">값</th>'
-        f'<th scope="col" class="num">등락</th></tr></thead><tbody>{rows}</tbody></table></section>'
+        '<h2 class="rail-h" id="markets-h">Markets <span class="rail-sub">전 거래일 종가</span></h2>'
+        '<table><thead><tr><th scope="col">지수</th><th scope="col" class="num">종가</th>'
+        f'<th scope="col" class="num">등락률</th></tr></thead><tbody>{rows}</tbody></table></section>'
     )
 
 
@@ -463,7 +482,7 @@ def build_issue(site, idx):
     ])
     write(iss.path, site.page(
         rel_path=iss.path, root=root, title=title, description=desc, content=content,
-        tab="today" if iss is site.latest else "", bar_date=iss.date_ko,
+        tab="today" if iss is site.latest else "", bar_date=iss.date_ko, weather=iss.weather or {},
         bar_right=f"제{iss.no}호 · {EDITIONS[iss.edition]}", head_extra=head,
         body_class="page-issue",
     ))

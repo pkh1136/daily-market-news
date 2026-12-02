@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 19일 목요일, 좋은 아침입니다",
  "theme": "엔비디아 실적에도 흔들린 월가, 코스피는 5000선 탈환",
+ "weather": {
+  "city": "서울",
+  "code": 1,
+  "icon": "🌤️",
+  "desc": "대체로 맑음",
+  "tmin": -1,
+  "tmax": 4,
+  "pop": 0
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,067.44",
+   "change": "+1.99%",
+   "dir": "up",
+   "asof": "11/18"
+  },
+  {
+   "name": "코스닥",
+   "value": "662.81",
+   "change": "+1.96%",
+   "dir": "up",
+   "asof": "11/18"
+  },
+  {
+   "name": "다우존스",
+   "value": "50,198.17",
+   "change": "-1.11%",
+   "dir": "down",
+   "asof": "11/18"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,429.88",
+   "change": "+0.42%",
+   "dir": "up",
+   "asof": "11/18"
+  },
+  {
+   "name": "S&P500",
+   "value": "7,323.63",
+   "change": "-0.23%",
+   "dir": "down",
+   "asof": "11/18"
+  }
+ ],
  "items": [
   {
    "id": "a01",

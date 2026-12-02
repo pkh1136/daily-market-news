@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 27일 금요일, 좋은 아침입니다",
  "theme": "금통위 기준금리 인상, 미국은 추수감사절 휴장",
+ "weather": {
+  "city": "서울",
+  "code": 2,
+  "icon": "⛅",
+  "desc": "구름 조금",
+  "tmin": 6,
+  "tmax": 15,
+  "pop": 76
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "4,711.21",
+   "change": "+0.29%",
+   "dir": "up",
+   "asof": "11/26"
+  },
+  {
+   "name": "코스닥",
+   "value": "655.71",
+   "change": "+0.78%",
+   "dir": "up",
+   "asof": "11/26"
+  },
+  {
+   "name": "다우존스",
+   "value": "50,182.95",
+   "change": "+0.33%",
+   "dir": "up",
+   "asof": "11/25"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,585.80",
+   "change": "-0.62%",
+   "dir": "down",
+   "asof": "11/25"
+  },
+  {
+   "name": "S&P500",
+   "value": "7,182.78",
+   "change": "-0.25%",
+   "dir": "down",
+   "asof": "11/25"
+  }
+ ],
  "items": [
   {
    "id": "a01",

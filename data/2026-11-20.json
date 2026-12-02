@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 20일 금요일, 좋은 아침입니다",
  "theme": "앤트로픽 나스닥 데뷔에 AI주 다시 들썩",
+ "weather": {
+  "city": "서울",
+  "code": 1,
+  "icon": "🌤️",
+  "desc": "대체로 맑음",
+  "tmin": -3,
+  "tmax": 1,
+  "pop": 0
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,137.89",
+   "change": "+1.39%",
+   "dir": "up",
+   "asof": "11/19"
+  },
+  {
+   "name": "코스닥",
+   "value": "684.81",
+   "change": "+3.32%",
+   "dir": "up",
+   "asof": "11/19"
+  },
+  {
+   "name": "다우존스",
+   "value": "49,097.06",
+   "change": "-2.19%",
+   "dir": "down",
+   "asof": "11/19"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,879.20",
+   "change": "-2.25%",
+   "dir": "down",
+   "asof": "11/19"
+  },
+  {
+   "name": "S&P500",
+   "value": "7,175.83",
+   "change": "-2.02%",
+   "dir": "down",
+   "asof": "11/19"
+  }
+ ],
  "items": [
   {
    "id": "a01",

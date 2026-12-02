@@ -4,6 +4,52 @@
  "label": "DAILY MARKET NEWS",
  "title": "11월 26일 목요일, 좋은 아침입니다",
  "theme": "美 관세 우려에 코스피 다시 급락",
+ "weather": {
+  "city": "서울",
+  "code": 3,
+  "icon": "☁️",
+  "desc": "흐림",
+  "tmin": 5,
+  "tmax": 14,
+  "pop": 2
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "4,697.51",
+   "change": "-6.16%",
+   "dir": "down",
+   "asof": "11/25"
+  },
+  {
+   "name": "코스닥",
+   "value": "650.64",
+   "change": "-2.29%",
+   "dir": "down",
+   "asof": "11/25"
+  },
+  {
+   "name": "다우존스",
+   "value": "50,182.95",
+   "change": "+0.33%",
+   "dir": "up",
+   "asof": "11/25"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,585.80",
+   "change": "-0.62%",
+   "dir": "down",
+   "asof": "11/25"
+  },
+  {
+   "name": "S&P500",
+   "value": "7,182.78",
+   "change": "-0.25%",
+   "dir": "down",
+   "asof": "11/25"
+  }
+ ],
  "items": [
   {
    "id": "a01",
