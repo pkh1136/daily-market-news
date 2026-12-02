@@ -925,6 +925,36 @@ def build_root_files(site):
 </html>
 """)
     write(".nojekyll", "")
+    build_404(site)
+
+
+def build_404(site):
+    """GitHub Pages가 없는 주소에 보여 주는 404.html.
+    메일 버튼이 그날 호(newsletters/YYYY/MMDD.html)를 가리키므로, 업로드·배포 전에 열었거나
+    업로드가 실패한 날에도 빈 오류 화면 대신 안내와 최신 호 링크를 보여 준다.
+    404 페이지는 어느 깊이의 주소에서나 쓰이므로 링크는 사이트 절대 경로로 만든다."""
+    from urllib.parse import urlsplit
+    root = urlsplit(site.base).path.rstrip("/") + "/"
+    latest = esc(root + site.latest.path)
+    content = f"""<section class="notfound" style="max-width:40rem;margin:3rem auto;padding:0 1rem">
+<h1 id="nf-title" style="font-size:1.6rem;margin:0 0 .75rem">페이지를 찾을 수 없습니다</h1>
+<p id="nf-desc">주소가 바뀌었거나 없는 페이지입니다.</p>
+<p style="margin-top:1.5rem"><a href="{latest}">최신 호({esc(site.latest.date_ko)}) 보기</a>
+ · <a href="{esc(root)}newsletters/">지난 호 목록</a></p>
+</section>
+<script>
+(function () {{
+  var m = location.pathname.match(/newsletters\\/(\\d{{4}})\\/(\\d{{2}})(\\d{{2}})\\.html$/);
+  if (!m) return;
+  var mo = +m[2], d = +m[3];
+  document.getElementById("nf-title").textContent = mo + "월 " + d + "일 호는 아직 올라오지 않았습니다";
+  document.getElementById("nf-desc").textContent =
+    "그날 호는 아침 메일 발송 뒤 몇 분 안에 사이트에 올라옵니다. 잠시 뒤 새로고침해 보세요. 계속 보이지 않으면 그날 사이트 반영이 실패한 것입니다.";
+}})();
+</script>"""
+    write("404.html", site.page(rel_path="404.html", root=root, title=f"{site.name} · 페이지 없음",
+                                description=f"{site.name} 페이지 없음", content=content, tab="",
+                                bar_date=site.latest.date_ko, head_extra='<meta name="robots" content="noindex">'))
 
 
 def main():
