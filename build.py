@@ -14,6 +14,8 @@ import shutil
 import sys
 from urllib.parse import urlsplit
 
+from textutil import country_of, normalize_title, item_datetime, KST
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT, "data")
 TPL_DIR = os.path.join(ROOT, "templates")
@@ -293,47 +295,8 @@ class Site:
         })
 
 
-# 제목에서 나라를 찾아 사진이 없을 때 국기 이미지를 쓴다. (코드, 이름, 정규식) — 제목에서 가장 먼저 나오는 나라.
-COUNTRIES = [
-    ("us", "미국", r"미국|美|미(?=·)|트럼프|워싱턴|백악관|월가|뉴욕증시|나스닥|다우|S&P|연준|\bFed\b|루비오|파월"),
-    ("cn", "중국", r"중국|中(?=[\s,·…'\"]|$|국|國)|중(?=·)|시진핑|베이징|화웨이|딥시크|선전에서"),
-    ("jp", "일본", r"일본|日(?=[\s,·…'\"])|도쿄|엔화|닛케이"),
-    ("ru", "러시아", r"러시아|러(?=[\s,·…'\"])|푸틴|크렘린|모스크바"),
-    ("ua", "우크라이나", r"우크라이나|우크라|젤렌스키|키이우"),
-    ("ir", "이란", r"이란(?![다])|하메네이|테헤란|호르무즈"),
-    ("il", "이스라엘", r"이스라엘|네타냐후|가자지구"),
-    ("sa", "사우디아라비아", r"사우디|리야드"),
-    ("ye", "예멘", r"후티|예멘"),
-    ("kp", "북한", r"북한|北(?=[\s,·…'\"])|김정은|평양"),
-    ("tw", "대만", r"대만|타이완|TSMC"),
-    ("gb", "영국", r"영국|英(?=[\s,·…'\"])|런던"),
-    ("de", "독일", r"독일|베를린"),
-    ("fr", "프랑스", r"프랑스|마크롱"),
-    ("id", "인도네시아", r"인도네시아"),
-    ("in", "인도", r"인도(?!네시아)|모디"),
-    ("eu", "유럽연합", r"유럽|\bEU\b|\bECB\b|유로존|브뤼셀"),
-    ("vn", "베트남", r"베트남"),
-    ("tr", "튀르키예", r"튀르키예|터키"),
-    ("pk", "파키스탄", r"파키스탄"),
-    ("iq", "이라크", r"이라크"),
-    ("br", "브라질", r"브라질"),
-    ("mx", "멕시코", r"멕시코"),
-    ("ca", "캐나다", r"캐나다"),
-    ("au", "호주", r"호주"),
-    ("hk", "홍콩", r"홍콩"),
-    ("sg", "싱가포르", r"싱가포르"),
-]
-COUNTRY_RE = [(c, n, re.compile(p)) for c, n, p in COUNTRIES]
+# 국기 판정 규칙은 textutil.py (COUNTRY_RULES) 에 있고 tests/test_flags.py 로 검사한다.
 FLAG_URL = "https://flagcdn.com/{code}.svg"
-
-
-def country_of(title):
-    best = None
-    for code, name, rx in COUNTRY_RE:
-        m = rx.search(title)
-        if m and (best is None or m.start() < best[0]):
-            best = (m.start(), code, name)
-    return best[1:] if best else None
 
 
 def thumb_html(it, cls, *, lazy=True, link=True):
@@ -347,7 +310,7 @@ def thumb_html(it, cls, *, lazy=True, link=True):
     ctry = country_of(it["title"])
     load = ' loading="lazy"' if lazy else ' fetchpriority="high"'
     if ctry:
-        layers += (f'<span class="flag"><img src="{FLAG_URL.format(code=ctry[0])}" alt=""{load} decoding="async" '
+        layers += (f'<span class="flag"><img src="{FLAG_URL.format(code=ctry[0])}" alt="{esc(ctry[1])} 국기"{load} decoding="async" '
                    f'onerror="this.parentNode.remove()"><span class="flag-name">{esc(kw or ctry[1])}</span></span>')
     if it.get("img"):
         layers += (f'<img class="photo" src="{esc(it["img"])}" alt=""{load} decoding="async" '
