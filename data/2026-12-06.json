@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-06",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "12월 6일 일요일, 주말에 읽어볼 만한 이슈",
+ "theme": "AI 수익성 우려 속 FOMC 앞둔 한 주, 중동 긴장 고조",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
+   "title": "이란 외무장관, 핵 교리 변화 가능성 시사…\"매우 위험한 상황\"",
+   "time": "12/06 00:15",
+   "src": "The National",
+   "kw": "이란 핵",
+   "summary": "아라그치 장관은 도하 포럼에서 NPT 가입도 자국 핵 프로그램을 지켜주지 못했다며, 핵 정책을 바꿀지를 두고 이란 내부에 논쟁이 있다고 밝혔다.",
+   "title_orig": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+   "title": "후티의 리야드 위협에 사우디 주도 연합군 대응 나서",
+   "time": "12/05 21:31",
+   "src": "Al Jazeera",
+   "kw": "중동",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
+   "summary": "파라산 제도의 항구 부두가 탄도미사일에 맞자 연합군이 군사 대응을 선언했고, 후티는 사나 공격 위협이 실행되면 리야드의 아람코 본사 등을 노리겠다고 맞섰다.",
+   "title_orig": "Saudi-led coalition launches response as Houthis threaten Riyadh"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+   "title": "호르무즈 인근서 美 F-16 추락…경위 두고 엇갈린 주장",
+   "time": "12/05 20:29",
+   "src": "Al Jazeera",
+   "kw": "호르무즈",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T064709Z_2001710865_RC2HZOAUUI53_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796472500.jpg?resize=1920%2C1440",
+   "summary": "미 중부사령부는 오만 해안 부근에서 비상 탈출한 조종사를 구조했고 원인은 조사 중이라고 설명했다. 이란 쪽에서는 다른 미군기에 격추됐다는 주장까지 나왔다.",
+   "title_orig": "US F-16 aircraft downed near Hormuz: What happened and how?"
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.kyivpost.com/post/92137",
+   "title": "쿠슈너·위트코프, 우크라·유럽·나토와 안전보장 전략 협의",
+   "time": "12/05 18:44",
+   "src": "Kyiv Post",
+   "kw": "우크라이나",
+   "summary": "두 특사는 4일 우크라이나와 유럽 5개국, 나토, EU 대표들을 만나 최근의 러시아 접촉 상황과 전후 안전보장을 점검하며 다자 협상에 앞서 입장을 맞췄다.",
+   "title_orig": "Kushner and Witkoff Hold Strategy Talks With Ukraine, E5, NATO, and EU on Security Guarantees"
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026120513777",
+   "title": "中 '호랑이 사냥' 속도…한 달 새 전현직 지방 당서기 3명 조사",
+   "time": "12/05 17:35",
+   "src": "한국경제",
+   "kw": "중국"
+  },
+  {
+   "id": "b06",
+   "cat": "세계정치",
+   "url": "https://abcnews.com/International/5-workers-killed-fire-russian-nuclear-weapons-research/story?id=138658368",
+   "title": "러시아 핵무기 연구센터 화재로 직원 5명 사망",
+   "time": "12/05 04:07",
+   "src": "ABC News",
+   "kw": "러시아",
+   "img": "https://i.abcnewsfe.com/a/019e65c1-ca11-4044-b717-788011b9d607/russia-power-plant_1796376584676_hpMain_16x9.jpg?w=1600",
+   "summary": "폐쇄도시 사로프의 핵 연구시설에서 불이 났다. 러시아 측은 핵분열 물질 시설과 주민에게는 위협이 없다고 밝혔고, 우크라이나는 관여 사실을 부인했다.",
+   "title_orig": "5 workers killed in fire at Russian nuclear weapons research center"
+  },
+  {
+   "id": "b07",
+   "cat": "글로벌경제",
+   "url": "https://nsjonline.com/article/2026/12/china-us-trading-partners-tariff-plans/",
+   "title": "中 등 교역국들, 트럼프 새 관세 계획에 반발",
+   "time": "12/05 23:55",
+   "src": "AP·North State Journal",
+   "kw": "관세",
+   "img": "https://nsjonline.com/wp-content/uploads/2026/12/china-us-trading-partners-tariff-plans.jpg",
+   "summary": "미국이 301조 조사를 근거로 14개 경제권에 새 관세를 예고하자 중국·일본 등이 과잉생산 지적을 반박했다. 중국에는 20%가 적용되며 40%까지 오를 수 있다.",
+   "title_orig": "China, US trading partners hit back at Trump’s new tariff plans"
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026120512407",
+   "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+   "time": "12/05 13:18",
+   "src": "한국경제",
+   "kw": "관세",
+   "summary": "트럼프 대통령은 레이건국방포럼에서 고율 관세 카드로 압박 수위를 높였고, 이와 함께 1조5000억달러에 이르는 국방예산을 통과시켜 달라고 촉구했다."
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+   "title": "월가 급락…엔비디아發 AI 우려 다시 부각",
+   "time": "12/05 06:32",
+   "src": "Reuters·Yahoo Finance",
+   "kw": "뉴욕증시",
+   "img": "https://s.yimg.com/lo/mysterio/api/6c8dcbdc8162000b13ef78a19ae8f25833a5845d640a9dbedd7a751779a78d10/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F9fa3bc0349632e26dfbf0b6ad3ae3185.jpg_up.jpg",
+   "summary": "대장주 엔비디아가 분기보고서 제출을 늦출 것이라는 보도에 7.8% 급락하며 지수를 끌어내렸다. 부진한 11월 고용 탓에 내년 추가 금리 인상 베팅은 줄었다.",
+   "title_orig": "Wall Street records sharp drop as Nvidia sparks fresh AI worries"
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://whbl.com/2026/12/04/soft-november-jobs-report-complicates-fed-math/",
+   "title": "부진한 11월 고용지표, 복잡해진 연준의 셈법",
+   "time": "12/04 23:13",
+   "src": "Reuters·WHBL",
+   "kw": "연준",
+   "img": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/04/2026-12-04T141128Z_1_LYNXMPEMB3175_RTROPTP_3_USA-ECONOMY-JOBS.JPG",
+   "summary": "비농업 일자리가 예상과 달리 6,000명 줄어 90,000명 증가를 점친 전망을 크게 벗어났다. 실업률은 4%로 낮아져 금리 인상을 검토하는 연준의 판단이 까다로워졌다.",
+   "title_orig": "Soft November jobs report complicates Fed math"
+  },
+  {
+   "id": "b11",
+   "cat": "글로벌경제",
+   "url": "https://www.aol.com/articles/french-bonds-exited-crisis-territory-112415000.html",
+   "title": "프랑스 국채, '위기 구간' 벗어났지만 2027년이 변수",
+   "time": "12/04 20:24",
+   "src": "Reuters·AOL",
+   "kw": "프랑스",
+   "img": "https://hermes.media.transform.aol.com/e8ab1a39e99b2ba66e1a199991d7393717b08da8/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/1e10b6f0-a6e3-3042-a84d-d89f7a865ae9/720ceb71-314b-493e-977d-8854d8eda02d.jpg",
+   "summary": "프랑스 10년물 금리가 4.6%로 10주 만의 최저까지 내려왔지만, 빠듯한 재정과 갈라진 정치 지형 때문에 투자자들은 대선을 앞두고 추가 매수를 주저한다.",
+   "title_orig": "French bonds have exited 'crisis territory' but watch out for 2027"
+  },
+  {
+   "id": "b12",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026120407437",
+   "title": "OECD, 韓성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+   "time": "12/04 19:12",
+   "src": "한국경제",
+   "kw": "OECD",
+   "img": "https://img.hankyung.com/photo/202612/01.46597582.1.jpg",
+   "summary": "OECD는 반도체 경기 호조를 반영해 한국의 성장 눈높이를 높이는 한편, 나랏빚 비중을 줄이고 재정은 긴축적으로 운용하라는 조언도 함께 내놨다."
+  },
+  {
+   "id": "b13",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202612040060i",
+   "title": "흔들리는 아마존의 클라우드 제국…AI 시대에도 1위 지킬까 [김인엽의 AI프런티어]",
+   "time": "12/05 10:00",
+   "src": "한국경제",
+   "kw": "클라우드",
+   "img": "https://img.hankyung.com/photo/202612/01.46639749.1.jpg",
+   "summary": "AWS는 리인벤트 행사에서 가성비를 내세운 AI 모델 '에르고'와 에이전트용 칩 '트레이니엄3SR'을 선보이며, 구글의 추격에 맞서 클라우드 재설계에 나섰다."
+  },
+  {
+   "id": "b14",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202612051125i",
+   "title": "예산 4분의1 국채로 메우는 日…현금지원에 소비세 감세까지 [도쿄나우]",
+   "time": "12/05 09:49",
+   "src": "한국경제",
+   "kw": "일본 재정",
+   "summary": "중·저소득 근로자의 구매력이 약해진 가운데 일본에서는 1인당 해마다 10만엔을 주는 지원이 거론되며, 그 대상은 전체 근로자의 60%에 이른다."
+  },
+  {
+   "id": "b15",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026120405971",
+   "title": "[토요칼럼] 반도체 착시, 30년 전에도 그랬다",
+   "time": "12/04 17:50",
+   "src": "한국경제",
+   "kw": "반도체",
+   "summary": "1996년 반도체 특수에 취해 경상적자 경고를 흘려듣다 IMF 사태로 간 경험을 되짚으며, 거시지표가 달아오른 올해도 다음 위기에 대비하자고 주문한 칼럼이다."
+  },
+  {
+   "id": "b16",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026120406281",
+   "title": "[사설] AI가 뒤흔든 암호 체계…디지털 안보 시급히 재정비해야",
+   "time": "12/04 17:45",
+   "src": "한국경제",
+   "kw": "디지털안보"
+  },
+  {
+   "id": "b17",
+   "cat": "전망",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html",
+   "title": "다음 주(12/7~11) 주목할 종목: 연준 결정·CPI·브로드컴 실적",
+   "time": "12/06 01:29",
+   "src": "Investing.com·Yahoo Finance",
+   "kw": "주간일정",
+   "summary": "연준의 수요일 금리 결정과 목요일 11월 소비자물가 발표가 잡혀 있다. 브로드컴은 9일 장 마감 뒤 실적을 내며 AI 인프라 지출이 이어질지 가늠하게 해준다.",
+   "title_orig": "Investing.com’s stocks to watch in the week ahead: December 7–11, 2026"
+  },
+  {
+   "id": "b18",
+   "cat": "전망",
+   "url": "https://www.dailian.co.kr/news/view/1723432",
+   "title": "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]",
+   "time": "12/06 00:10",
+   "src": "데일리안",
+   "kw": "주간전망",
+   "img": "https://cdnimage.dailian.co.kr/news/202612/news_1796347525223_1723432_m_1.png",
+   "summary": "외국인 수급이 방향타로 꼽힌다. 지난주 AI 기대로 오르던 지수는 오픈AI 매출 우려에 꺾였고, 시장은 FOMC의 이후 금리 경로와 미국 CPI를 주시한다."
+  },
+  {
+   "id": "b19",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612040847i",
+   "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+   "time": "12/05 11:00",
+   "src": "한국경제",
+   "kw": "FOMC",
+   "img": "https://img.hankyung.com/photo/202612/ZN.46639925.1.jpg",
+   "summary": "오픈AI발 우려로 국내 반도체주가 급락한 상황에서 10일에는 FOMC 금리 결정과 브로드컴 실적, 선물·옵션 동시 만기와 지수 정기 변경이 한꺼번에 몰린다."
+  },
+  {
+   "id": "b20",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/2026120495856",
+   "title": "엔비디아·스페이스X '우주 동맹'…삼전닉스 올라타야 할 이유 [강경주의 테크X]",
+   "time": "12/05 09:30",
+   "src": "한국경제",
+   "kw": "우주",
+   "summary": "엔비디아와 스페이스X가 '카이버 갤럭시'로 우주 협업에 나선 만큼, 한국은 HBM 공급 강점을 지렛대 삼아 우주 생태계 진입을 노려야 한다는 분석이다."
+  }
+ ]
+}
