@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-08",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 8일 화요일, 좋은 아침입니다",
+ "theme": "엔비디아·테슬라 악재에 뉴욕 기술주 급락, 코스피는 음봉 마감",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612085257i",
+   "title": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운]",
+   "time": "12/08 01:52",
+   "src": "한국경제",
+   "kw": "나스닥",
+   "img": "https://img.hankyung.com/photo/202612/01.46662417.1.jpg",
+   "summary": "테슬라와 스페이스X의 합병 협상이 끝나고 엔비디아가 실적 보고서 제출을 미루면서 뉴욕 기술주가 동반 약세를 보였다. 금리 인상 우려와 설비투자 둔화 걱정까지 겹쳐 투자심리가 위축됐다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612074470i",
+   "title": "[마감시황] 외인·기관·개미 '모두 팔자'에…코스피 결국 '음봉 마감'",
+   "time": "12/07 16:11",
+   "src": "한국경제",
+   "kw": "코스피",
+   "img": "https://img.hankyung.com/photo/202612/01.46663563.1.jpg",
+   "summary": "국내 증시는 AI 수익성 우려와 FOMC 경계감에 하락 마감했지만, 보안주 급등과 지주사 강세 등 개별 호재가 있는 업종은 차별화된 상승세를 보였다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612074116i",
+   "title": "美 나스닥 첫 야간 거래서 낙폭 줄인 엔비디아, 알파벳…코스피도 급락 대신 '약보합'",
+   "time": "12/07 15:58",
+   "src": "한국경제",
+   "kw": "야간거래",
+   "img": "https://img.hankyung.com/photo/202612/ZN.46660519.1.jpg",
+   "summary": "미국 정규장 밖 야간 거래가 시작되며 국내 증시와의 실시간 연동이 가까워졌고, 국내 자본 이탈 가능성도 주목받고 있다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
+   "title": "국제유가 3거래일 연속 하락…공급 증가·미 경제 우려",
+   "time": "12/07 09:54",
+   "src": "Reuters·Yahoo Finance",
+   "kw": "국제유가",
+   "img": "https://s.yimg.com/lo/mysterio/api/1f1472270e84d75b7d413f79db5a1080cef3514ac69be8e35f51c23e698db49e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fc7ab1f8aa72e65e9b01339d454e021ab.jpg_up.jpg",
+   "summary": "국제유가는 중동 공급 차질 우려에도 공급 과잉 전망에 밀려 하락 마감했다. 12월 중동 원유 선적 전망은 크게 낮아졌다.",
+   "title_orig": "Oil settles down almost 2% on mixed supply outlook"
+  },
+  {
+   "id": "b01",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120749121",
+   "title": "美·英, 해외주식 '이월공제' 무기한인데…韓은 손실 못넘겨 불이익",
+   "time": "12/07 18:02",
+   "src": "한국경제",
+   "kw": "해외주식",
+   "img": "https://img.hankyung.com/photo/202612/AA.46665407.1.jpg",
+   "summary": "미국과 영국은 해외주식 손실을 무기한 이월공제하지만 한국은 손실을 다음 해로 넘기지 못해 투자자가 불리하다는 지적이 나온다. 세제 개선 논의도 커지는 중이다."
+  },
+  {
+   "id": "b02",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612074414i",
+   "title": "나스닥 담은 국내 ETF 132조…'23시간 거래'에 투자 셈법 바뀐다",
+   "time": "12/07 17:09",
+   "src": "한국경제",
+   "kw": "나스닥 ETF",
+   "summary": "나스닥 야간 거래 도입으로 국내 상장 나스닥 ETF 간 경쟁이 치열해질 전망이다. 세금, 운용보수, 거래비용이 상품 선택의 핵심 변수로 떠올랐다."
+  },
+  {
+   "id": "b03",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120742226",
+   "title": "미래에셋운용, 'TIGER 머니마켓액티브' ETF 순자산 4조원 돌파",
+   "time": "12/07 14:45",
+   "src": "한국경제",
+   "kw": "머니마켓 ETF",
+   "img": "https://img.hankyung.com/photo/202612/01.46232323.1.jpg",
+   "summary": "미래에셋운용의 'TIGER 머니마켓액티브' ETF 순자산이 4조원을 넘어서며 운용 규모 확대를 알렸다."
+  },
+  {
+   "id": "b04",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612074056i",
+   "title": "뉴욕 야간거래서 AI·반도체·암호화폐주 집중 거래…기관은 '미온적'",
+   "time": "12/07 14:40",
+   "src": "한국경제",
+   "kw": "야간거래",
+   "img": "https://img.hankyung.com/photo/202612/ZK.46523711.1.jpg",
+   "summary": "뉴욕 야간 거래 첫날 AI·반도체·암호화폐주에 거래가 몰렸지만, 기관투자자들은 유동성과 신뢰를 이유로 관망세를 보였다. 중장기적으로는 거래가 확산할 것이라는 전망이 나온다."
+  },
+  {
+   "id": "c01",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120752037",
+   "title": "[속보] LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\"",
+   "time": "12/07 22:30",
+   "src": "한국경제",
+   "kw": "2차전지",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46662467.1.jpg"
+  },
+  {
+   "id": "c02",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120747236",
+   "title": "삼성전자 21조 쓴다는데…\"호재다\" 개미들 술렁이는 이유 [분석+]",
+   "time": "12/07 22:00",
+   "src": "한국경제",
+   "kw": "반도체",
+   "img": "https://img.hankyung.com/photo/202612/AD.46564283.1.jpg",
+   "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 인수를 막바지 협상 중이라는 보도가 나오며 AI 냉각 사업 확장 기대가 커졌다. 증권가는 주주환원에는 영향이 없을 것으로 봤다."
+  },
+  {
+   "id": "c03",
+   "cat": "산업",
+   "url": "https://www.irishtimes.com/business/2026/12/07/nvidia-shares-slide-4-before-us-markets-open-after-delay-to-quarterly-report/",
+   "title": "엔비디아, 분기보고서 제출 지연에 장전 4% 하락",
+   "time": "12/07 20:44",
+   "src": "Financial Times·Irish Times",
+   "kw": "엔비디아",
+   "summary": "엔비디아가 내부 보고 체계의 약점을 밝히고 분기 보고서 제출을 미루면서 장전 거래에서 주가가 하락했다. 내부 조사는 CEO의 행위를 넘어 수출통제 위반 가능성까지 살피는 것으로 전해졌다.",
+   "title_orig": "Nvidia shares slide 4% before US markets open after delay to quarterly report"
+  },
+  {
+   "id": "c04",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120750767",
+   "title": "코오롱티슈진 TG-C, 두 번째 美 3상도 실패…주가 하한가 직행",
+   "time": "12/07 19:35",
+   "src": "한국경제",
+   "kw": "바이오",
+   "summary": "코오롱티슈진의 TG-C 임상이 두 번째로 실패하며 통증과 기능 개선에서 위약과 차이를 보이지 못했다. 회사 측은 분석법에 따라 결과가 달라졌다고 설명했다."
+  },
+  {
+   "id": "c05",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120750467",
+   "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
+   "time": "12/07 18:46",
+   "src": "한국경제",
+   "kw": "HBM",
+   "img": "https://img.hankyung.com/photo/202612/AD.45166329.1.jpg",
+   "summary": "중국 CXMT가 HBM3E 양산에 들어갔다는 중국 매체 보도가 나왔다. 모건스탠리를 인용해 초기 수율과 향후 개선 가능성이 함께 거론됐다."
+  },
+  {
+   "id": "d01",
+   "cat": "기업·IB",
+   "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553",
+   "title": "테슬라·스페이스X, 대형 합병 협상 돌연 종료…기업가치 이견",
+   "time": "12/07 20:52",
+   "src": "Reuters·Investing.com",
+   "kw": "테슬라 합병"
+  },
+  {
+   "id": "d02",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120749631",
+   "title": "GS건설, 실적개선 기대감…\"AIDC가 새 성장동력\"",
+   "time": "12/07 18:09",
+   "src": "한국경제",
+   "kw": "GS건설",
+   "img": "https://img.hankyung.com/photo/202612/AA.46665280.1.jpg",
+   "summary": "GS건설은 AI 데이터센터(AIDC) 사업을 새 성장동력으로 내세우며 실적 개선 기대감을 키우고 있다. 내년 주택 착공 물량 증가도 호재로 꼽힌다."
+  },
+  {
+   "id": "d03",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120742497",
+   "title": "SK이노-SKIET, 내년 2월 합병 추진…삼수 끝에 금감원 승인",
+   "time": "12/07 14:58",
+   "src": "한국경제",
+   "kw": "SK 합병",
+   "img": "https://img.hankyung.com/photo/202612/01.46542119.1.jpg",
+   "summary": "SK이노와 SKIET의 합병이 내년 2월 추진된다. 삼수 끝에 금융감독원 승인을 받았으며, 이달 중 합병 승인 절차가 진행된다."
+  }
+ ]
+}
