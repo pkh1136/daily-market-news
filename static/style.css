@@ -231,6 +231,7 @@ a.thumb:hover .photo, a.thumb:hover .flag img { transform: scale(1.03); }
 }
 .markets tbody:first-of-type .mk-group th { padding-top: 6px; }
 .mk-flag-none { display: inline-block; width: 18px; height: 13px; box-shadow: none; }
+.mk-icon { width: 18px; height: 18px; flex: none; display: inline-block; vertical-align: middle; }
 .mk-missing { color: var(--muted); }
 .is-missing th { color: var(--muted); }
 .mk-note { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }

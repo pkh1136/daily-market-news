@@ -552,13 +552,25 @@ def sparkline(hist, dir_, w=64, h=16):
             f'<circle cx="{lx}" cy="{ly}" r="1.8"/></svg>')
 
 
+# 국가가 없는 자산의 아이콘(국기 자리). 외부 이미지 호스트에 기대지 않도록 인라인 SVG로 둔다.
+BTC_ICON = ('<svg class="mk-icon" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="비트코인" '
+            'focusable="false"><circle cx="16" cy="16" r="16" fill="#F7931A"/>'
+            '<path fill="#fff" d="M13 8h2.2v2.6h2.1V8H19v2.6c2.3.4 3.8 1.6 3.6 3.9-.1 1.4-.9 2.3-1.9 2.8 1.5.5 2.3 1.6 2.1 3.2-.3 2.4-2 3.5-4.4 3.7V24h-2.1v-2.7h-2.1V24H13v-2.7h-3v-2.2h1.6c.7 0 1-.3 1-1V13.8c0-.7-.3-1-1-1H10v-2.2h3V8zm-.3 5.2v3.9h2.9c1.4 0 2.2-.6 2.2-1.9s-.8-2-2.2-2h-2.9zm0 6.1v4.1h3.3c1.5 0 2.4-.6 2.4-2.1s-.9-2-2.4-2h-3.3z"/></svg>')
+ICON_BY_NAME = {"비트코인": BTC_ICON}
+
+
 def market_row(m, d, common):
     arrow = {"up": "▲", "down": "▼", "flat": "–"}
     dir_ = m.get("dir") if m.get("dir") in arrow else "flat"
     missing = m.get("value") in (None, "", "–")
     cc = m.get("cc") or MARKET_CC.get(m["name"])
-    flag = (f'<img class="mk-flag" src="https://flagcdn.com/w40/{esc(cc)}.png" alt="{esc(COUNTRY_KO.get(cc, cc))}" '
-            f'width="18" height="13" loading="lazy" decoding="async">' if cc else '<span class="mk-flag mk-flag-none" aria-hidden="true"></span>')
+    if cc:
+        flag = (f'<img class="mk-flag" src="https://flagcdn.com/w40/{esc(cc)}.png" alt="{esc(COUNTRY_KO.get(cc, cc))}" '
+                f'width="18" height="13" loading="lazy" decoding="async">')
+    elif m["name"] in ICON_BY_NAME:
+        flag = ICON_BY_NAME[m["name"]]
+    else:
+        flag = '<span class="mk-flag mk-flag-none" aria-hidden="true"></span>'
     sub = []
     if d and common and d != common:
         sub.append(f'{esc(ko_day(d, False))} 종가')
