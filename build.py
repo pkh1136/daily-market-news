@@ -556,7 +556,23 @@ def sparkline(hist, dir_, w=64, h=16):
 BTC_ICON = ('<svg class="mk-icon" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="비트코인" '
             'focusable="false"><circle cx="16" cy="16" r="16" fill="#F7931A"/>'
             '<path fill="#fff" d="M13 8h2.2v2.6h2.1V8H19v2.6c2.3.4 3.8 1.6 3.6 3.9-.1 1.4-.9 2.3-1.9 2.8 1.5.5 2.3 1.6 2.1 3.2-.3 2.4-2 3.5-4.4 3.7V24h-2.1v-2.7h-2.1V24H13v-2.7h-3v-2.2h1.6c.7 0 1-.3 1-1V13.8c0-.7-.3-1-1-1H10v-2.2h3V8zm-.3 5.2v3.9h2.9c1.4 0 2.2-.6 2.2-1.9s-.8-2-2.2-2h-2.9zm0 6.1v4.1h3.3c1.5 0 2.4-.6 2.4-2.1s-.9-2-2.4-2h-3.3z"/></svg>')
-ICON_BY_NAME = {"비트코인": BTC_ICON}
+OIL_ICON = ('<svg class="mk-icon" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="원유 드럼통" '
+            'focusable="false"><ellipse cx="16" cy="7" rx="9" ry="3" fill="#5B6573"/>'
+            '<rect x="7" y="7" width="18" height="19" fill="#3E4A59"/>'
+            '<ellipse cx="16" cy="26" rx="9" ry="3" fill="#2C3541"/>'
+            '<rect x="7" y="11" width="18" height="2.4" fill="#9AA5B5"/>'
+            '<rect x="7" y="20" width="18" height="2.4" fill="#9AA5B5"/>'
+            '<rect x="12" y="14" width="8" height="5" rx="1" fill="#E8542E"/></svg>')
+GOLD_ICON = ('<svg class="mk-icon" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="금괴" '
+             'focusable="false"><polygon points="3,24 7,15 25,15 29,24" fill="#B8860B"/>'
+             '<polygon points="7,15 10,9 22,9 25,15" fill="#F5D061"/>'
+             '<polygon points="3,24 29,24 29,27 3,27" fill="#8A6508"/>'
+             '<line x1="12" y1="11" x2="20" y2="11" stroke="#FFF6CC" stroke-width="1.5"/></svg>')
+DOLLAR_ICON = ('<svg class="mk-icon" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="달러" '
+               'focusable="false"><circle cx="16" cy="16" r="16" fill="#2E7D32"/>'
+               '<text x="16" y="22.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" '
+               'font-weight="700" fill="#fff">$</text></svg>')
+ICON_BY_NAME = {"비트코인": BTC_ICON, "WTI": OIL_ICON, "금": GOLD_ICON, "달러인덱스": DOLLAR_ICON}
 
 
 def market_row(m, d, common):
@@ -564,11 +580,12 @@ def market_row(m, d, common):
     dir_ = m.get("dir") if m.get("dir") in arrow else "flat"
     missing = m.get("value") in (None, "", "–")
     cc = m.get("cc") or MARKET_CC.get(m["name"])
+    icon = ICON_BY_NAME.get(m["name"], "")
     if cc:
         flag = (f'<img class="mk-flag" src="https://flagcdn.com/w40/{esc(cc)}.png" alt="{esc(COUNTRY_KO.get(cc, cc))}" '
-                f'width="18" height="13" loading="lazy" decoding="async">')
-    elif m["name"] in ICON_BY_NAME:
-        flag = ICON_BY_NAME[m["name"]]
+                f'width="18" height="13" loading="lazy" decoding="async">') + icon
+    elif icon:
+        flag = icon
     else:
         flag = '<span class="mk-flag mk-flag-none" aria-hidden="true"></span>'
     sub = []
