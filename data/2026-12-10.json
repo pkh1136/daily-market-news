@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-10",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 10일 목요일, 좋은 아침입니다",
+ "theme": "연준 추가 인상 우려에 코스피 하락, 반도체·AI 냉각주는 들썩",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612100450i",
+   "title": "美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망 [Fed 워치]",
+   "time": "12/10 04:02",
+   "src": "한국경제",
+   "summary": "미국 연방준비제도가 12월 FOMC에서 기준금리를 올렸고, 내년에도 추가 인상이 두 차례 이어질 것이라는 전망이 나온다. 이번 결정이 시장 금리와 증시 흐름에 어떤 영향을 줄지가 관심이다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612100467i",
+   "title": "美 Fed 고강도 긴축 예고에 뉴욕증시 하락세",
+   "time": "12/10 04:39",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZK.46691009.1.jpg",
+   "summary": "연준의 금리 인상과 추가 긴축 예고에 경기 둔화와 신용시장 불안 우려가 커지면서 뉴욕증시가 일제히 내렸다. 긴축 기조가 이어질지가 당분간 시장의 핵심 변수로 남았다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026120995446",
+   "title": "코스피, FOMC 경계감·반도체 삭풍에 하락…5260선 마감",
+   "time": "12/09 15:41",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46686763.1.jpg",
+   "summary": "FOMC를 앞둔 경계감과 반도체 약세가 겹치면서 코스피가 하락 마감했다. 외국인과 기관이 함께 매도에 나선 점이 눈에 띈다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-down-105553688.html",
+   "title": "연준 금리 인상 후 월가 하락…추가 인상 신호",
+   "time": "12/10 04:28",
+   "src": "Reuters·Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/e161b383fe6b59ca9083e0c11a20e81eb31991db314803b26cb3c98f4ab67b4f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe36601a69ef061422f1fed50cee0137f.jpg_up.jpg",
+   "summary": "S&P 500 지수는 연준이 금리를 올리고 추가 인상 가능성을 내비친 뒤에도 보합권에서 마감했다. 워시 의장이 인플레이션은 높지만 악화되는 상황은 아니라고 말해 시장을 진정시켰다고 전해졌다.",
+   "title_orig": "S&P 500 finishes about flat after Fed raises rates, flags more hikes"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+   "title": "연준 금리 인상·추가 인상 시사에 미국 증시 하락",
+   "time": "12/10 05:25",
+   "src": "Bloomberg·SWI swissinfo",
+   "summary": "연준이 금리를 올린 뒤에도 추가 인상을 예고하자 미국 증시가 하락했다. 엔비디아 주가는 실적 발표를 앞두고 등락을 오갔다고 전해졌다.",
+   "title_orig": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap"
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html",
+   "title": "국제유가 소폭 상승…해상 운송 리스크에 미국 원유재고 증가 혼조",
+   "time": "12/09",
+   "src": "Reuters·CNBC"
+  },
+  {
+   "id": "b01",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120901381",
+   "title": "[단독] 국책은행 보험 자회사 IBK연금·KDB생명 합친다",
+   "time": "12/09 17:44",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46690727.1.jpg",
+   "summary": "국책은행 계열 보험사 두 곳을 합치는 방안이 단독으로 보도됐다. 공공기관 효율화 차원의 첫 대형 거래로 거론된다."
+  },
+  {
+   "id": "b02",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120999871",
+   "title": "주가 하락에…CB·우선주 자금조달 비상등",
+   "time": "12/09 17:46",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46690073.1.jpg",
+   "summary": "주가가 떨어지면서 전환사채(CB)와 우선주로 자금을 모으려던 기업들이 발행 조건에서 불리해졌다. LIG디앤에이는 보통주 주가 급락으로 우선주 발행가보다 낮아졌고, 현대건설은 CB 전환가를 밑돌고 있다."
+  },
+  {
+   "id": "b03",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120984466",
+   "title": "다올증권 지분 100% 다 사라고?…논란 커지자 자대위 입 열었다",
+   "time": "12/09 09:42",
+   "src": "한국경제",
+   "summary": "자본시장대전환위원회가 다올증권 지분 100% 인수를 요구했다는 논란에 사실이 아니라고 선을 그었다. 유진투자증권의 다올투자증권 인수 방식을 두고 공개매수 규정이 쟁점으로 떠올랐다."
+  },
+  {
+   "id": "c01",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120999891",
+   "title": "삼성SDS·케이엔솔·GST…AI 냉각 인프라주 들썩",
+   "time": "12/09 17:42",
+   "src": "한국경제",
+   "summary": "삼성전자의 모덱서스 인수로 냉각설비 사업이 커질 것이라는 기대에 관련 기업들이 주목받고 있다. AI 데이터센터 열을 식히는 냉각 시스템의 수요가 핵심 배경으로 설명된다."
+  },
+  {
+   "id": "c02",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612099759i",
+   "title": "美로보틱스 청문회 유일 등장…현대모비스·그룹주 주가 불기둥",
+   "time": "12/09 16:52",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "img": "https://img.hankyung.com/photo/202612/01.46540863.1.jpg",
+   "summary": "보스턴다이내믹스가 미국 청문회에 증인으로 나서면서 로봇 관련 계열사 주가가 급등했다. 현대모비스와 현대오토에버가 대표적인 수혜주로 거론된다."
+  },
+  {
+   "id": "c03",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612098145i",
+   "title": "삼성바이오로직스, 5공장 가동 임박… 매출 7조원 시대 열린다",
+   "time": "12/09 15:35",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46687434.1.jpg",
+   "summary": "삼성바이오로직스의 5공장 가동이 임박했다는 소식이다. 가동 이후 매출이 7조원 수준으로 커질 수 있다는 기대가 담겼다."
+  },
+  {
+   "id": "d01",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120979927",
+   "title": "[속보] 삼성전자, 美 냉각업체 모덱서스 19조원에 인수",
+   "time": "12/09 07:58",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/02.44258383.1.jpg",
+   "summary": "삼성전자가 미국 냉각업체 모덱서스를 인수한다는 속보다. 인수 금액은 19조원으로 전해졌으며, 냉각 사업 확대와 맞물린 거래로 보인다."
+  },
+  {
+   "id": "d02",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120900341",
+   "title": "넥슨 신임 대표이사에 강대현 넥슨코리아 대표",
+   "time": "12/09 18:00",
+   "src": "한국경제",
+   "summary": "넥슨이 신임 대표이사로 강대현 넥슨코리아 대표를 선임했다는 소식이다. 게임 회사의 경영 체제 변화가 어떤 방향으로 이어질지가 관심사다."
+  },
+  {
+   "id": "d03",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120900301",
+   "title": "AI 팩토리·사우디 사업에 집중…이해진, 네이버 성장축 전환 주문",
+   "time": "12/09 18:01",
+   "src": "한국경제",
+   "summary": "이해진이 네이버의 성장축을 AI 팩토리와 사우디 사업으로 옮기라고 주문했다. 그룹 경영진을 소집해 현안을 논의하는 과정에서 나온 것으로, 검색과 쇼핑 재편 위기를 반영한 움직임으로 보인다."
+  },
+  {
+   "id": "e01",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/2026120900291",
+   "title": "고흥에 민관 우주수송 거점 짓는다",
+   "time": "12/09 18:02",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46689909.1.jpg",
+   "summary": "고흥에 민간과 공공이 함께 쓰는 우주수송 거점이 들어선다. 제2우주센터 부지로 확정됐으며 발사체 회수 인프라 등을 갖춰 연간 발사 역량을 늘린다는 계획이다."
+  }
+ ]
+}
