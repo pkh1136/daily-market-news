@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-11",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 11일 금요일, 좋은 아침입니다",
+ "theme": "연준 추가 인상 신호 속 AI 자금 우려, 코스피는 상승 마감",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.newspim.com/news/view/20261210001022",
+   "title": "[마감시황] 3% 급등했던 코스피…외국인 '팔자'에 5351.09 마감",
+   "time": "12/10 15:46",
+   "src": "뉴스핌",
+   "kw": "코스피 5351",
+   "img": "https://img.newspim.com/news/2026/12/10/261210151643274_467_tc.jpg",
+   "summary": "엔비디아 분기보고서 제출과 브로드컴 실적에 힘입어 코스피가 상승 마감했다. 장 초반 3% 넘게 오르던 지수는 외국인 매도로 상승폭을 줄였다. 미국 소비자물가지수 발표와 젠슨 황 청문회를 앞둔 경계감도 영향을 줬다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+   "title": "미 연준, 만장일치로 0.25%p 인상…국채금리는 하락 전환",
+   "time": "12/10 04:39",
+   "src": "Reuters·Yahoo Finance",
+   "kw": "미 연준 인상",
+   "img": "https://s.yimg.com/lo/mysterio/api/bd8c8b737ffee69c7c4e6bd54a62484dabc2ba8a10f3b072cc8d1e594df2b195/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcc545f14609a48797958267424401bed.jpg_up.jpg",
+   "summary": "미국 연준이 기준금리를 4.00~4.25%로 올렸고, 표결은 만장일치였다. 새 전망에서는 내년에도 추가 인상이 이어질 것으로 나타났다. 워시 의장은 연말 미국 경제 성장세가 매우 강하다고 평가했다.",
+   "title_orig": "Fed unanimously raises rates; Treasury yields pull back"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121027111",
+   "title": "'매파 본색' 워시 \"물가 안정이 우선\"…고금리 터널 길어지나",
+   "time": "12/10 17:39",
+   "src": "한국경제",
+   "kw": "워시 연준",
+   "summary": "워시 연준 의장은 물가 안정이 우선이라며 긴축 기조를 분명히 했다. 내년 말 금리 전망치는 기존보다 높아졌고, 일각에서는 강한 긴축이 엄포에 그칠 것이라는 시각도 있다. 월가에서는 내년 말 금리 인하에 베팅하는 투자자도 늘고 있다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.businessday.co.za/markets/2026-12-10-wall-st-tumbles-as-renewed-ai-fears-jolt-tech-shares/",
+   "title": "미 증시 급락…AI 투자 자금 우려에 기술주 동반 약세",
+   "time": "12/11 02:06",
+   "src": "Reuters·BusinessDay",
+   "kw": "뉴욕증시",
+   "img": "https://www.businessday.co.za/resizer/v2/ULRSBGVU35L2FPNN3A7XSZMDQ4.jpg?smart=true&auth=ccbcdd2d132392c3c8c9b2eb52618cc92bf2482d0bc96132cfe354366814c195&width=1200&height=630",
+   "summary": "AI 관련주에 자금조달 우려가 다시 번지며 뉴욕증시 기술주가 약세를 보였다. 엔비디아는 4.1% 밀렸고, 브로드컴은 AI 매출 전망을 올려 3.6% 올랐다. 금리 인상 기대도 투자심리를 누른 것으로 전해졌다.",
+   "title_orig": "Wall St tumbles as renewed AI fears jolt tech shares"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-us-extend-trade-144108938.html",
+   "title": "트럼프 \"미중 무역휴전 연장할 것\"…1월 10일 만료 예정",
+   "time": "12/10 23:50",
+   "src": "Reuters·Yahoo News",
+   "kw": "미중 무역휴전",
+   "summary": "트럼프 대통령은 미중 무역휴전을 연장하겠다고 밝혔다. 두 정상은 다음 주 만나 G20 정상회의에서 연장을 논의할 전망이다. 합의가 깨지면 새 관세가 40%까지 오를 수 있다.",
+   "title_orig": "Trump says US will extend trade truce with China"
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120999871",
+   "title": "주가 하락에…CB·우선주 자금조달 비상등",
+   "time": "12/09 17:46",
+   "src": "한국경제",
+   "kw": "CB·우선주",
+   "img": "https://img.hankyung.com/photo/202612/AA.46690073.1.jpg",
+   "summary": "LIG D&A의 보통주 주가가 비상장 우선주 발행가보다 낮아졌고, 현대건설 주가도 CB 전환가를 밑돌고 있다. 기업들이 주식 연계 자금을 조달하기 어려워졌다는 신호로 읽힌다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120901381",
+   "title": "[단독] 국책은행 보험 자회사 IBK연금·KDB생명 합친다",
+   "time": "12/09 17:44",
+   "src": "한국경제",
+   "kw": "보험사 합병",
+   "img": "https://img.hankyung.com/photo/202612/AA.46690727.1.jpg",
+   "summary": "국책은행 보험 자회사인 IBK연금보험과 KDB생명을 합치는 방안이 추진된다. 산업은행은 오랜 보험사 부담에서 벗어나고, 기업은행은 비은행 경쟁력을 키울 수 있다. 공공기관 효율화의 첫 대형 거래로 평가된다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026120901081",
+   "title": "김성식 \"예별손보 매각 빨리 끝내야\"…OK금융 보험업 진출 지연 우려",
+   "time": "12/09 17:58",
+   "src": "한국경제",
+   "kw": "예별손보",
+   "summary": "예별손해보험 매각이 지연되며 OK금융의 보험업 진출이 늦어질 우려가 나왔다. 김성식은 매각을 빨리 끝내야 한다고 말했다. 예보기금을 20조원에서 60조원으로 늘려야 하고, 금융사의 예보료율 인상이 불가피하다는 주장도 나왔다."
+  },
+  {
+   "id": "a09",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121026551",
+   "title": "中, HBM 개발 차질…빨라야 2년 뒤 양산",
+   "time": "12/10 17:26",
+   "src": "한국경제",
+   "kw": "중국 HBM"
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612090319i",
+   "title": "美, 반도체 3법으로 中 AI칩 봉쇄…삼성·SK 현지공장 예외",
+   "time": "12/09 21:23",
+   "src": "한국경제",
+   "kw": "반도체 규제",
+   "summary": "미국 의회가 엔비디아 블랙웰 등 첨단 AI칩의 대중 수출을 최소 18개월 막는 법안을 추진한다. AI칩 우회 사용과 ASML 장비 유지보수도 규제 대상에 넣었다. 중국산 자동차 진입 금지는 2042년까지 담겼다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120903791",
+   "title": "LG엔솔 글로벌 공장 15곳 모두 재가동",
+   "time": "12/10 02:03",
+   "src": "한국경제",
+   "kw": "2차전지",
+   "summary": "LG에너지솔루션이 외부 사이버 공격으로 멈춰 세웠던 글로벌 공장 15곳의 가동을 모두 재개했다. 가동 중단은 사흘 만에 풀렸다. 중단 기간에는 하루 매출 손실이 1100억원에 달했던 것으로 추산됐다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026120901001",
+   "title": "휴머노이드 감속기, 주도권 경쟁 불붙었다",
+   "time": "12/09 18:05",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "summary": "휴머노이드 로봇에 들어가는 감속기를 두고 기술표준 경쟁이 본격화했다. 정밀 제어에 강점이 있는 하모닉 방식과 대량 생산이 쉬운 유성 방식이 맞서고 있다. 승자는 수년간의 경쟁을 거쳐 가려질 전망이다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612099759i",
+   "title": "美 로보틱스 청문회 유일 등장…현대모비스·그룹주 주가 불기둥",
+   "time": "12/09 16:52",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "img": "https://img.hankyung.com/photo/202612/01.46540863.1.jpg",
+   "summary": "미국 청문회에 보스턴다이내믹스가 증인으로 나선 뒤 현대차그룹 로보틱스 계열사 주가가 급등했다. 현대모비스는 9%대 올랐고, 아틀라스 원가 비중이 70%에 달한다는 점이 부각됐다. 현대오토에버도 수혜가 기대된다."
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612098145i",
+   "title": "삼성바이오로직스, 5공장 가동 임박… 매출 7조원 시대 열린다",
+   "time": "12/09 15:35",
+   "src": "한국경제",
+   "kw": "바이오 CDMO",
+   "img": "https://img.hankyung.com/photo/202612/01.46687434.1.jpg"
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026121026291",
+   "title": "[단독] 다올證 태국법인 매각 추진…알짜 자회사 팔아 유동성 확보",
+   "time": "12/10 17:45",
+   "src": "한국경제",
+   "kw": "다올증권"
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120900971",
+   "title": "비톨, SK인천석화 지분 50% 산다",
+   "time": "12/09 17:58",
+   "src": "한국경제",
+   "kw": "지분 인수",
+   "summary": "비톨이 SK인천석화 지분 50%를 인수하기로 했다. SK이노베이션의 재무구조 개선이 기대된다는 평가가 나온다."
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120901021",
+   "title": "한앤코, '엑시트 가뭄' 속 올해 4조 회수",
+   "time": "12/09 18:03",
+   "src": "한국경제",
+   "kw": "PE 엑시트",
+   "summary": "올해 사모펀드 시장에서는 매각을 통한 투자금 회수가 어려운 가운데, 한앤코는 대규모 회수에 성공했다. 대한항공C&D 등 밸류업 투자 건의 조 단위 매각이 이어졌다."
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612101154i",
+   "title": "디앤디파마텍, 화이자에 경구용 비만약 기술수출 계약 해지권 행사…급락",
+   "time": "12/10 10:08",
+   "src": "한국경제",
+   "kw": "기술수출",
+   "img": "https://img.hankyung.com/photo/202612/01.46695152.1.jpg",
+   "summary": "화이자가 개발 책임을 다하지 않았다며 디앤디파마텍이 비만약 기술이전 계약 해지를 요청했다. 5억 8,650만 달러 규모 계약으로, 회수한 권리를 바탕으로 자체 개발과 신규 기술수출을 추진한다. 주사용 삼중작용제 DD15 계약은 유지된다."
+  },
+  {
+   "id": "a19",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026120900911",
+   "title": "포스코 차기 회장에 전·현직 CEO 출사표",
+   "time": "12/09 17:59",
+   "src": "한국경제",
+   "kw": "포스코",
+   "summary": "포스코 회장 선임을 위한 회추위가 이달 중순 본격 가동된다. 1월에 후보군을 압축하고 2월에 결정할 예정이다. 장인화 회장의 연임 도전이 점쳐진다."
+  },
+  {
+   "id": "a20",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/2026120900291",
+   "title": "고흥에 '민관 우주수송 거점' 짓는다",
+   "time": "12/09 18:02",
+   "src": "한국경제",
+   "kw": "우주수송",
+   "img": "https://img.hankyung.com/photo/202612/AA.46689909.1.jpg",
+   "summary": "고흥에 민관이 함께 쓰는 우주수송 거점이 들어선다. 제2우주센터 부지로 제주를 제치고 낙점됐으며 2034년 완공이 목표다. 연간 발사 역량은 20회까지 늘릴 계획이다."
+  }
+ ]
+}
