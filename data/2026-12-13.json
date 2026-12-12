@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-13",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "12월 13일 일요일, 주말에 읽어볼 만한 이슈",
+ "theme": "이스라엘 정권 교체·미중 정상회담 준비",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026121153577",
+   "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
+   "time": "12/11 21:13",
+   "src": "한국경제",
+   "kw": "우크라이나",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46715203.1.jpg"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+   "title": "아이젠코트, 신임투표 승리로 이스라엘 총리 선출…네타냐후 축출",
+   "time": "12/11 14:17",
+   "src": "AP·OPB",
+   "kw": "이스라엘",
+   "summary": "은퇴한 장성 아이젠코트가 58 대 50의 근소한 표차로 신임투표를 통과해 총리가 됐다. 그는 공개 조사 착수와 미국과의 관계 회복을 과제로 안게 됐다.",
+   "title_orig": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026121140287",
+   "title": "美하원, 이란전 종식 결의안 또 통과…공화 이탈 4명뿐",
+   "time": "12/11 10:57",
+   "src": "한국경제",
+   "kw": "이란",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46703903.1.jpg"
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting",
+   "title": "트럼프 \"미중 무역휴전 연장\"…1월 10일 만료 앞두고 시진핑과 G20서 회동 예정",
+   "time": "12/11 02:06",
+   "src": "Korea Times",
+   "kw": "미중 무역",
+   "summary": "트럼프 대통령은 1월 10일 만료되는 미중 무역휴전을 연장하겠다고 밝혔다. 다음 주 플로리다 도랄에서 열리는 G20 정상회의에서 시진핑 주석과 올해 네 번째로 대면할 예정이다.",
+   "title_orig": "Trump says US, China will extend trade truce ahead of Xi meeting"
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran",
+   "title": "네타냐후 퇴진, 아이젠코트 집권…이란 정책은 바뀔까",
+   "time": "12/10 12:05",
+   "src": "Al Jazeera",
+   "kw": "중동",
+   "summary": "이란은 이스라엘의 전쟁 개시 기준이 바뀌는지 주시하겠지만, 아이젠코트 정부가 전략 방향을 크게 바꾸지는 않을 것으로 분석된다. 군 출신인 그의 이란 위협 인식은 이어질 가능성이 크다.",
+   "title_orig": "Netanyahu out, Eisenkot in: What changes for Iran?"
+  },
+  {
+   "id": "b06",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202612125431i",
+   "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
+   "time": "12/12 00:29",
+   "src": "한국경제",
+   "kw": "국제유가",
+   "img": "https://img.hankyung.com/photo/202612/01.46716015.1.jpg",
+   "summary": "국제유가가 6% 급락했다. 수요 둔화에 중동 공급 확대가 겹친 결과이며, IEA는 내년 원유 공급 과잉이 역대 두 번째 규모가 될 것으로 내다봤다."
+  },
+  {
+   "id": "b07",
+   "cat": "글로벌경제",
+   "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/",
+   "title": "엔비디아, 미국 밖 칩 판매 방식 전면 개편…황 CEO, 하원 비공개 청문회서 밝혀",
+   "time": "12/11 14:19",
+   "src": "NPR·OPB",
+   "kw": "엔비디아",
+   "summary": "황 CEO는 하원 정보위원회 비공개 청문회에서 해외 지역 클라우드 업체에 칩을 파는 방식을 바꾸겠다고 밝혔다. 앞으로는 통합 시스템을 직접 공급하고 소유권을 유지해 칩의 행방을 파악하겠다는 것이다.",
+   "title_orig": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S."
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026121142057",
+   "title": "\"美 기준금리 인상, AI 과열 냉각 효과 미미…서민만 부담\" 블랙록 CIO",
+   "time": "12/11 11:46",
+   "src": "한국경제",
+   "kw": "금리",
+   "img": "https://img.hankyung.com/photo/202612/01.46224071.1.jpg"
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://www.fxstreet.com/analysis/fed-hikes-25-bps-as-warsh-signals-2-3-more-rate-hikes-in-2027-202612100916",
+   "title": "연준 0.25%p 인상…워시 \"2027년 2~3차례 추가 인상\" 시사",
+   "time": "12/10 18:16",
+   "src": "FXStreet",
+   "kw": "연준"
+  },
+  {
+   "id": "b10",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121151481",
+   "title": "[사설] 민주주의 위기의 시대…'책임 정치' 복원 절실하다",
+   "time": "12/11 17:44",
+   "src": "한국경제 사설",
+   "kw": "사설"
+  },
+  {
+   "id": "b11",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121151491",
+   "title": "[사설] 비상상황 아닌데도 또 연장한 석유 최고가격제",
+   "time": "12/11 17:44",
+   "src": "한국경제 사설",
+   "kw": "석유"
+  },
+  {
+   "id": "b12",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121027411",
+   "title": "[시론] 워런 버핏이 남긴 두 개의 복리",
+   "time": "12/10 17:42",
+   "src": "한국경제 시론",
+   "kw": "버핏",
+   "summary": "버핏의 투자 복리와 부의 환원이 자유시장경제를 지탱한다는 논지의 시론이다. 믿고 기다리면 수익이 쌓인다는 점을 강조한다."
+  },
+  {
+   "id": "b13",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121027421",
+   "title": "[천자칼럼] 젠슨 황의 '1달러 연봉'",
+   "time": "12/10 17:41",
+   "src": "한국경제 칼럼",
+   "kw": "젠슨 황"
+  },
+  {
+   "id": "b14",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612125454i",
+   "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
+   "time": "12/12 05:02",
+   "src": "한국경제",
+   "kw": "워시",
+   "img": "https://img.hankyung.com/photo/202612/01.46716306.1.jpg",
+   "summary": "미 연준의 매파적 금리 인상 분석과 함께 AI 업계 투자심리 위축 요인, 테슬라와 스페이스X 합병 재시도 가능성 등 월가의 현안을 다룬다."
+  },
+  {
+   "id": "b15",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612125429i",
+   "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
+   "time": "12/12 00:03",
+   "src": "한국경제",
+   "kw": "S&P500",
+   "img": "https://img.hankyung.com/photo/202612/01.46715899.1.jpg",
+   "summary": "웰스파고는 S&P500이 7400선을 넘어설 때까지 추세추종형 투자자의 매도세가 이어질 것으로 봤다. 개인투자자의 매수 피로감도 수급 부담을 키운다고 분석했다."
+  },
+  {
+   "id": "b16",
+   "cat": "전망",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+   "title": "[14~18일 주간 전망] ECB·BoE·BoJ 정책 결정과 미국 PPI·소매판매 발표 예정",
+   "time": "12/11 23:03",
+   "src": "Newsquawk",
+   "kw": "다음주 일정",
+   "img": "https://www.newsquawk.com/assets/placeholder_images_for_news_by_category/Energy/2.png",
+   "summary": "다음 주 G20 정상회의에서 트럼프와 시진핑의 만남이 예정돼 있고, 1월 10일 만료되는 무역휴전이 핵심 의제다. 캐나다 소비자물가 발표 등 주요 일정도 담겼다.",
+   "title_orig": "Week in Focus - 14-18th Dec 2026: Highlights include ECB, BoE, BoJ, US PPI, US Retail Sales, China Activity Data and Japanese Inflation"
+  },
+  {
+   "id": "b17",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612113478i",
+   "title": "2027 월가 전망에서 뽑은 10가지 핵심 아이디어 [김현석의 퀵 브리프]",
+   "time": "12/11 08:43",
+   "src": "한국경제",
+   "kw": "2027 전망",
+   "img": "https://img.hankyung.com/photo/202612/01.46708288.1.jpg",
+   "summary": "2027년 월가 전망을 훑은 기사다. AI 투자의 관심이 실제로 돈을 버는 기업과 전력 설비 쪽으로 옮겨가고 있다는 진단이 나온다. 채권과 실물자산으로 위험을 나누는 전략도 함께 제시됐다."
+  }
+ ]
+}
