@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-14",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 14일 월요일, 좋은 아침입니다",
+ "theme": "유가 급락에 월가 반등했지만 AI 불안은 남아",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612125609i",
+   "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
+   "time": "12/12 09:02",
+   "src": "한국경제",
+   "kw": "나스닥",
+   "summary": "유가 급락으로 물가 우려가 누그러지고 미국 셧다운이 풀리면서 기술주가 반등했지만, 연준의 긴축 전망과 AI 분야 불확실성 탓에 뉴욕 증시는 혼조로 마감했다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612125431i",
+   "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
+   "time": "12/12 00:29",
+   "src": "한국경제",
+   "kw": "국제유가",
+   "img": "https://img.hankyung.com/photo/202612/01.46716015.1.jpg",
+   "summary": "국제유가 급락의 배경으로 수요 둔화와 중동 공급 확대가 겹친 점을 짚었다. IEA는 내년 원유 공급 과잉이 역대 두 번째 규모가 될 것으로 전망했다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://english.newsnow.lk/2026/12/12/global-oil-prices-plunge-as-easing-middle-east-tensions-calm-supply-fears/",
+   "title": "브렌트유 6% 급락, 배럴당 84.77달러…중동 긴장 완화에 공급 우려 누그러져",
+   "time": "12/12 13:45",
+   "src": "Reuters·NewsNow",
+   "kw": "브렌트유",
+   "img": "https://english.newsnow.lk/wp-content/uploads/2026/12/Oil-price.jpg",
+   "summary": "브렌트유는 6% 하락해 배럴당 84.77달러로 마감했고, 미국 WTI도 77.20달러로 내렸다. 중동 긴장 완화 기대로 지정학적 위험 프리미엄이 줄어든 영향이며, 연료 수입국에 부담을 덜 수 있다는 분석이다.",
+   "title_orig": "Global Oil Prices Plunge as Easing Middle East Tensions Calm Supply Fears. - NewsNow - English"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://gsmglobalnews.com/article/d20261212-sub12070-stocks1.html",
+   "title": "나스닥 1.09% 올랐지만 S&P500 주간 3.2% 하락…12월 초 최악의 출발",
+   "time": "12/13 02:36",
+   "src": "GSM Global News",
+   "kw": "S&P500",
+   "img": "https://gsmglobalnews.com/images/news/d20261212-sub12070-stocks1.jpg",
+   "summary": "기술주 반등으로 나스닥은 올랐지만 주간 기준으로는 S&P500과 다우, 나스닥이 모두 밀렸다. 연준의 금리 인상 신호와 유가 급락이 이번 주 흐름의 배경으로 꼽혔다.",
+   "title_orig": "Nasdaq Rises 1.09% Friday but S&P 500 Ends Week Down 3.2% at 7,066.17"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612125429i",
+   "title": "웰스파고 \"S&P500 7400선 돌파 전까지 매도세 지속\"",
+   "time": "12/12 00:03",
+   "src": "한국경제",
+   "kw": "웰스파고",
+   "img": "https://img.hankyung.com/photo/202612/01.46715899.1.jpg",
+   "summary": "웰스파고는 추세추종형 투자자의 매도가 이어지고 개인투자자의 매수 피로감까지 겹쳐 미국 증시의 수급 부담이 커질 것으로 내다봤다. 반도체주에 대한 개인 매수세도 약해졌다고 전했다."
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612113772i",
+   "title": "국내 ETF 1200개 육박하는데…퇴직연금 장기투자 상품은 여전히 부족",
+   "time": "12/12 08:00",
+   "src": "한국경제",
+   "kw": "퇴직연금",
+   "img": "https://img.hankyung.com/photo/202612/01.46672984.1.jpg",
+   "summary": "국내 ETF 상품 수는 많아졌지만 퇴직연금 계좌에서 장기 투자할 수 있는 상품은 여전히 적다는 지적이다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121258297",
+   "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
+   "time": "12/12 15:35",
+   "src": "한국경제",
+   "kw": "국민연금",
+   "img": "https://img.hankyung.com/photo/202612/01.46719412.1.jpg",
+   "summary": "내년부터 국민연금 보험료율이 9.5%에서 10%로 오른다. 월급 300만원 직장인은 매달 7500원을 더 내는 셈이고, 지역가입자는 인상분 전액을 부담하되 저소득층은 보험료 절반을 지원받는다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612115009i",
+   "title": "이더리움, 양자컴퓨터 방어 속도…'양자 쇼크' 반전 계기 될까",
+   "time": "12/13 09:00",
+   "src": "한국경제",
+   "kw": "이더리움",
+   "img": "https://img.hankyung.com/photo/202612/01.46714273.1.png",
+   "summary": "이더리움이 차기 업그레이드 범위를 줄이고 양자내성 암호 도입에 역량을 모으고 있다. 양자 위협을 선제적으로 막으려는 움직임이며, 비트코인보다 보안 전환을 앞서 추진한다는 평가도 나온다."
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612115031i",
+   "title": "스페이스X ETF 광고했다가…한투운용 '120억 과징금' 위기",
+   "time": "12/11 17:27",
+   "src": "한국경제",
+   "kw": "ETF 광고",
+   "summary": "과징금 산정 기준이 수수료 수입이 아닌 투자액으로 잡힐 수 있어 부담이 커졌다. 작년 순이익의 19%에 해당하는 규모라 운용업계가 공동 대응할 가능성도 거론된다."
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+   "title": "유가 급락에 월가 반등…AI 반도체주 회복 흐름",
+   "time": "12/12",
+   "src": "Korea Times",
+   "kw": "AI 반도체",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/12/154d8cd7-c729-4076-8eb3-8a85d336705e.jpg",
+   "summary": "월가 주요 지수가 AI 매도 뒤 반등했다. 유가 급락이 위험 선호를 키운 가운데 브로드컴과 마이크론 등 반도체주가 6% 넘게 올랐다. 다만 엔비디아 수출통제 논란과 데이터센터 공사 중단 소식은 불안 요인으로 남았다.",
+   "title_orig": "Wall St bounces back as oil price slump powers AI recovery"
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121144446",
+   "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
+   "time": "12/12 09:30",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "img": "https://img.hankyung.com/photo/202612/01.46712877.1.jpg",
+   "summary": "현대모비스가 SDV와 로봇 등 미래 부품 중심으로 사업을 재편하고 있다는 분석이다. 피지컬 AI 공급망이 바뀌는 흐름의 수혜주로 꼽히며, 아틀라스가 상용화될수록 가치가 커진다는 주장이 나온다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612125466i",
+   "title": "'보석'인 줄만 알았는데…반도체 판 바꿀 '꿈의 소재' 되나",
+   "time": "12/13 10:00",
+   "src": "한국경제",
+   "kw": "반도체 소재",
+   "img": "https://img.hankyung.com/photo/202612/01.46725055.1.jpg",
+   "summary": "다이아몬드 소재가 반도체의 한계를 넘는 대안으로 주목받고 있다는 내용이다. 1000℃의 고온을 견디는 '양자 다이아몬드'를 프린스턴 플라스마 물리학 연구소에서 연구하는 현장을 취재했다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612125628i",
+   "title": "글로벌 방산 전문가들 서울 집결…\"유럽 재무장에 K방산 역할 커질 것\"",
+   "time": "12/12 09:14",
+   "src": "한국경제",
+   "kw": "방산",
+   "img": "https://img.hankyung.com/photo/202612/01.46717799.1.jpg",
+   "summary": "산업연구원과 전북대, 한국항공대가 공동 세미나를 열어 K방산의 역할 확대 방안을 논의했다. 한국·폴란드 방산 협력을 성공 사례로 꼽고, 한·미 방산 협력과 국내 공급망 강화를 제언했다."
+  },
+  {
+   "id": "a14",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026121153101",
+   "title": "태광그룹, 케이조선 인수 철회",
+   "time": "12/11 19:47",
+   "src": "한국경제",
+   "kw": "케이조선",
+   "summary": "태광그룹이 케이조선 인수를 철회했지만, 컨소시엄에 참여했던 한국카본은 인수를 계속 추진하겠다는 입장이다."
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612115056g",
+   "title": "조원태, 한 달 만에 한진칼 최대주주 탈환…호반과 격차 0.36%p",
+   "time": "12/11 18:13",
+   "src": "한국경제",
+   "kw": "한진칼",
+   "summary": "조원태 한진그룹 회장이 한진칼 지분 경쟁에서 최대주주 자리를 되찾았다. 호반그룹과의 지분 격차는 0.36%포인트이며, 아시아나항공과의 통합 대한항공 출범을 앞둔 시점이다."
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026121259397",
+   "title": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
+   "time": "12/12 19:55",
+   "src": "한국경제",
+   "kw": "코스트코",
+   "img": "https://img.hankyung.com/photo/202612/01.46720196.1.jpg",
+   "summary": "코스트코는 매출과 주당순이익이 예상을 웃돌아 실적 호조를 보였다. 관세 환급도 실적에 보탬이 됐지만, 회원 증가 둔화와 고평가 부담은 여전히 걸림돌이라는 평가다."
+  }
+ ]
+}
