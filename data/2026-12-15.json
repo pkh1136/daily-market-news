@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-15",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 15일 화요일, 좋은 아침입니다",
+ "theme": "AI 투자 우려에 뉴욕증시 약세…환율도 불안",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/",
+   "title": "뉴욕증시 하락…오라클 실적·AI 밸류에이션 우려",
+   "time": "12/15 04:08",
+   "src": "Eurasia Business News·해외",
+   "kw": "뉴욕증시",
+   "img": "https://eurasiabusinessnews.com/wp-content/uploads/2026/12/image-17.png",
+   "summary": "14일 뉴욕증시는 주요 지수가 약세로 돌아서며 지난주 하락세가 이어졌다. 오라클 실적 발표를 앞두고 AI 수요가 지속될지, 연준의 매파적 기조가 경제에 어떤 영향을 줄지에 대한 우려가 겹쳤다.",
+   "title_orig": "Wall Street Falls as AI Concerns Pressure Global Markets"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/",
+   "title": "오라클 실적 앞둔 다우·S&P·나스닥…연준 추가 인상 신호에 기술주 약세",
+   "time": "12/14 22:15",
+   "src": "24/7 Wall St.·해외",
+   "kw": "연준",
+   "img": "https://247wallst.com/wp-content/uploads/2019/12/imageforentry7-jky.jpg",
+   "summary": "지난주 다우는 3.5%, S&P500은 3% 넘게, 나스닥은 2.5% 떨어졌다. 연준이 내년 금리 인상 가능성을 시사하면서 기술주가 밀렸고, 시장은 오라클 실적 발표를 기다리고 있다.",
+   "title_orig": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121368947",
+   "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
+   "time": "12/13 20:22",
+   "src": "한국경제",
+   "kw": "반도체",
+   "img": "https://img.hankyung.com/photo/202612/02.46685875.1.jpg",
+   "summary": "삼성전자와 SK하이닉스에 매도가 몰린 가운데 증권가에서는 이번 주 저가 매수 신호가 나올 수 있다는 시각이 나왔다. 텍사스 전력 감사 결과가 예상보다 긍정적으로 평가되면서 불확실성 완화 기대가 제기됐다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121368031",
+   "title": "개편된 소비자물가 촉각…금통위 의사록도 공개",
+   "time": "12/13 18:18",
+   "src": "한국경제",
+   "kw": "물가",
+   "summary": "소비자물가지수 개편 결과가 이번 주 나오고, 한국은행의 금통위 의사록도 함께 공개된다. 고용 지표와 재경부 그린북 발표도 예정돼 있어 경제 일정이 한 주에 몰려 있다."
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121368051",
+   "title": "원·달러 환율 들썩…추가 상승 제한적",
+   "time": "12/13 18:14",
+   "src": "한국경제",
+   "kw": "환율",
+   "img": "https://img.hankyung.com/photo/202612/99.30307071.1.jpg",
+   "summary": "원·달러 환율은 AI 투자 우려와 외국인 자금 이탈 속에 1330원 선 부근까지 올랐다. 수출 호조로 달러 공급이 늘고 유럽·일본의 금리 결정이 영향을 주면서, 이달 말에는 1320원대에서 안정될 것으로 전망된다."
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121368041",
+   "title": "뉴욕·상하이 증시, 오라클·마이크론·나이키 실적 '관심'",
+   "time": "12/13 18:13",
+   "src": "한국경제",
+   "kw": "증시",
+   "img": "https://img.hankyung.com/photo/202612/99.44015858.1.jpg",
+   "summary": "뉴욕증시는 이번 주 오라클·마이크론 실적과 미국 물가·소비 지표를 주시하는 가운데, 미·중 정상 만찬 같은 통상 이슈에 흔들릴 수 있다는 전망이 나온다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121151996",
+   "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍'",
+   "time": "12/13 20:00",
+   "src": "한국경제",
+   "kw": "외국인",
+   "img": "https://img.hankyung.com/photo/202612/99.46539477.1.jpg",
+   "summary": "외국인은 코스닥150 편입 예정 종목을 2620억원어치 사들인 뒤 4135억원어치를 팔았다. 편입 이벤트를 활용한 단기 매매였고, 개인투자자들은 급락한 종목을 담았다는 내용이다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121367861",
+   "title": "미래기금, '국채 조달금리' 웃도는 수익률 목표로",
+   "time": "12/13 18:19",
+   "src": "한국경제",
+   "kw": "국부펀드",
+   "img": "https://img.hankyung.com/photo/202612/AA.46730723.1.jpg",
+   "summary": "미래기금의 운용 목표는 국채 조달금리를 웃도는 수익률이다. 내년 운용 수익률 4.1% 이상 달성을 목표로 하며, 정부는 이달 중 계획안을 국회에 제출할 예정이다."
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121367921",
+   "title": "BNK증권 대표 김기형…운용엔 김홍곤",
+   "time": "12/13 18:00",
+   "src": "한국경제",
+   "kw": "증권사",
+   "summary": "BNK금융이 자회사 4곳의 최고경영자를 교체했다. 이번 인사로 BNK증권 대표에는 김기형 씨가, 운용 부문에는 김홍곤 씨가 맡게 됐다."
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612147601i",
+   "title": "한국 방산 전시회에 4분의 1이 외국 기업…파트너 찾는 글로벌 방산 공룡들",
+   "time": "12/14 09:30",
+   "src": "한국경제",
+   "kw": "방산",
+   "img": "https://img.hankyung.com/photo/202612/01.46737121.1.jpg",
+   "summary": "보잉과 GE 등 해외 방산 대기업들은 국내 업체를 무기 수입 상대만이 아니라 협력 파트너로 보고 있다. 그에 따라 한국이 세계 방산 사업의 거점으로 부상하고 있다는 분석이다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612147363i",
+   "title": "엔비디아 칩 담보로 돈 빌리는 빅테크…올해만 2000억달러 이상 조달",
+   "time": "12/14 08:35",
+   "src": "한국경제",
+   "kw": "AI 인프라",
+   "img": "https://img.hankyung.com/photo/202612/01.46736317.1.jpg",
+   "summary": "AI 반도체를 담보로 한 금융 시장이 2320억달러 규모로 커지며 새로운 자산군으로 떠올랐다. 다만 칩 가치가 빠르게 떨어지면 금융권의 부실 위험이 커질 수 있다는 우려도 나온다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+   "title": "엔비디아, 2026년 저점 근접…AI 투자 매도세",
+   "time": "12/13 23:00",
+   "src": "Yahoo Finance·해외",
+   "kw": "엔비디아",
+   "img": "https://s.yimg.com/lo/mysterio/api/f688c71e0a2b1852ebfb4215c08e7d7136e513221234aa9ce92b70d99162e02b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F1170e069-c032-4591-982d-9c84dc0d2880_90a97d4947b269936b9d2a5992c37e528afc8cc59e0d9122b3e74e545832f662.jpg",
+   "summary": "엔비디아 주가는 지난주 8% 하락하며 2026년 저점 부근까지 밀렸고, 올해 들어 낙폭은 32%에 이른다. 금리 상승과 연준의 추가 인상 우려 속에 AI 투자 흐름이 흔들리고 있다는 분석이다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121368081",
+   "title": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주'",
+   "time": "12/13 18:12",
+   "src": "한국경제",
+   "kw": "휴머노이드"
+  },
+  {
+   "id": "a14",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612147029g",
+   "title": "삼성전자도 마냥 웃을 수만은 없다…뜻밖의 '적자 쇼크' [분석+]",
+   "time": "12/14 10:50",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZN.46233116.1.jpg",
+   "summary": "반도체 부문의 큰 흑자 뒤에 가전과 스마트폰 부문의 적자가 가려져 있다는 분석이다. 삼성전자는 돌파구 마련에 고심하고 있으며, TV·가전 시장의 수요 부진이 난관으로 꼽힌다."
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612147272i",
+   "title": "아스트라제네카, 100억달러에 희귀질환 치료제 업체 인수 추진",
+   "time": "12/14 08:15",
+   "src": "한국경제",
+   "kw": "M&A",
+   "img": "https://img.hankyung.com/photo/202612/01.46736149.1.jpg",
+   "summary": "리듬파마슈티컬스는 희귀 유전성 비만 치료제를 개발하는 회사다. 아스트라제네카는 약 100억달러를 들여 이 회사를 사들이는 방안을 막바지 협상 중이며, 비만치료제 경쟁력 강화가 목적으로 전해졌다."
+  },
+  {
+   "id": "a16",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202612136647i",
+   "title": "정거장부터 데이터센터까지…우주로 확장되는 인류의 '부동산'",
+   "time": "12/13 16:25",
+   "src": "한국경제",
+   "kw": "우주",
+   "summary": "우주 공간의 활용이 정거장과 데이터센터로 넓어지고 있다는 내용이다. 미국과 중국의 재사용 로켓 경쟁이 빨라지고 있으며, 내년에 첫 민간 우주정거장이 발사될 예정이다."
+  }
+ ]
+}
