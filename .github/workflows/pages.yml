@@ -39,6 +39,9 @@ jobs:
             git commit -m "데이터 보강: 사진·지수·날씨"
             git push origin HEAD:main
           fi
+      - name: 장중 코스피·코스닥 (장중이면 live/kr_live.json 생성, 커밋하지 않음)
+        run: python3 tools/fill_context.py --live
+        continue-on-error: true
       - name: Unit tests
         run: python3 -m unittest discover -s tests
       - name: Build site (validates data/*.json; fails on bad data)
