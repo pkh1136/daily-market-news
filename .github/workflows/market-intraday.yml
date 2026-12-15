@@ -2,7 +2,7 @@ name: 장중 코스피·코스닥 (30분 간격)
 
 on:
   schedule:
-    - cron: "*/30 0-6 * * 1-5"   # 평일 00:00~06:30 UTC = 09:00~15:30 KST
+    - cron: "7,37 0-6 * * 1-5"   # 평일 00:07~06:37 UTC = 09:07~15:37 KST (정각·30분은 GitHub 예약이 자주 밀리거나 누락되어 분을 옮김)
   workflow_dispatch:
 
 permissions:
