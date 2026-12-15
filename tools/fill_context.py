@@ -171,12 +171,14 @@ def fmt(x, nd):
     return f"{x:,.{nd}f}"
 
 
-def row_for(day, spec, series, srcname):
+def row_for(day, spec, series, srcname, upto=None):
+    """day 호의 행. upto 를 주면 그 날짜(포함)까지의 종가를 쓴다(장 마감 후 갱신용). 없으면 day 이전 거래일."""
     name, group, cc, unit, *_rest, nd = spec
     base = {"name": name, "group": group, "unit": unit}
     if cc:
         base["cc"] = cc
-    days = sorted(d for d in series if d < day)
+    cut = upto if upto is not None else day - dt.timedelta(days=1)
+    days = sorted(d for d in series if d <= cut)
     if len(days) < 2 or (day - days[-1]).days > MAX_GAP_DAYS:
         warn(f"{day} {name}: 종가 없음 → '–'")
         return {**base, "value": "–", "change": "–", "dir": "flat"}
@@ -247,6 +249,45 @@ def needs_markets(d, backfill):
     return day >= EXTENDED_FROM and any("prev" not in x or "hist" not in x for x in m)
 
 
+KST_TZ = dt.timezone(dt.timedelta(hours=9))
+KR_CLOSE_READY = dt.time(15, 40)   # 장 마감(15:30) 후 값이 확정되는 시각(여유 10분)
+
+
+def kr_final_cutoff(now_kst):
+    """지금 확정된 종가 중 가장 늦은 날짜. 장 마감 전에는 어제까지만 확정으로 본다."""
+    today = now_kst.date()
+    return today if now_kst.time() >= KR_CLOSE_READY else today - dt.timedelta(days=1)
+
+
+KR_NAMES = {"코스피", "코스닥"}
+
+
+def refresh_kr_close(docs, recent_files, now_kst):
+    """장 마감 후 실행: 최근 호의 코스피·코스닥 행을 확정된 종가로 다시 쓴다.
+    호 날짜 D 의 행 = min(D, 확정 기준일) 까지 가장 최근 종가. 다른 지표는 건드리지 않는다.
+    반환: 바뀐 파일 집합."""
+    cutoff = kr_final_cutoff(now_kst)
+    specs = [s for s in SPECS if s[0] in KR_NAMES]
+    series = {s[0]: fetch(s) for s in specs}
+    changed = set()
+    for f in recent_files:
+        d = docs[f]
+        day = dt.date.fromisoformat(d["date"])
+        upto = min(day, cutoff)
+        mk = d.get("markets") or []
+        for spec in specs:
+            ser, srcname = series[spec[0]]
+            new = row_for(day, spec, ser, srcname, upto=upto)
+            if new["value"] == "–":
+                continue
+            for i, old in enumerate(mk):
+                if old.get("name") == spec[0] and old.get("asof") != new.get("asof"):
+                    mk[i] = new
+                    changed.add(f)
+                    print(d["date"], spec[0], old.get("value"), old.get("asof"), "->", new["value"], new["asof"], file=sys.stderr)
+    return changed
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true")
@@ -254,6 +295,8 @@ def main():
     ap.add_argument("--backfill", action="store_true", help="확장 지표를 과거 호에도 채움(승인 후에만)")
     ap.add_argument("--force-markets", nargs="*", default=[], metavar="YYYY-MM-DD")
     ap.add_argument("--force-weather", nargs="*", default=[], metavar="YYYY-MM-DD")
+    ap.add_argument("--kr-close", action="store_true",
+                    help="장 마감 후 실행: 최근 호의 코스피·코스닥을 확정된 종가로 갱신(다른 지표는 그대로)")
     a = ap.parse_args()
 
     files = sorted(glob.glob(os.path.join(DATA, "*.json")))
@@ -269,6 +312,21 @@ def main():
             print(f"건너뜀 {os.path.basename(f)}: {e}", file=sys.stderr)
             docs.pop(f, None)
     if not docs:
+        return
+    if a.kr_close:
+        now = dt.datetime.now(KST_TZ)
+        print(f"장 마감 후 갱신: 확정 기준일 {kr_final_cutoff(now).isoformat()}", file=sys.stderr)
+        changed = refresh_kr_close(docs, sorted(docs), now)
+        if a.write:
+            for f in changed:
+                d = docs[f]
+                order = ["date", "edition", "label", "title", "theme", "weather", "markets", "items"]
+                out = {k: d[k] for k in order if k in d}
+                out.update({k: v for k, v in d.items() if k not in out})
+                with open(f, "w", encoding="utf-8", newline="\n") as fh:
+                    json.dump(out, fh, ensure_ascii=False, indent=1)
+                    fh.write("\n")
+        print(f"{len(changed)}개 파일 갱신", file=sys.stderr)
         return
     need_m = [f for f, d in docs.items() if needs_markets(d, a.backfill) or d["date"] in a.force_markets]
     need_w = [f for f, d in docs.items() if not d.get("weather") or d["date"] in a.force_weather]

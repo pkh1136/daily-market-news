@@ -40,3 +40,29 @@ class PickFresherTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class KrCloseTest(unittest.TestCase):
+    KST = fc.KST_TZ
+
+    def test_cutoff_before_close_is_yesterday(self):
+        now = dt.datetime(2026, 12, 15, 15, 0, tzinfo=self.KST)
+        self.assertEqual(fc.kr_final_cutoff(now), dt.date(2026, 12, 14))
+
+    def test_cutoff_after_close_is_today(self):
+        now = dt.datetime(2026, 12, 15, 16, 10, tzinfo=self.KST)
+        self.assertEqual(fc.kr_final_cutoff(now), dt.date(2026, 12, 15))
+
+    def test_row_upto_includes_that_day(self):
+        spec = ("코스피", "index", "kr", "pt", "naver_index", "KOSPI", "^KS11", 2)
+        ser = {dt.date(2026, 12, 14): 100.0, dt.date(2026, 12, 15): 110.0}
+        r = fc.row_for(dt.date(2026, 12, 16), spec, ser, "네이버", upto=dt.date(2026, 12, 15))
+        self.assertEqual(r["asof"], "2026-12-15")
+        self.assertEqual(r["value"], "110.00")
+        self.assertEqual(r["change"], "+10.00%")
+
+    def test_default_row_excludes_issue_day(self):
+        spec = ("코스피", "index", "kr", "pt", "naver_index", "KOSPI", "^KS11", 2)
+        ser = {dt.date(2026, 12, 11): 90.0, dt.date(2026, 12, 14): 100.0, dt.date(2026, 12, 15): 110.0}
+        r = fc.row_for(dt.date(2026, 12, 15), spec, ser, "네이버")
+        self.assertEqual(r["asof"], "2026-12-14")
