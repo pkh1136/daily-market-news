@@ -605,7 +605,7 @@ DOLLAR_ICON = ('<svg class="mk-icon" viewBox="0 0 32 32" width="18" height="18" 
                '<text x="16" y="22.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" '
                'font-weight="700" fill="#fff">$</text></svg>')
 ICON_BY_NAME = {"비트코인": BTC_ICON, "WTI": OIL_ICON, "금": GOLD_ICON, "달러인덱스": DOLLAR_ICON}
-NO_FLAG = {"WTI", "금"}   # 국기를 달지 않는 원자재(아이콘만 표시)
+NO_FLAG = {"WTI", "금", "달러인덱스"}   # 국기를 달지 않는 지표(아이콘만 표시)
 
 
 def market_row(m, d, common):
