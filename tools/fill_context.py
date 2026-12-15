@@ -52,8 +52,8 @@ EXTENDED = [
     ("국고채 10년", "fxrate", "kr", "pct", "naver_bond", "KR10YT=RR", None, 3),
     ("미 국채 10년", "fxrate", "us", "pct", "naver_bond", "US10YT=RR", "^TNX", 3),
     ("달러인덱스", "fxrate", "us", "pt", "yahoo", "DX-Y.NYB", None, 2),
-    ("WTI", "cmdty", "us", "usd", "yahoo", "CL=F", None, 2),
-    ("금", "cmdty", "us", "usd", "yahoo", "GC=F", None, 1),
+    ("WTI", "cmdty", None, "usd", "yahoo", "CL=F", None, 2),
+    ("금", "cmdty", None, "usd", "yahoo", "GC=F", None, 1),
     ("VIX", "cmdty", "us", "pt", "yahoo", "^VIX", None, 2),
     ("비트코인", "cmdty", None, "usd", "yahoo", "BTC-USD", None, 0),
 ]
