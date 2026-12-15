@@ -676,7 +676,7 @@ def markets_html(markets, issue_date):
                 and m.get("group", "index") == "index"), default=None)
     basis = []
     if live_t:
-        basis.append(f'한국 장중 {esc(live_t)} 기준(지연 가능)')
+        basis.append(f'한국 장중 {esc(live_t)} 기준 · 약 30분마다 갱신')
     elif kr_d:
         basis.append(f'한국 {esc(ko_day(kr_d))} 15:30 KST 장 마감')
     if us_d:
