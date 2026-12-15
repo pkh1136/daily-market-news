@@ -6,9 +6,23 @@
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 <link rel="canonical" href="{{canonical}}">
+<script>
+/* 저녁(18:00~06:00)에는 다크 모드. 방문자 기기의 현재 시각으로 정하고, 첫 화면부터 적용(깜빡임 없음). */
+(function () {
+  var root = document.documentElement, meta = null;
+  function apply() {
+    var h = new Date().getHours();
+    var dark = h >= 18 || h < 6;
+    root.setAttribute("data-theme", dark ? "dark" : "light");
+    meta = meta || document.getElementById("theme-color");
+    if (meta) meta.setAttribute("content", dark ? "#0f1520" : "#ffffff");
+  }
+  apply();
+  setInterval(apply, 10 * 60 * 1000); // 페이지를 열어 둔 채 시간대가 바뀌면 따라간다
+})();
+</script>
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" id="theme-color" content="#ffffff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 {{head_extra}}
 <link rel="icon" href="{{root}}static/favicon.svg" type="image/svg+xml">

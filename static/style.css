@@ -1,4 +1,4 @@
-/* 데일리 마켓뉴스 — 신문 지면 스타일. 색은 모두 변수, 다크 모드는 prefers-color-scheme. */
+/* 데일리 마켓뉴스 — 신문 지면 스타일. 색은 모두 변수. 다크 모드는 <html data-theme>(저녁 시간대에 head 스크립트가 설정)으로 고른다. */
 :root {
   --bg: #ffffff;
   --ink: #121212;
@@ -20,10 +20,10 @@
   --serif: var(--sans);
   --gutter: 24px;
   --row-w: 112px;
-  color-scheme: light dark;
+  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
+html[data-theme="dark"] {
+  color-scheme: dark;
     --bg: #0f1520;
     --ink: #e8edf6;
     --ink-2: #c9d1de;
@@ -39,7 +39,6 @@
     --flat: #93a0b4;
     --ed-a: #8db4f0;
     --ed-b: #f0a56f;
-  }
 }
 
 /* 카테고리: --cc 라벨색(모드별) */
@@ -52,17 +51,15 @@
 .cat-global   { --cc: #2a7f55; }
 .cat-reads    { --cc: #5f5f7a; }
 .cat-outlook  { --cc: #2a6fa5; }
-@media (prefers-color-scheme: dark) {
-  .cat-market   { --cc: #8db4f0; }
-  .cat-finance  { --cc: #6fd0da; }
-  .cat-industry { --cc: #c3a0ef; }
-  .cat-corp     { --cc: #f0a56f; }
-  .cat-aero     { --cc: #aaa6f5; }
-  .cat-politics { --cc: #f09aa6; }
-  .cat-global   { --cc: #7fd2a6; }
-  .cat-reads    { --cc: #bdbdd6; }
-  .cat-outlook  { --cc: #85c3ee; }
-}
+html[data-theme="dark"] .cat-market   { --cc: #8db4f0; }
+html[data-theme="dark"] .cat-finance  { --cc: #6fd0da; }
+html[data-theme="dark"] .cat-industry { --cc: #c3a0ef; }
+html[data-theme="dark"] .cat-corp     { --cc: #f0a56f; }
+html[data-theme="dark"] .cat-aero     { --cc: #aaa6f5; }
+html[data-theme="dark"] .cat-politics { --cc: #f09aa6; }
+html[data-theme="dark"] .cat-global   { --cc: #7fd2a6; }
+html[data-theme="dark"] .cat-reads    { --cc: #bdbdd6; }
+html[data-theme="dark"] .cat-outlook  { --cc: #85c3ee; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 12px; }
