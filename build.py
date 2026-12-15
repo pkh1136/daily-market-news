@@ -108,6 +108,34 @@ def json_ld(obj):
 
 
 # ---------------------------------------------------------------- loading & validation
+LIVE_PATH = os.path.join(ROOT, "live", "kr_live.json")  # 장중 워크플로가 만드는 임시 파일(커밋하지 않음)
+
+
+def apply_live(markets, live):
+    """live 의 행(코스피·코스닥)을 시황표에 덮어쓴다. 표시용 플래그 live/live_time 을 붙인다."""
+    if not live or not live.get("rows"):
+        return markets, None
+    by = {r.get("name"): r for r in live["rows"] if r.get("value") not in (None, "", "–")}
+    out, hit = [], False
+    for m in markets:
+        r = by.get(m.get("name"))
+        if r:
+            out.append({**r, "live": True, "live_time": live.get("time", "")})
+            hit = True
+        else:
+            out.append(m)
+    return out, (live.get("time", "") if hit else None)
+
+
+def load_live(date_iso):
+    try:
+        with open(LIVE_PATH, encoding="utf-8") as fh:
+            live = json.load(fh)
+    except (OSError, ValueError):
+        return None
+    return live if live.get("date") == date_iso else None
+
+
 class Issue:
     def __init__(self, data, fname):
         self.fname = fname
@@ -117,6 +145,10 @@ class Issue:
         self.title = data["title"]
         self.theme = (data.get("theme") or "").strip() or self.title
         self.markets = data.get("markets") or []
+        self.live_time = None
+        live = load_live(data["date"])
+        if live:
+            self.markets, self.live_time = apply_live(self.markets, live)
         w = data.get("weather")
         ok = isinstance(w, dict) and all(isinstance(w.get(k), (int, float)) for k in ("tmin", "tmax"))
         self.weather = w if ok else None
@@ -589,7 +621,9 @@ def market_row(m, d, common):
     else:
         flag = '<span class="mk-flag mk-flag-none" aria-hidden="true"></span>'
     sub = []
-    if d and common and d != common:
+    if m.get("live"):
+        sub.append(f'장중 {esc(m.get("live_time", ""))}')
+    elif d and common and d != common:
         sub.append(f'{esc(ko_day(d, False))} 종가')
     if m.get("group", "index") == "index" and not missing:
         s = streak(m.get("hist"))
@@ -634,13 +668,16 @@ def markets_html(markets, issue_date):
             continue
         head = (f'<tr class="mk-group"><th scope="rowgroup" colspan="3">{esc(label)}</th></tr>' if multi else "")
         bodies.append(f'<tbody>{head}{"".join(market_row(m, d, common) for m, d in rows)}</tbody>')
+    live_t = next((m.get("live_time") for m in markets if m.get("live")), None)
     # 기준 시각
     kr_d = max((d for m, d in zip(markets, dates) if d and (m.get("cc") or MARKET_CC.get(m["name"])) == "kr"
                 and m.get("group", "index") == "index"), default=None)
     us_d = max((d for m, d in zip(markets, dates) if d and (m.get("cc") or MARKET_CC.get(m["name"])) == "us"
                 and m.get("group", "index") == "index"), default=None)
     basis = []
-    if kr_d:
+    if live_t:
+        basis.append(f'한국 장중 {esc(live_t)} 기준(지연 가능)')
+    elif kr_d:
         basis.append(f'한국 {esc(ko_day(kr_d))} 15:30 KST 장 마감')
     if us_d:
         kd, kh = us_close_kst(us_d)
@@ -649,8 +686,11 @@ def markets_html(markets, issue_date):
     if multi:
         extra = ('<p class="mk-foot">환율은 하나은행 고시, 금리는 장 마감 수익률(변동 bp=0.01%p), '
                  '원자재·달러인덱스는 뉴욕 선물·지수 종가, 비트코인은 UTC 일봉 종가.</p>')
-    stamp = f'<span class="mk-asof">{esc(ko_day(common))} 종가</span>' if common else ""
-    cap = f'{ko_day(common)} 종가 기준 시황' if common else "시황"
+    if live_t:
+        stamp = f'<span class="mk-asof">장중 {esc(live_t)} 기준</span>'
+    else:
+        stamp = f'<span class="mk-asof">{esc(ko_day(common))} 종가</span>' if common else ""
+    cap = (f'장중 {live_t} 기준 시황' if live_t else f'{ko_day(common)} 종가 기준 시황') if common else "시황"
     return (
         '<section class="markets" aria-labelledby="markets-h">'
         f'<div class="mk-head"><h2 class="rail-h" id="markets-h">Markets</h2>{stamp}</div>'

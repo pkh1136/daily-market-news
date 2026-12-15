@@ -288,6 +288,39 @@ def refresh_kr_close(docs, recent_files, now_kst):
     return changed
 
 
+LIVE_PATH = os.path.join(ROOT, "live", "kr_live.json")   # 장중 값: 커밋하지 않는 임시 파일(빌드 때만 씀)
+LIVE_START, LIVE_END = dt.time(9, 0), dt.time(15, 30)
+
+
+def write_live_kr(now_kst):
+    """장중(평일 09:00~15:30 KST)에 오늘자 코스피·코스닥 최신값을 live/kr_live.json 으로 남긴다.
+    data/ 는 건드리지 않는다. 장중이 아니거나 오늘 값이 없으면 파일을 지운다."""
+    today = now_kst.date()
+    in_session = today.weekday() < 5 and LIVE_START <= now_kst.time() <= LIVE_END
+    rows = []
+    if in_session:
+        for spec in SPECS:
+            if spec[0] not in KR_NAMES:
+                continue
+            ser, srcname = fetch(spec)
+            if today not in ser:
+                continue  # 오늘 값이 아직 없으면(휴장·지연) 이 지표는 건너뜀
+            r = row_for(today, spec, ser, srcname, upto=today)
+            if r["value"] != "–":
+                rows.append(r)
+    if rows:
+        os.makedirs(os.path.dirname(LIVE_PATH), exist_ok=True)
+        with open(LIVE_PATH, "w", encoding="utf-8", newline="\n") as fh:
+            json.dump({"date": today.isoformat(), "time": now_kst.strftime("%H:%M"), "rows": rows},
+                      fh, ensure_ascii=False, indent=1)
+            fh.write("\n")
+        print(f"장중 갱신: {today} {now_kst:%H:%M} " + " | ".join(f'{r["name"]} {r["value"]} {r["change"]}' for r in rows),
+              file=sys.stderr)
+    elif os.path.exists(LIVE_PATH):
+        os.remove(LIVE_PATH)
+        print("장중 아님/값 없음: live/kr_live.json 삭제", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true")
@@ -297,7 +330,12 @@ def main():
     ap.add_argument("--force-weather", nargs="*", default=[], metavar="YYYY-MM-DD")
     ap.add_argument("--kr-close", action="store_true",
                     help="장 마감 후 실행: 최근 호의 코스피·코스닥을 확정된 종가로 갱신(다른 지표는 그대로)")
+    ap.add_argument("--live", action="store_true",
+                    help="장중 코스피·코스닥을 live/kr_live.json 에 쓴다(data/ 는 건드리지 않음)")
     a = ap.parse_args()
+    if a.live:
+        write_live_kr(dt.datetime.now(KST_TZ))
+        return
 
     files = sorted(glob.glob(os.path.join(DATA, "*.json")))
     if a.recent:

@@ -1,0 +1,43 @@
+name: 장중 코스피·코스닥 (30분 간격)
+
+on:
+  schedule:
+    - cron: "*/30 0-6 * * 1-5"   # 평일 00:00~06:30 UTC = 09:00~15:30 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read      # data/ 는 건드리지 않는다. 장중 값은 빌드 결과(사이트)에만 들어간다.
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages        # 다른 배포 워크플로와 직렬화
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: 장중 값 가져오기 (live/kr_live.json, 커밋하지 않음)
+        run: python3 tools/fill_context.py --live
+        continue-on-error: true
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests
+      - name: Build site
+        run: python3 build.py
+      - name: Validate built site
+        run: python3 tools/validate.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
