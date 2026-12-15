@@ -123,11 +123,33 @@ def series_yahoo(sym):
     return out
 
 
+def pick_fresher(primary, fallback):
+    """두 시세 중 가장 최근 종가일이 더 뒤인 쪽을 고른다. 같으면 primary(네이버)를 쓴다.
+    네이버 지수 API가 늦게 갱신돼도 같은 지수의 Yahoo 시세가 더 최신이면 그쪽을 쓰도록 한다."""
+    if not fallback:
+        return primary, "네이버"
+    if not primary:
+        return fallback, "Yahoo"
+    if max(fallback) > max(primary):
+        return fallback, "Yahoo"
+    return primary, "네이버"
+
+
 def fetch(spec):
     name, _g, _cc, _u, src, code, alt, _nd = spec
     try:
         if src == "naver_index":
-            return series_naver_index(code), "네이버"
+            s = series_naver_index(code)
+            fb = None
+            if alt:
+                try:
+                    fb = series_yahoo(alt)
+                except Exception as e:  # noqa: BLE001
+                    warn(f"  → {name}: Yahoo {alt} 확인 실패 ({type(e).__name__}), 네이버만 사용")
+            chosen, srcname = pick_fresher(s, fb)
+            if srcname == "Yahoo":
+                warn(f"  → {name}: 네이버보다 최신인 Yahoo {alt} 종가를 사용")
+            return chosen, srcname
         if src == "naver_fx":
             return series_naver_market("exchange", code), "네이버(하나은행 고시)"
         if src == "naver_bond":
