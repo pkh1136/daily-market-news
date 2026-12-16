@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-17",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 17일 목요일, 좋은 아침입니다",
+ "theme": "엔비디아 급락에 뉴욕 지수 연초 상승분 반납, 코스피도 장 초반 약세",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121626766",
+   "title": "코스피, 추가 긴축 우려에 장 초반 2.6%↓…코스닥도 1% 하락",
+   "time": "12/16 09:06",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZN.46748031.1.jpg",
+   "summary": "추가 긴축 우려가 커지며 코스피가 장 초반 2.6% 가까이 하락했고, 코스닥도 1% 떨어졌습니다. 삼성전자 시가총액은 장 초반 1000조원 아래로 밀렸습니다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612162391i",
+   "title": "다우·나스닥, 올해 상승분 다 날렸다…엔비디아는 연중 최저가 [월가 업&다운]",
+   "time": "12/16 06:54",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46743975.1.jpg",
+   "summary": "미국 근원 생산자물가 상승률이 예상의 두 배로 나오면서 연준 긴축 우려가 커졌습니다. 엔비디아는 올 들어 36% 급락했고, 다우와 나스닥은 올해 오른 만큼 다시 내렸습니다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612162298i",
+   "title": "JP모간, 내년 S&P500 목표치 8200→7700…월가 낙관론 후퇴 [월가 업&다운]",
+   "time": "12/16 05:07",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46757291.1.jpg",
+   "summary": "JP모간이 내년 S&P500 목표치를 8200에서 7700으로 낮췄습니다. AI 투자 불안과 연준의 추가 긴축 정책 실수 가능성을 이유로 들었고, 내년 미국 기업 이익 증가율은 13%로 내다봤습니다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121646501",
+   "title": "'킹달러'가 돌아왔다…달러인덱스 21개월來 최고",
+   "time": "12/16 17:54",
+   "src": "한국경제",
+   "summary": "달러 가치가 치솟으며 달러인덱스가 21개월 만의 최고치에 올랐습니다. 안전자산으로 꼽히는 금은 30% 넘게 하락했습니다."
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+   "title": "지부티 앞바다서 유조선 침몰…후티 반군, 사우디 발전소 공격",
+   "time": "12/16 09:00",
+   "src": "Al Jazeera",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1-1797451987.jpg?resize=1200%2C630",
+   "summary": "지부티 인근에서 유조선이 피격돼 가라앉았고, 이란군 관계자는 호르무즈 해협의 미국 선박에 대한 선제 작전을 위협했습니다.",
+   "title_orig": "Tanker hit, sinks off Djibouti; Houthis strike Saudi power plant"
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121645441",
+   "title": "저축銀 주식투자 규제 완화…'빅5' 투자 한도 2배로 늘려",
+   "time": "12/16 17:33",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46767527.1.jpg",
+   "summary": "저축은행의 주식투자 규제가 완화됩니다. 상호저축은행 법령 개정이 예고됐고, 자기자본 대비 100%까지 투자를 허용하는 방안입니다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121645471",
+   "title": "대출 옥죄기에 '마통 한도'까지 긁어쓴다",
+   "time": "12/16 17:52",
+   "src": "한국경제",
+   "summary": "가계대출 규제가 갈수록 강화되는 가운데, 급전과 투자자금 조달 창구로 쓰이는 마통 한도의 소진율이 46.7%까지 급증했습니다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121645461",
+   "title": "부실기업 글로벌 금융위기 이후 최다",
+   "time": "12/16 17:33",
+   "src": "한국경제",
+   "summary": "금융감독원의 2026년 신용위험평가에서 부실기업 수가 글로벌 금융위기 이후 가장 많게 나왔습니다. 평가 세부 내용은 원문에 있습니다."
+  },
+  {
+   "id": "a09",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121646411",
+   "title": "TSMC, '삼성 안방' 텍사스에 반도체공장 짓는다",
+   "time": "12/16 18:20",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46767561.1.jpg",
+   "summary": "TSMC가 텍사스에 30조원을 투입해 2나노 공정 반도체 공장을 짓는 방안을 추진합니다. 머스크의 테라팹과 협력을 논의하고 있습니다."
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121645531",
+   "title": "범용 D램 가격, 2028년 12% 하락할 것",
+   "time": "12/16 17:35",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46767565.1.jpg",
+   "summary": "시장조사업체 옴디아는 범용 D램 가격이 2028년에 12% 하락할 것으로 내다봤습니다. 글로벌 AI 인프라 투자 속도 조절이 배경으로 꼽혔습니다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121646241",
+   "title": "가격 100배 뛰어도 어쩔 수 없다…중국이 쥔 '반도체 목줄'",
+   "time": "12/16 18:15",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46767649.1.jpg",
+   "summary": "중국이 희토류 통제에 나서면서 이트륨·디스프로슘 가격이 해외에서 kg당 1100달러로 치솟았습니다. 중국의 대일본 수출도 97% 줄었습니다."
+  },
+  {
+   "id": "a12",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612162947i",
+   "title": "골드만삭스, M&A 한 건에 1억3380만달러…역대 최대 자문 수수료",
+   "time": "12/16 09:51",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46761774.1.jpg",
+   "summary": "골드만삭스가 미국 제약사 인스메드 매각을 단독 자문하며 1억3380만달러를 받았습니다. 역대 최대 수수료로, 트럼프 행정부의 반독점 규제 완화 기조가 배경입니다."
+  },
+  {
+   "id": "a13",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026121646401",
+   "title": "삼성전자, DX부문 임원 전원 연봉 동결",
+   "time": "12/16 18:22",
+   "src": "한국경제",
+   "summary": "삼성전자 DX부문 임원 전원이 연봉을 동결하기로 했습니다. 실적 부진으로 비상경영 체제에 들어갔다는 배경이 함께 전해졌습니다."
+  },
+  {
+   "id": "a14",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026121646341",
+   "title": "포스코, 회추위 가동…차기 회장 선출 돌입",
+   "time": "12/16 18:21",
+   "src": "한국경제",
+   "summary": "포스코 회추위가 가동돼 차기 회장 선출 절차에 들어갔습니다. 후보군은 내달 압축되고, 최종 확정은 2월로 예정돼 있습니다."
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026121645591",
+   "title": "우아한형제들, 내년부터…'배민'으로 사명 바꾼다",
+   "time": "12/16 17:30",
+   "src": "한국경제",
+   "summary": "우아한형제들이 내년 1월부터 사명을 배민으로 바꾸며, 영문 사명은 Baemin Corp.입니다. 앱 이름은 배달의민족으로 그대로 유지됩니다."
+  }
+ ]
+}
