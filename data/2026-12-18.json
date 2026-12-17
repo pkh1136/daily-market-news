@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-18",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 18일 금요일, 좋은 아침입니다",
+ "theme": "반도체 반등에 뉴욕·국내 증시 이틀 연속 강세…연말 랠리 기대",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612187587i",
+   "title": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세",
+   "time": "12/18 05:15",
+   "src": "한국경제",
+   "kw": "마이크론",
+   "img": "https://img.hankyung.com/photo/202612/01.46743975.1.jpg",
+   "summary": "엔비디아와 AMD 등 주요 반도체주가 크게 오르면서 뉴욕증시가 이틀 연속 강세를 보였다. 낙폭이 컸던 뒤 저가 매수세가 들어왔다는 분석이다. 월가는 연말 랠리 가능성이 커졌지만 변동성은 여전히 높다고 보고 있다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121766976",
+   "title": "[속보] 코스피, 2.3% 오른 5153 마감…이틀 연속 상승",
+   "time": "12/17 15:34",
+   "src": "한국경제",
+   "kw": "코스피",
+   "summary": "코스피가 2.3% 오른 5153에 마감하며 이틀 연속 상승했다. 지수가 5100선 위에서 장을 마친 것이다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026121772271",
+   "title": "원·달러 환율 1250원이 적정…막대한 경상흑자가 떠받칠 것",
+   "time": "12/17 17:41",
+   "src": "한국경제",
+   "kw": "환율",
+   "summary": "2027 대예측 세미나에서 외환시장 전망이 나왔다. 원·달러 환율의 적정 수준을 1250원으로 보고, 막대한 경상흑자가 환율을 떠받칠 것이라는 시각이다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.investing.com/news/economy-news/ecb-raises-key-inflation-projection-5092637",
+   "title": "ECB, 올해 세 번째 금리 인상…내년 물가 전망 상향",
+   "time": "12/17 22:18",
+   "src": "Reuters·Investing.com",
+   "kw": "ECB 금리"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://247wallst.com/investing/2026/12/17/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-10/",
+   "title": "미 증시 개장 점검…칩 랠리 속 마이크론 실적 발표 대기",
+   "time": "12/17 22:30",
+   "src": "24/7 Wall St",
+   "kw": "미국 증시",
+   "img": "https://247wallst.com/wp-content/uploads/2022/02/NASDAQ_MarketWatch_48105831361.jpg",
+   "summary": "칩 랠리 속에 증시 선물이 오르는 가운데 마이크론이 장 마감 후 실적을 발표한다. 시장 기대치가 높아 실적이 예상에 못 미치면 반도체 랠리가 식을 수 있다는 관측이다.",
+   "title_orig": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612176487i",
+   "title": "신한운용, 국내 최초 美 예탁결제기관 디지털자산 논의 참여",
+   "time": "12/17 14:55",
+   "src": "한국경제",
+   "kw": "디지털자산",
+   "img": "https://img.hankyung.com/photo/202612/01.46776522.1.png",
+   "summary": "신한운용이 국내 최초로 미국 예탁결제기관의 디지털자산 논의에 참여한다는 소식이다. 세부 추진 내용은 원문에서 확인할 수 있다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121774001",
+   "title": "KB자산운용 대표에 이현경 미래운용 부사장",
+   "time": "12/17 20:15",
+   "src": "한국경제",
+   "kw": "KB자산운용",
+   "summary": "KB금융지주가 17일 이현경 미래에셋자산운용 부사장을 KB자산운용 차기 대표 후보로 추천했다. 선임이 확정되면 내년 1월부터 2년 동안 회사를 맡게 된다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026121774027",
+   "title": "한은 '세종 이전에 최소 9600억…대외신인도 하락 우려'",
+   "time": "12/17 19:41",
+   "src": "한국경제",
+   "kw": "한국은행",
+   "summary": "본점을 세종시로 옮기는 데는 9600억원에서 1조원 이상이 든다는 추산이다. 본점 건물 완공에도 최소 8년이 걸린다는 설명이다. 강제로 이전하면 해외 투자자들이 중앙은행의 행정부 종속을 우려할 수 있다고 경고했다."
+  },
+  {
+   "id": "a09",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121772721",
+   "title": "삼성전자, 美에 180조 베팅…최첨단 팹 3곳 더 짓는다",
+   "time": "12/17 17:53",
+   "src": "한국경제",
+   "kw": "반도체 투자",
+   "summary": "삼성전자가 미국에 180조원을 투자하고 최첨단 팹 3곳을 더 짓는다. 텍사스 반도체 투자는 3.6배로 확대되며, TSMC 발표에 맞불을 놓은 것으로 전해졌다."
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612176667i",
+   "title": "자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오",
+   "time": "12/17 16:06",
+   "src": "한국경제",
+   "kw": "SK하이닉스",
+   "img": "https://img.hankyung.com/photo/202612/01.46777159.1.png",
+   "summary": "SK하이닉스는 올해 추진한 60조원 규모의 자사주 매입과 소각을 거의 마무리해 가고 있다. 내년 실적 개선 기대와 넉넉한 현금 창출력을 바탕으로 추가 매입 가능성이 거론된다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121772571",
+   "title": "[포토] 한 단계 더 진화한 아틀라스 영상 공개",
+   "time": "12/17 18:08",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "img": "https://img.hankyung.com/photo/202612/AA.46780125.1.jpg",
+   "summary": "보스턴다이내믹스가 휴머노이드 아틀라스의 최신 작업 영상을 내놓았다. 이번 영상에서 아틀라스는 작업 중 떨어뜨린 부품을 따로 치우는 모습을 보였다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026121771611",
+   "title": "OCI, 한달새 28% 껑충…태양광·반도체 쌍끌이",
+   "time": "12/17 17:47",
+   "src": "한국경제",
+   "kw": "OCI",
+   "summary": "OCI 주가가 한 달 사이 28% 올랐으며, 태양광과 반도체 사업이 함께 상승을 이끈 것으로 보도됐다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+   "title": "엔비디아 11% 급등…클라우드 수익 공유 모델 보도에 반도체株 강세",
+   "time": "12/18 06:03",
+   "src": "Yahoo Finance",
+   "kw": "엔비디아",
+   "img": "https://s.yimg.com/lo/mysterio/api/67312772d842d4e63e2c96cad111ae8f05e5b818232056374de0d99c68d6d5f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fd69ee08d-1efa-4e34-a1b9-2b9f3496a60c",
+   "summary": "엔비디아 주가가 클라우드 업체와 수익을 나누는 새 모델을 추진한다는 보도에 약 12% 뛰었다. 루트닉 상무장관의 의회 증언과 마이크론 실적 발표를 앞둔 기대감도 반도체주 강세에 힘을 보탰다.",
+   "title_orig": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites"
+  },
+  {
+   "id": "a14",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612176956i",
+   "title": "엔씨, 伊 리워드 플랫폼 '스크램블리' 1683억에 인수",
+   "time": "12/17 16:47",
+   "src": "한국경제",
+   "kw": "해외 인수",
+   "img": "https://img.hankyung.com/photo/202612/02.29355010.1.jpg",
+   "summary": "엔씨가 이탈리아 리워드 플랫폼 스크램블리 지분 70%를 1683억원에 인수했다. 캐주얼 사업을 넓히고 게임 개발부터 유통과 결제까지 한 플랫폼으로 묶어 리니지 의존도를 낮추려는 취지다."
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612176339i",
+   "title": "지투지바이오, 지엘파마에 총 1326억원 규모 치매치료제 기술수출",
+   "time": "12/17 14:12",
+   "src": "한국경제",
+   "kw": "기술수출",
+   "img": "https://img.hankyung.com/photo/202612/01.46775906.1.jpg",
+   "summary": "지투지바이오가 지엘파마에 치매치료제를 총 1326억원 규모로 기술 수출한다. 월 1회 투여 제형이며 상업화 이후 순이익의 40%를 배분하는 조건이 붙었다."
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612175880i",
+   "title": "삼성바이오 795억 추가 수주…누적 계약 30조원 넘었다",
+   "time": "12/17 11:04",
+   "src": "한국경제",
+   "kw": "삼성바이오",
+   "img": "https://img.hankyung.com/photo/202612/01.46773762.1.jpg",
+   "summary": "삼성바이오로직스가 지난 16일 공시를 통해 아시아 지역 제약사와 위탁생산 계약을 추가로 체결했다고 알렸다. 계약 규모는 795억원이다."
+  },
+  {
+   "id": "a17",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202612177030i",
+   "title": "우주항공청 '재사용 발사체, 세계 3번째 타이틀 도전'",
+   "time": "12/17 17:06",
+   "src": "한국경제",
+   "kw": "재사용 발사체",
+   "summary": "우주항공청이 재사용 발사체를 2035년 상용화하는 계획을 세웠다. 인도를 제치고 세계 세 번째 재사용 발사체 개발국이 되겠다는 목표다."
+  }
+ ]
+}
