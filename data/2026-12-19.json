@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-19",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "12월 19일 토요일, 주말에 읽어볼 만한 이슈",
+ "theme": "각국 금리 인상과 호르무즈 긴장이 겹친 주말, 산타랠리가 변수",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://jen.jiji.com/japan/politics/2026121800983/",
+   "title": "일본, 안보 3문서 개정…핵추진잠수함 도입 검토 명기",
+   "time": "12/18 16:35",
+   "src": "Jiji Press",
+   "kw": "일본 핵잠",
+   "summary": "일본 정부가 금요일 임시 각의에서 안보 3문서를 개정해 원자력 추진 잠수함 도입을 검토하는 계획을 처음 담았다. 결론은 2027년도 말까지 내기로 했으며, 미국의 방위 분담 요구도 배경으로 꼽힌다.",
+   "title_orig": "Japan Weighs Nuclear Submarines in Security Documents for 1st Time"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://www.washingtontimes.com/news/2026/dec/17/irgc-declares-new-era-maritime-control-4-ships-explode-strait-hormuz/",
+   "title": "이란 혁명수비대 \"호르무즈 해상통제 새 시대\" 선언…유조선 4척 폭발 주장",
+   "time": "12/17 22:58",
+   "src": "Washington Times",
+   "kw": "호르무즈"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026121895011",
+   "title": "美의회 '트럼프 거부권' 제동…공화당도 등 돌렸다",
+   "time": "12/18 17:34",
+   "src": "한국경제",
+   "summary": "엡스타인 파일 공개를 명령하는 법안이 상·하원에서 의결되며 트럼프 대통령의 거부권이 처음으로 무력화됐다. 공화당 내 이탈이 늘면서 집권 2년차 레임덕 우려가 커지고 있다."
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/202612188205i",
+   "title": "지지율 순식간에 5배 뛰었다…프랑스 대선판 뒤흔든 이 남자",
+   "time": "12/18 10:06",
+   "src": "한국경제",
+   "kw": "프랑스 대선",
+   "summary": "내년 봄 프랑스 대선에서 '프랑스판 밀레이'로 불리는 제3 후보가 공무원 45만 명 감축을 내걸고 석 달 만에 지지율을 3.5%에서 17%로 끌어올렸다. 양강 구도를 흔드는 변수로 떠올랐다."
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026121894921",
+   "title": "'이민자의 나라' 美, 72년만에 '떠난 사람'이 더 많았다",
+   "time": "12/18 17:38",
+   "src": "한국경제",
+   "kw": "미국 이민",
+   "summary": "미국의 인구 유출이 유입을 넘어서면서 72년 만에 처음으로 떠난 사람이 더 많아졌다. 이민 문턱이 높아지고 연구 지원이 줄어 노벨상 수상자 등 인재가 빠져나가고 있다는 분석이다."
+  },
+  {
+   "id": "b06",
+   "cat": "글로벌경제",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "title": "일본, 근원물가 급등 속 31년 만의 최고 금리로 인상",
+   "time": "12/18 12:00",
+   "src": "CNBC",
+   "kw": "BOJ 금리"
+  },
+  {
+   "id": "b07",
+   "cat": "글로벌경제",
+   "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+   "title": "ECB, 올해 세 번째 금리 인상…예금금리 2.75%로",
+   "time": "12/17 22:18",
+   "src": "Euronews",
+   "kw": "ECB 금리",
+   "summary": "유럽중앙은행이 올해 세 번째 금리 인상을 단행해 예금금리를 2.75%로 올렸다. 이란 전쟁발 에너지 충격으로 물가가 목표치를 크게 웃도는 상황에서 나온 결정이다.",
+   "title_orig": "ECB raises key rate to 2.75% in final decision of 2026"
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html",
+   "title": "마이크론 사상 최대 매출에도 주가 하락…실적 기대 선반영 해석",
+   "time": "12/18 06:44",
+   "src": "Yahoo Finance·Investing.com",
+   "kw": "마이크론",
+   "summary": "마이크론이 사상 최대 분기 실적과 시장 예상을 웃도는 다음 분기 전망을 내놨지만, 기대가 이미 주가에 반영됐다는 해석에 개장 직후 8% 넘게 밀렸다.",
+   "title_orig": "Micron shares drop despite record quarter, strong outlook"
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202612177531i",
+   "title": "美 주택시장 얼어붙었는데…실업수당 청구는 57년 만에 최저",
+   "time": "12/17 23:51",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/99.33821601.1.jpg",
+   "summary": "미국 주택 시장은 고금리 탓에 얼어붙었지만 신규 실업수당 청구는 57년 만의 최저 수준으로 떨어졌다. 다만 사이버 공격으로 통계가 왜곡됐을 가능성도 함께 제기됐다."
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026121876376",
+   "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]",
+   "time": "12/18 06:58",
+   "src": "한국경제",
+   "kw": "엔비디아",
+   "summary": "AI 반도체주가 이틀째 강세를 보이는 가운데 엔비디아가 12% 가까이 뛰었다. 상무장관이 엔비디아를 옹호한 발언이 투자 심리를 자극한 것으로 전해졌다."
+  },
+  {
+   "id": "b11",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121894861",
+   "title": "[토요칼럼] AI가 아껴준 시간은 어디로 갔을까",
+   "time": "12/18 17:37",
+   "src": "한국경제",
+   "summary": "AI로 아낀 시간이 검증과 수정 비용에 묻히는 현상을 짚은 토요칼럼이다. 수임료를 줄이려 AI를 쓴 미국 로펌 서면에서 판례 인용 오류가 쏟아진 사례를 들었다."
+  },
+  {
+   "id": "b12",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121895201",
+   "title": "[아르떼 칼럼] 음악으로 읽는 성탄 풍경",
+   "time": "12/18 17:43",
+   "src": "한국경제",
+   "summary": "음악평론가 유윤종이 클래식 음악으로 읽은 성탄 풍경을 담은 칼럼이다. 선율에 스민 성탄의 기억과 메마른 세상을 데우는 온기에 주목했다."
+  },
+  {
+   "id": "b13",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121895191",
+   "title": "[사설] 공공부문 부채 2000조 육박…미래세대로 빚 떠넘겨선 곤란",
+   "time": "12/18 17:40",
+   "src": "한국경제",
+   "summary": "공공부문 부채가 2000조 원에 육박하면서 재정 건전성에 대한 경고등이 켜졌다는 사설이다. 빚을 미래 세대에게 떠넘기는 방식은 곤란하다고 지적했다."
+  },
+  {
+   "id": "b14",
+   "cat": "전망",
+   "url": "https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934",
+   "title": "이번 주 전망: 미국 PCE 발표가 연말 '산타랠리'를 부를까",
+   "time": "12/18 09:34",
+   "src": "FXStreet"
+  },
+  {
+   "id": "b15",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612151586i",
+   "title": "증시 핵심 변수는 실적신뢰…삼전닉스 내년 1분기 전후 반등할 것",
+   "time": "12/18 10:30",
+   "src": "한국경제",
+   "summary": "보고펀드자산운용 이한영 주식운용본부장은 내년 1분기 반도체 실적이 숫자로 확인되면 증시가 반등할 것으로 내다봤다. 대형주 위주에서 벗어나 IT 소부장과 바이오, 로봇 등 소외 업종으로 시야를 넓히라고 제안했다."
+  },
+  {
+   "id": "b16",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/2026121772701",
+   "title": "내년 로봇·증권·바이오주 유망",
+   "time": "12/17 17:47",
+   "src": "한국경제",
+   "summary": "2027년 경제와 자본시장을 전망한 기사로, 대형주보다 코스닥에서 기회를 찾을 수 있다고 짚었다. 로봇과 증권, 바이오 업종이 유망하다는 내용을 담았다."
+  },
+  {
+   "id": "b17",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202612177030i",
+   "title": "우주항공청 \"재사용 발사체, 세계 3번째 타이틀 도전\"",
+   "time": "12/17 17:06",
+   "src": "한국경제",
+   "kw": "재사용 발사체",
+   "summary": "우주항공청이 재사용 발사체를 2035년 상용화하는 계획을 세우고 세계 세 번째 타이틀 획득을 노린다는 소식이다. 5위권 우주강국 진입의 핵심 과제로 꼽힌다."
+  }
+ ]
+}
