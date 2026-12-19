@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-20",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "12월 20일 일요일, 주말에 읽어볼 만한 이슈",
+ "theme": "금리 인상이 이어지는 가운데 중동 긴장·연말 랠리 변수",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next",
+   "title": "미 의회, 트럼프 엡스타인 자료 공개법 거부권 무력화 표결",
+   "time": "12/18 01:13",
+   "src": "AP·PBS",
+   "kw": "엡스타인",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131603Z_713074858_RC2O9PAL1R2E_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x638.jpg",
+   "summary": "트럼프 대통령의 엡스타인 관련 자료 공개 법안 거부권을 하원이 압도적 표결로 뒤집었고, 상원도 뒤따를 것으로 보인다. 트럼프의 이번 거부권은 2기 들어 세 번째다.",
+   "title_orig": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://www.anews.com.tr/middle-east/2026/12/19/2-more-oil-tankers-rocked-by-explosions-in-eastern-strait-of-hormuz-iran",
+   "title": "호르무즈 해협서 유조선 2척 추가 폭발…이란 혁명수비대 주장",
+   "time": "12/20 02:25",
+   "src": "Anadolu",
+   "kw": "호르무즈",
+   "img": "https://ia.tmgrup.com.tr/b43ff8/806/378/0/21/596/300?u=https://i.tmgrup.com.tr/anews/v1/2026/12/19/2-more-oil-tankers-rocked-by-explosions-in-eastern-strait-of-hormuz-iran-1797701138735.jpg",
+   "summary": "이란 혁명수비대는 토요일 호르무즈 해협 동쪽에서 유조선 두 척이 추가로 폭발해 불이 났다고 밝혔다. 원인과 인명 피해는 확인되지 않았다.",
+   "title_orig": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+   "title": "트럼프, 이재명과 정상회담서 무역적자·주한미군 비용 압박",
+   "time": "12/19 19:50",
+   "src": "CNBC",
+   "kw": "한미 정상회담"
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026121893097",
+   "title": "[속보] 日, 핵추진잠수함 도입 검토 공식화…안보 3문서 개정",
+   "time": "12/18 16:35",
+   "src": "한국경제",
+   "kw": "일본 핵잠",
+   "summary": "이번 개정으로 원자력 추진 잠수함 도입 논의에 결론 시점이 생겼다. 방위 예산은 향후 5년간 크게 늘어날 예정이다."
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026121894921",
+   "title": "'이민자의 나라' 美, 72년만에 '떠난 사람'이 더 많았다",
+   "time": "12/18 17:38",
+   "src": "한국경제",
+   "kw": "미국 이민",
+   "summary": "미국에서 인구 유출이 유입을 웃돌았다. 이민 문턱을 높이고 연구 지원이 줄면서 노벨상 수상자 등 인재 이탈이 이어지고, 기술 혁신과 신산업 성장에도 부담이 될 것으로 추산된다."
+  },
+  {
+   "id": "b06",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/202612188205i",
+   "title": "지지율 순식간에 5배 뛰었다…프랑스 대선판 뒤흔든 이 남자",
+   "time": "12/18 10:06",
+   "src": "한국경제",
+   "kw": "프랑스 대선",
+   "summary": "프랑스 대선에서 '프랑스의 밀레이'로 불리는 제3의 후보가 석 달 새 지지율 3.5%에서 17%로 뛰며 양강 구도를 흔들고 있다. 공무원 45만명 감축 방안이 주목받는다."
+  },
+  {
+   "id": "b07",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026121895131",
+   "title": "北이 올해 훔친 코인 80억弗…작년보다 4배 늘어 역대 최대",
+   "time": "12/18 17:45",
+   "src": "한국경제",
+   "kw": "북한 코인",
+   "img": "https://img.hankyung.com/photo/202612/AA.46789744.1.jpg",
+   "summary": "북한이 올해 해킹으로 빼돌린 가상자산이 80억 달러로 작년보다 4배 늘어 역대 최대 규모다. 바이낸스에서만 64억 달러가 털렸고, 자금 세탁 방식도 더 교묘해졌다."
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+   "title": "일본은행, 기준금리 1.5%로 인상…31년 만의 최고",
+   "time": "12/18 12:00",
+   "src": "Reuters·Japan Times",
+   "kw": "일본은행",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579919.jpg?v=3.1",
+   "summary": "일본은행이 기준금리를 1.25%에서 1.5%로 올려 31년 만의 최고 수준이 됐다. 연내 세 번째 인상으로 1989년 이후 처음이며, 앞으로의 인상 속도는 밝히지 않았다.",
+   "title_orig": "Bank of Japan increases rates, with two Takaichi picks dissenting"
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+   "title": "ECB, 올해 세 번째 금리 인상…예금금리 2.75%",
+   "time": "12/17 22:15",
+   "src": "Euronews",
+   "kw": "ECB",
+   "summary": "ECB가 올해 세 번째로 주요 금리를 올려 예금금리가 2.75%가 됐다. 이란 전쟁발 에너지 충격으로 물가가 목표치를 크게 웃도는 상황이며, 앞으로의 금리 경로는 미리 정하지 않았다.",
+   "title_orig": "ECB raises key rate to 2.75% in final decision of 2026"
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+   "title": "EU, 틱톡 '중독성 설계'에 사상 최대 19억 유로 과징금",
+   "time": "12/18 02:39",
+   "src": "AP·PBS",
+   "kw": "틱톡 과징금",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2024/12/2024-12-17T115018Z_143668702_RC2YQBADAVNJ_RTRMADP_3_EU-TIKTOK-1024x683.jpg",
+   "summary": "EU 집행위원회가 틱톡에 사상 최대 규모의 과징금을 부과했다. 무한 스크롤과 자동재생 등 중독성 기능을 바꾸라고 요구했고, 틱톡은 결정에 강하게 반대하며 EU 법원에 항소할 방침이다.",
+   "title_orig": "EU fines TikTok $2 billion as regulators target features that keep users scrolling"
+  },
+  {
+   "id": "b11",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121894861",
+   "title": "[토요칼럼] AI가 아껴준 시간은 어디로 갔을까",
+   "time": "12/18 17:37",
+   "src": "한국경제",
+   "kw": "AI 시간",
+   "summary": "AI가 줄여준 시간이 다른 곳에서 새어 나간다는 칼럼이다. 한 미국 로펌이 수임료를 줄이려 AI로 쓴 서면에서 판례 인용 오류가 9건 나왔다는 사례를 들었다."
+  },
+  {
+   "id": "b12",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121895191",
+   "title": "[사설] 공공부문 부채 2000조 육박…미래세대로 빚 떠넘겨선 곤란",
+   "time": "12/18 17:40",
+   "src": "한국경제",
+   "kw": "공공부채"
+  },
+  {
+   "id": "b13",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121895211",
+   "title": "[천자칼럼] '빵과 서커스' 정책의 약발",
+   "time": "12/18 17:41",
+   "src": "한국경제",
+   "kw": "빵과 서커스"
+  },
+  {
+   "id": "b14",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121895391",
+   "title": "[최정봉의 호모 인베스티쿠스] 누가 AI의 미래를 확정적이라 말하나",
+   "time": "12/18 17:48",
+   "src": "한국경제",
+   "kw": "AI 미래",
+   "summary": "워런 버핏의 주식 격언이 여전히 시장에서 회자되지만, 그의 주장에도 빈틈이 적지 않았고 정반대 방식으로 성공한 투자자도 많다고 짚는다. 미래를 확정적으로 말하는 태도를 되묻는 칼럼이다."
+  },
+  {
+   "id": "b15",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026121892196",
+   "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
+   "time": "12/19 07:00",
+   "src": "한국경제",
+   "kw": "연말 절세",
+   "img": "https://img.hankyung.com/photo/202612/01.46788971.1.png",
+   "summary": "연말 전에 챙길 절세 전략을 정리했다. 국내 주식 대주주 기준 50억원을 피하려면 28일까지 주식을 처분해야 하는 점, 해외주식 손익통산, ISA 연내 개설 등을 다룬다."
+  },
+  {
+   "id": "b16",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612190129i",
+   "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
+   "time": "12/19 11:13",
+   "src": "한국경제",
+   "kw": "연말 랠리",
+   "img": "https://img.hankyung.com/photo/202612/01.46795403.1.png",
+   "summary": "미·중 반도체 갈등 완화에 미국 기술주가 반등했지만 마이크론은 호실적에도 급락했다. 다음 주에는 21일 한국 수출과 23일 미국 PCE 물가 지표가 주목된다."
+  },
+  {
+   "id": "b17",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612199821i",
+   "title": "산타랠리 복병 마이크론…'네 마녀의 날' 운명은?[박신영의 개장전 요것만]",
+   "time": "12/19 01:33",
+   "src": "한국경제",
+   "kw": "산타랠리",
+   "img": "https://img.hankyung.com/photo/202612/01.46791912.1.jpg"
+  },
+  {
+   "id": "b18",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612199903i",
+   "title": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
+   "time": "12/19 08:39",
+   "src": "한국경제",
+   "kw": "바닥 신호",
+   "summary": "마이크론의 실적 가이던스 우려로 반도체주가 혼조를 보였지만, 뉴욕 증시는 대형 기술주와 소비재 중심의 매수세에 힘입어 사흘 연속 상승 마감했다. 산타 랠리 기대도 커졌다."
+  },
+  {
+   "id": "b19",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/2026121902597",
+   "title": "스페이스X, 또 일내나…세계 최초 로켓 1·2단 회수 재도전",
+   "time": "12/19 14:04",
+   "src": "한국경제",
+   "kw": "스페이스X",
+   "img": "https://img.hankyung.com/photo/202612/01.46589241.1.jpg",
+   "summary": "스페이스X가 로켓 1·2단을 회수하는 세계 최초 시도에 다시 도전한다는 소식이다. 11월에는 1단 추진체 회수에 실패한 바 있어, 완전 재사용 로켓으로 가는 분수령으로 평가된다."
+  }
+ ]
+}
