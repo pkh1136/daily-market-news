@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-22",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 22일 화요일, 좋은 아침입니다",
+ "theme": "코스피 급등 마감, 로봇·현대차그룹주 강세와 금리 부담이 공존",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026122131426",
+   "title": "코스피, 3% 가까이 급등해 5300선 턱밑 마감…코스닥도 상승",
+   "time": "12/21 15:39",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/99.46539447.1.jpg"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612213387i",
+   "title": "[마감시황]현대차 15% 급등·삼성전기 100만원 탈환…기관 1.3조 매수에 코스피 5290선",
+   "time": "12/21 16:36",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46811285.1.jpg",
+   "summary": "21일 국내 증시는 기관의 강한 매수세로 코스피가 2.72% 급등했고, 로봇·방산·원전 관련주는 큰 폭으로 오른 반면 보안주와 2차전지주는 차익실현 매물에 약세를 보였다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612213087i",
+   "title": "美 PCE에 달린 글로벌 증시…\"고금리 우려 해소되면 랠리 재개\"",
+   "time": "12/21 16:09",
+   "src": "한국경제",
+   "summary": "미국 11월 PCE 물가지수 둔화 전망에 금리 하락과 긴축 경계감 완화가 기대되며, 증권가는 코스피를 포함한 증시의 본격 반등을 점치고 있다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612188847i",
+   "title": "주가조정을 내심 반기는 연준",
+   "time": "12/21 15:10",
+   "src": "한국경제",
+   "summary": "연준이 매파적 긴축 기조를 유지하면서 시장이 바라는 정책 전환은 큰 자산 폭락 없이는 어려울 전망이며, 과열된 AI·기술 기업의 실적 전망도 하향 조정될 수 있다는 분석이다."
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026122135771",
+   "title": "회사채 이어 CP 금리까지 치솟아",
+   "time": "12/21 17:42",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46813371.1.jpg",
+   "summary": "기업 10곳 중 6곳이 회사채 발행에 어려움을 겪고 있고, 5대 은행 마이너스통장 신규 금리는 올 들어 1%포인트 가까이 뛰어 연 5%대 후반에 들어섰다."
+  },
+  {
+   "id": "b01",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612212996i",
+   "title": "\"오락가락 증시에 테마형 '부담'\"…'지수형+초과수익' ETF 출시 '봇물'",
+   "time": "12/21 15:20",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/99.46539459.1.jpg",
+   "summary": "국내 자산운용사들이 변동성 커진 증시에 대응해 대표 지수에 액티브 전략, 커버드콜, 채권을 결합한 지수 기반 변형 ETF를 잇달아 내놓고 있다."
+  },
+  {
+   "id": "b02",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122135751",
+   "title": "與, 금융사 사외이사 연임 금지도 만지작",
+   "time": "12/21 17:41",
+   "src": "한국경제",
+   "summary": "여당이 금융사 사외이사의 최대 재직기간을 6년에서 3년으로 줄이는 방안을 검토하고 있다는 소식이다."
+  },
+  {
+   "id": "b03",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122135741",
+   "title": "상호금융 구조개편 TF 출범…부실 조합 기준 강화한다",
+   "time": "12/21 17:41",
+   "src": "한국경제"
+  },
+  {
+   "id": "b04",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612212976i",
+   "title": "'대출 옥죄기' 계속…이찬진 금감원장 \"내년에도 가계대출 총량규제 유효\"",
+   "time": "12/21 16:44",
+   "src": "한국경제"
+  },
+  {
+   "id": "c01",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612213118i",
+   "title": "로보틱스·피지컬 AI 기대감 폭발…현대차그룹주·협력사 일제히 '강세'",
+   "time": "12/21 16:19",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "img": "https://img.hankyung.com/photo/202612/01.46788056.1.jpg",
+   "summary": "새해 열리는 CES를 앞두고 현대차그룹의 로보틱스 사업 기대가 커지면서 현대차와 계열사, 협력사 주가가 함께 뛰었다."
+  },
+  {
+   "id": "c02",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122136821",
+   "title": "삼성디스플레이 OLED '퀀텀 크로마' 검증 통과",
+   "time": "12/21 17:58",
+   "src": "한국경제"
+  },
+  {
+   "id": "c03",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122136181",
+   "title": "K배터리株 열풍, 3년만에 악몽으로",
+   "time": "12/21 17:36",
+   "src": "한국경제"
+  },
+  {
+   "id": "d01",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612213072i",
+   "title": "\"두산에너빌리티, 가스·증기터빈 수주 가능성\"...4거래일 연속 상승 마감",
+   "time": "12/21 15:49",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46580324.1.jpg",
+   "summary": "미국 텍사스 쪽 발전 사업이 궤도에 오르면서 가스·증기터빈 공급사인 두산에너빌리티의 수주 기대와 실적 개선 전망이 커지고 있다."
+  },
+  {
+   "id": "d02",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122120596",
+   "title": "현대모비스, 램프사업 분할 강행 소식에 연이틀 '급등'",
+   "time": "12/21 09:31",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46036364.1.jpg",
+   "summary": "램프 사업부 물적분할을 예정대로 추진하기로 한 현대모비스는 주식매수청구액이 1조6000억원에 달했지만 분할을 유지해, 주주 수급 부담이 제한적이라는 평가를 받았다."
+  },
+  {
+   "id": "d03",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122119576",
+   "title": "NH투자증권 AX본부장에 카카오페이증권 출신 이형주",
+   "time": "12/21 09:09",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.45949923.1.jpg"
+  },
+  {
+   "id": "d04",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122123616",
+   "title": "미래에셋운용, 신한은행 퇴직연금 RA 일임서비스 제공",
+   "time": "12/21 10:47",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.38334445.1.jpg"
+  },
+  {
+   "id": "d05",
+   "cat": "기업·IB",
+   "url": "https://thebayareabrief.com/articles/openai-lenders-stricter-terms-chip-backed-financing-20-billion-funding-round-anthropic-ipo-financial-times-dec-2026",
+   "title": "오픈AI, 대출 조건 강화…200억달러 펀딩 라운드 난항",
+   "time": "12/22 01:50",
+   "src": "FT·Bay Area Brief",
+   "img": "https://thebayareabrief.com/assets/og-default.png",
+   "summary": "대출 기관들이 AI 칩을 담보로 한 금융을 포함해 오픈AI에 더 엄격한 조건을 붙이고 있고, 펀딩 라운드는 목표에 못 미치는 상황이다. 경쟁사 앤스로픽은 IPO로 큰 자금을 조달했다.",
+   "title_orig": "OpenAI's lenders are tightening terms as its $20 billion funding round stalls. How the gap with Anthropic is widening"
+  },
+  {
+   "id": "e01",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202612213221i",
+   "title": "스페이스X, 스타십 발사 연기에도 주가 상승…이달 12% 올라",
+   "time": "12/21 15:54",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46811766.1.jpg",
+   "summary": "스타십 시험비행이 미뤄졌어도 스페이스X 주가는 강세를 이어가고 있으며, 평가자들은 폭발적으로 성장한 AI 사업 실적과 로켓 완전 재사용 도전을 기업가치의 핵심 변수로 본다."
+  }
+ ]
+}
