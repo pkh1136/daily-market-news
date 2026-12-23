@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-24",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 24일 목요일, 좋은 아침입니다",
+ "theme": "미중 반도체 갈등 속 희토류 보복설, 코스피는 5200 회복",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612239173i",
+   "title": "물가 상승세 둔화해도 긴축 이어질 전망…월가 'Fed, 1·3월 연속 금리 인상' [Fed워치]",
+   "time": "12/23 22:26",
+   "src": "한국경제",
+   "kw": "Fed 금리",
+   "img": "https://img.hankyung.com/photo/202612/01.46835311.1.jpg",
+   "summary": "미국 11월 PCE 물가 발표를 앞두고 물가 상승세가 둔화해도 Fed의 내년 초 추가 금리 인상 기조는 이어질 것으로 전망됐다. 강달러 흐름도 지속될 것으로 봤다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612238391i",
+   "title": "[마감시황] 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
+   "time": "12/23 15:59",
+   "src": "한국경제",
+   "kw": "코스피 5200",
+   "summary": "미국 증시가 하락했는데도 코스피는 기관의 순매수에 힘입어 반등 마감했다. 중국 희토류 보복 관측으로 관련주가 급등했고 원전·건설·보안 테마도 강세를 보였다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612238113i",
+   "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다",
+   "time": "12/23 17:06",
+   "src": "한국경제",
+   "summary": "미국 반도체 규제 우려가 이미 주가에 반영됐다는 판단 속에 반발 매수가 붙었고, 기관이 1조 원 규모를 순매수하며 코스피가 상승 마감했다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.washingtontimes.com/news/2026/dec/23/wall-street-drifting-last-full-day-trading-week/",
+   "title": "미 증시, 연말 휴장 앞두고 방향 없이 움직여…엔비디아 반등",
+   "time": "12/24 00:44",
+   "src": "AP",
+   "kw": "미국 증시"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/",
+   "title": "유가 하락…트럼프 '이란 추가 공습 계획 없다' 발언에 브렌트 90달러대",
+   "time": "12/23 17:32",
+   "src": "Invezz",
+   "kw": "국제유가",
+   "summary": "트럼프 미국 대통령이 이란에 대한 즉각적인 추가 공습 계획은 없다고 밝히면서 국제유가가 하락했다. 호르무즈 해협 유조선 피격 보도가 이어졌지만 전날 상승분 일부를 되돌렸다.",
+   "title_orig": "Oil price today: Trump"
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612238216i",
+   "title": "대형사 랠리 탄 증권주…중소형주 '낙수효과' 기대",
+   "time": "12/23 15:51",
+   "src": "한국경제",
+   "kw": "증권주",
+   "summary": "대형 증권주가 강세를 보이는 가운데 그 낙수효과로 중소형 증권주도 이익 개선과 주주환원 정책 확대의 수혜를 볼 수 있다는 전망이 나왔다. 최근 한 달 증권지수 상승 흐름도 함께 짚였다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612238436i",
+   "title": "증권사 실적 전망, 20년 중 18년 틀렸다…개미가 믿어야 할 숫자는",
+   "time": "12/23 16:17",
+   "src": "한국경제",
+   "summary": "국내 상장사 실적 전망치의 불확실성이 커진 상황에서 투자 기준을 PER보다 PBR로 바꿔야 한다는 분석이 나왔다. 기업의 순자산이 빠르게 늘고 있다는 점도 근거로 제시됐다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122389376",
+   "title": "신한투자증권, 미래사업지원실 신설…은행과 협업 강화",
+   "time": "12/23 18:07",
+   "src": "한국경제"
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/202612238837i",
+   "title": "자본시장·보안 힘주는 신한금융, KB증권-안랩 등 외부출신 전격 기용",
+   "time": "12/23 18:11",
+   "src": "한국경제"
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122390097",
+   "title": "[속보] 농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+   "time": "12/23 19:01",
+   "src": "한국경제",
+   "kw": "농협금융",
+   "img": "https://img.hankyung.com/photo/202612/02.45052196.1.jpg"
+  },
+  {
+   "id": "a11",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122390927",
+   "title": "[속보] 피치, 한국신용등급 'AA-' 유지",
+   "time": "12/23 20:16",
+   "src": "한국경제",
+   "kw": "신용등급",
+   "img": "https://img.hankyung.com/photo/202612/01.46834507.1.jpg",
+   "summary": "피치가 한국의 신용등급을 기존 수준으로 유지했다. AI 중심 성장과 수출 호조를 긍정적으로 평가했으며 올해와 내년 성장률 전망을 함께 제시했다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612239040i",
+   "title": "美반도체 봉쇄에 中 '희토류 전면 금수 카드'…글로벌 반도체 비상",
+   "time": "12/23 19:43",
+   "src": "한국경제",
+   "kw": "희토류",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46770903.1.jpg",
+   "summary": "중국이 미국의 반도체 장비 수출 통제에 맞서 희토류가 들어간 외국산 반도체 장비까지 규제를 검토하고 있다. 네덜란드와 일본이 강하게 반발하는 가운데 한국 장비업계도 영향권에 들어갈 수 있다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://whtc.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+   "title": "중국, 미 반도체 규제법 맞대응 희토류 수출 전면 금지 검토…로이터 단독",
+   "time": "12/23 17:39",
+   "src": "Reuters",
+   "kw": "중국 희토류",
+   "img": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/23/2026-12-23T083943Z_1_LYNXMPEMBM0KJ_RTROPTP_3_USA-EXPORTS-CHINA-RAREEARTHS.JPG",
+   "summary": "중국이 미국 반도체 장비 규제에 맞서 희토류 수출을 전면 금지하는 방안을 포함해 광범위한 수출 제한을 검토하고 있다고 로이터가 두 명의 소식통을 인용해 보도했다. 외국산 반도체 장비에 중국산 희토류가 들어간 경우까지 통제하는 방안도 거론됐다.",
+   "title_orig": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612237434i",
+   "title": "'양자컴퓨터 당장 위협 안 된다'…앤트로픽 연구에 비트코인 8% 급등",
+   "time": "12/23 16:04",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46831915.1.jpg",
+   "summary": "앤트로픽 연구가 공개되면서 양자컴퓨터가 암호화 기술에 미칠 위협이 당분간 크지 않다는 평가가 나왔다. 비트코인 개발진도 보안 강화에 나섰다고 전해졌다."
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122387346",
+   "title": "베리에이셔널, 서클로부터 3억불 추가 투자 유치",
+   "time": "12/23 17:34",
+   "src": "한국경제",
+   "kw": "투자 유치",
+   "summary": "블록체인 기반 파생상품 거래 업체 베리에이셔널이 스테이블코인 발행사 서클에서 대규모 투자 약정을 받았다. 일부는 지분 투자로, 나머지는 공동 사업에 쓰이며 거래 플랫폼의 기반 체인도 서클의 레이어1로 바뀐다."
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612238924i",
+   "title": "'목표 달성하면 돈방석'…주성엔지니어링 50만주 푼다",
+   "time": "12/23 18:05",
+   "src": "한국경제",
+   "kw": "주성엔지니어링",
+   "summary": "주성엔지니어링이 약 500명을 대상으로 50만 주 규모의 보상안을 내놨다. 5년간 성과에 따라 보상 수준을 달리하는 방식이다."
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122387791",
+   "title": "엔비디아 신용등급 강등…'경영진 감독체계에 결함'",
+   "time": "12/23 17:57",
+   "src": "한국경제",
+   "kw": "엔비디아 강등",
+   "img": "https://img.hankyung.com/photo/202612/AA.46835275.1.jpg",
+   "summary": "S&P가 엔비디아의 신용등급을 내리고 추가 하향 가능성도 열어뒀다. 등급 하락 뒤 회사채 금리가 오르고 중국 수출 위반 조사 등도 부담으로 거론된다."
+  },
+  {
+   "id": "a18",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202612238515i",
+   "title": "로켓 통째로 되찾았는데 스페이스X 주가 덤덤했던 이유는?",
+   "time": "12/23 16:45",
+   "src": "한국경제",
+   "kw": "스페이스X",
+   "img": "https://img.hankyung.com/photo/202612/01.46832600.1.jpg",
+   "summary": "스페이스X가 스타십 우주선과 부스터를 동시에 회수하는 데 처음 성공했지만, 시장은 기업 가치를 AI 부문 실적 중심으로 평가하면서 단기 주가 반응은 제한적이었다."
+  }
+ ]
+}
