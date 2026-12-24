@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-25",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 25일 금요일, 좋은 아침입니다",
+ "theme": "산타랠리 기대 속 미·중 무역휴전 연장, 코스피는 외국인 수급에 흔들",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612251663i",
+   "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
+   "time": "12/25 00:01",
+   "src": "한국경제",
+   "kw": "산타랠리",
+   "img": "https://img.hankyung.com/photo/202612/01.46835169.1.jpg",
+   "summary": "미국 경제 성장세와 미·중 무역휴전 연장 속에 AI 관련주로 저가 매수가 들어오면서 S&P500이 2주 연속 상승 흐름을 잇고 있다는 내용이다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612251685i",
+   "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+   "time": "12/25 03:20",
+   "src": "한국경제",
+   "kw": "반도체",
+   "summary": "미·중 무역휴전 연장 소식에 뉴욕증시는 일제히 올랐지만, 트럼프 대통령이 대중 반도체 수출 규제 법안에 서명할 뜻을 밝히면서 장 후반 반도체주 상승세가 둔화됐다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+   "title": "다우·S&P500 2주 연속 상승…기술주 낙관에 산타랠리 기대",
+   "time": "12/25 05:00",
+   "src": "Yahoo Finance",
+   "img": "https://s.yimg.com/lo/mysterio/api/a73aab5cb1b2ed68b2f4536809c563e4de12ce073059479e174ee5e121f2be24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3ac704f8-bc7d-4c4a-8d10-fd1f78bf6160",
+   "summary": "크리스마스 연휴를 앞둔 미국 증시는 기술주 강세에 힘입어 올랐다. 다우는 0.8% 넘게, S&P500은 0.7%, 나스닥은 0.6% 상승했다. 트럼프 대통령은 대중 칩 수출 규제를 강화하는 법안에 서명할 뜻을 밝혔다.",
+   "title_orig": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
+   "title": "단축 거래일 시작…'산타 랠리' 기간 개막",
+   "time": "12/24 23:15",
+   "src": "24/7 Wall St",
+   "img": "https://247wallst.com/wp-content/uploads/2019/12/imageforentry7-jky.jpg",
+   "summary": "미·중이 무역휴전을 반년 연장하면서 크리스마스 이브 단축 거래일에 선물이 상승 중이다. 다만 산타 랠리가 최근 세 해 연속 실패한 만큼 채권시장 변수가 기술주를 흔들 수 있다는 지적도 나온다.",
+   "title_orig": "Stock Market Today: A Holiday-Shortened Day Starts the 'Santa Claus Rally' Period"
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612241062i",
+   "title": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
+   "time": "12/24 17:00",
+   "src": "한국경제",
+   "kw": "수급",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46843441.1.jpg",
+   "summary": "정부의 미래대응기금이 본격 가동되면서 기관이 반도체와 자동차 대형주를 대거 사들여 코스피를 끌어올렸다. 다만 외국인 수급과의 동조화와 미·중 반도체 규제 같은 대외 변수가 증시 향방을 가를 것으로 보인다."
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612240605i",
+   "title": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께",
+   "time": "12/24 16:33",
+   "src": "한국경제",
+   "kw": "코스피",
+   "summary": "올해 하반기 개인 매수세가 약해지면서 코스피와 외국인 수급의 동조화가 1999년 이후 최고 수준으로 높아졌다. 내년 증시는 외국인 자금 복귀와 주주환원 확대 여부에 달렸다는 전망이다."
+  },
+  {
+   "id": "a07",
+   "cat": "시장",
+   "url": "https://www.khaosodenglish.com/news/international/2026/12/24/oil-prices-fall-as-trump-signals-no-imminent-action-against-iran/",
+   "title": "트럼프 '이란 즉각 행동 없다' 발언에 유가 하락",
+   "time": "12/24 12:39",
+   "src": "Khaosod English",
+   "kw": "국제유가",
+   "summary": "트럼프 대통령이 이란에 대한 즉각적인 추가 조치는 없다고 말하면서 국제유가가 내렸다. 23일 WTI는 배럴당 81.29달러, 브렌트유는 90.65달러로 떨어졌다.",
+   "title_orig": "Oil prices fall as Trump signals no imminent action against Iran"
+  },
+  {
+   "id": "b01",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122416391",
+   "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+   "time": "12/24 22:37",
+   "src": "한국경제",
+   "kw": "국민연금",
+   "img": "https://img.hankyung.com/photo/202612/AA.46845374.1.jpg",
+   "summary": "급등장 때 투자 제한을 풀었던 국민연금이 하락장이 이어지자 국내주식 투자 한도를 낮췄다. 증시 급락 국면에서 추가 매도 가능성은 제한적이라는 내용이다."
+  },
+  {
+   "id": "b02",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122414211",
+   "title": "\"1000만원 갚기도 버거워\"…개인사업자 연체율 '역대 최고'",
+   "time": "12/24 18:01",
+   "src": "한국경제",
+   "kw": "연체율",
+   "img": "https://img.hankyung.com/photo/202612/AA.46845310.1.jpg",
+   "summary": "개인사업자 연체율이 고금리와 내수 부진 속에 처음으로 1%를 넘어 역대 최고를 기록했다. 빚 1000만원을 갚기도 버거운 사업자가 늘고 있다는 내용이다."
+  },
+  {
+   "id": "b03",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122412981",
+   "title": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
+   "time": "12/24 17:30",
+   "src": "한국경제",
+   "kw": "자사주",
+   "summary": "올해 자사주를 사들인 상장사 임원 2000명의 평균 수익률이 마이너스 10%로 집계됐다. 10명 중 7명꼴로 손실을 봤고, 이부진 호텔신라 사장은 94억원의 손실을 기록했다."
+  },
+  {
+   "id": "c01",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122413461",
+   "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
+   "time": "12/24 17:57",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "summary": "내년 1월 라스베이거스 전시회를 앞두고 로봇과 자율주행이 업계의 주요 화두가 됐다. 관련 상장지수펀드와 국내 제조기업의 성장성이 함께 주목받는 분위기다."
+  },
+  {
+   "id": "c02",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122414241",
+   "title": "LIG D&A, 방사청서 총 3200억 계약 수주",
+   "time": "12/24 18:12",
+   "src": "한국경제",
+   "kw": "방산",
+   "summary": "LIG D&A가 방위사업청과 차세대 군용 무전기 후속 양산 계약을 맺었다. 이번 계약 규모는 2524억원이며, 노후된 아날로그 무전기를 바꾸는 사업이다."
+  },
+  {
+   "id": "c03",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122414231",
+   "title": "HD한국조선 \"올해 수주 242억弗…목표 초과 달성\"",
+   "time": "12/24 18:12",
+   "src": "한국경제",
+   "kw": "조선",
+   "summary": "HD한국조선이 올해 수주액 242억달러를 기록하며 목표를 넘어섰다. 연간 수주액은 3년 만에 반등했다."
+  },
+  {
+   "id": "c04",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612241107i",
+   "title": "다임바이오, 릴리와 손잡고 알츠하이머 신약 美 임상 추진",
+   "time": "12/24 16:19",
+   "src": "한국경제",
+   "kw": "바이오",
+   "summary": "다임바이오가 릴리와 손잡고 알츠하이머 신약의 미국 임상을 추진한다는 소식이다. 회사는 차세대 항암제와 퇴행성 뇌질환 치료제 개발에 주력하고 있다."
+  },
+  {
+   "id": "d01",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122414251",
+   "title": "골드만삭스, 티맵모빌리티 인수 본계약 체결",
+   "time": "12/24 18:11",
+   "src": "한국경제",
+   "kw": "M&A",
+   "summary": "골드만삭스가 티맵모빌리티 인수를 위한 본계약을 체결했다는 소식이다. 골드만삭스는 한국 기업에 투자해 성장시킨 뒤 매각하는 전략을 쓰는 것으로 알려져 있다."
+  },
+  {
+   "id": "d02",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122414261",
+   "title": "사조, '참치캔 맞수' 동원에 M&A 성적 참패",
+   "time": "12/24 18:13",
+   "src": "한국경제",
+   "kw": "M&A",
+   "img": "https://img.hankyung.com/photo/202612/AA.46845324.1.jpg",
+   "summary": "사조가 1조원에 인수한 식자재 유통업체의 영업이익이 2년 동안 26% 줄었다. 같은 참치캔 업계의 동원이 식당·급식 납품을 새 수익원으로 키우는 것과 대비된다."
+  },
+  {
+   "id": "d03",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122414291",
+   "title": "SK하이닉스, 강남 신사옥 부지 샀다",
+   "time": "12/24 18:13",
+   "src": "한국경제",
+   "kw": "SK하이닉스",
+   "summary": "SK하이닉스가 강남 역삼동의 옛 르메르디앙호텔 부지를 사들여 신사옥 부지를 확보했다."
+  }
+ ]
+}
