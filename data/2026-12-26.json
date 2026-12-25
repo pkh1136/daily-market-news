@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-26",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "12월 26일 토요일, 주말에 읽어볼 만한 이슈",
+ "theme": "쿠바 군사 행동 검토와 대중 칩 규제, 엇갈린 연말 휴전",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-decision-cuba-within-weeks-221744005.html",
+   "title": "트럼프 “쿠바 군사행동, 몇 주 안에 결정”…루비오 국무, 쿠바와 대화 중",
+   "time": "12/24",
+   "src": "Reuters·Yahoo",
+   "kw": "쿠바",
+   "summary": "트럼프 대통령은 쿠바에 대한 군사행동이 필요한지를 몇 주 안에 결정하겠다고 밝혔다. 쿠바는 정전과 물자 부족 속에서 미국의 제재 압박을 받고 있다.",
+   "title_orig": "Trump: Decision on Cuba Within Weeks"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://mymotherlode.com/news/east-europe/11414741/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations.html",
+   "title": "러·우크라 크리스마스 휴전 위반 공방…전선 공격에 민간인 사상",
+   "time": "12/25",
+   "src": "AP",
+   "kw": "우크라이나",
+   "img": "https://mymotherlode.com/wp-content/uploads/2026/12/AP_c3a639e1aa144d778d9ed7a85fdb2499_de9ecfbb4d.jpg",
+   "summary": "러시아와 우크라이나는 크리스마스 휴전 기간 중 서로 상대가 휴전을 어겼다고 주장했다. 전선 지역 공격으로 도네츠크에서는 두 명이 숨지고 여섯 명이 다쳤다.",
+   "title_orig": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - myMotherLode.com"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026122520577",
+   "title": "트럼프 '방위비 청구서' 절반 깎았다…日 주둔비 13조 합의",
+   "time": "12/25 12:42",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZK.46847784.1.jpg",
+   "summary": "미국과 일본은 주일미군 분담금을 5년간 13조6000억원으로 합의했다. 기존보다 57% 늘어난 액수이며, 미국이 당초 요구했던 24조원 넘는 금액보다는 낮다."
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026122524211",
+   "title": "美의회 '대만 지위' NATO급 격상",
+   "time": "12/25 18:08",
+   "src": "한국경제",
+   "summary": "미국 의회에서 대만의 지위를 NATO급으로 격상하는 움직임이 나왔다는 보도다. 기사는 이를 중국을 우선하는 트럼프 대통령의 압박과 함께 다룬다."
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/202612251864i",
+   "title": "트럼프 \"수출통제 현대화법 서명하겠다...거부권 행사 안해\"[워싱턴나우+]",
+   "time": "12/25 09:09",
+   "src": "한국경제",
+   "summary": "트럼프 대통령은 무역 갈등과 농가 피해 우려 속에서도 수출통제 현대화법에 서명하겠다는 입장을 밝혔다. 이에 중국 정부는 강력히 반발하며 단호한 조치를 예고했다."
+  },
+  {
+   "id": "b06",
+   "cat": "글로벌경제",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+   "title": "중국 “미국, 무역·기술 무기화 멈춰라”…트럼프, AI칩 수출 규제법 서명 예고",
+   "time": "12/25",
+   "src": "Al Jazeera",
+   "kw": "AI칩",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2de4ba4d57-1798169786.jpg?resize=1920%2C1440",
+   "summary": "중국 주미 대사관은 미국이 법안을 밀어붙이면 단호한 대응에 나서겠다고 경고했다. 트럼프 대통령은 이 법안에 서명하겠다고 밝혔고, 중국과의 관계가 좋다고 말했다.",
+   "title_orig": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill"
+  },
+  {
+   "id": "b07",
+   "cat": "글로벌경제",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "title": "이란, 호르무즈 선박 공격 확대에도 국제유가 주간 보합…트럼프 “즉각 군사행동 없다”",
+   "time": "12/25",
+   "src": "The National",
+   "kw": "유가",
+   "img": "https://www.thenationalnews.com/resizer/v2/EDESOX7PNH7JASNIR3LJ62LW2M.jpg?auth=1a263c0372c55513fa366076017946b8c9c396f6ba0c2f3dc7469c2c47df2e09&smart=true&width=1200&height=630",
+   "summary": "이란의 선박 공격이 이어졌지만 국제유가는 이번 주 사실상 보합으로 마감했다. 트럼프 대통령이 이란에 대한 즉각적인 군사행동을 배제하면서 공급 우려가 누그러진 영향이다.",
+   "title_orig": "Oil settles flat for the week even as Iran escalates ship attacks"
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026122524381",
+   "title": "中, 기업 해외 송금 빗장 푼다…月 20만달러까지 허용",
+   "time": "12/25 18:06",
+   "src": "한국경제",
+   "summary": "중국이 내달부터 기업의 해외 송금 규제를 완화해 먼저 송금하고 나중에 서류를 내는 방식도 허용한다. 글로벌 기업의 중국 법인도 간편하게 거래할 수 있게 된다."
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202612251917i",
+   "title": "유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저",
+   "time": "12/25 09:54",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46847415.1.png",
+   "summary": "유럽 천연가스 가격은 이달 25% 떨어져 4개월 만에 최저 수준이다. 온화한 날씨로 난방 수요가 줄고 미국산 LNG 공급이 늘어난 영향이지만, 가스 재고가 부족한 점은 여전한 불안 요인이다."
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026122524221",
+   "title": "日, 반도체에 39조엔 투자…키옥시아·라피더스 밀어준다",
+   "time": "12/25 18:08",
+   "src": "한국경제",
+   "summary": "일본 정부가 반도체 산업에 39조엔을 5년간 투입하는 방안을 추진한다. 메모리와 파운드리 육성이 목표이며, 키옥시아와 라피더스를 지원하고 일본은행의 ETF 매각 차익도 재원으로 쓴다."
+  },
+  {
+   "id": "b11",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026122413521",
+   "title": "美·中 무역휴전 6개월 연장",
+   "time": "12/24 17:50",
+   "src": "한국경제",
+   "summary": "미국과 중국이 무역휴전을 6개월 연장하기로 했지만, 반도체와 희토류 통제를 두고는 여전히 갈등하고 있다. 휴전은 내년 7월 10일까지 이어진다."
+  },
+  {
+   "id": "b12",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026122524341",
+   "title": "[토요칼럼] 반도체 호황이 남겨야 할 것",
+   "time": "12/25 17:39",
+   "src": "한국경제",
+   "summary": "반도체 호황으로 국가 소득은 크게 늘었지만 가계가 쓸 수 있는 돈은 크게 늘지 않았다는 진단이다. 칼럼은 현금 배분보다 일자리를 늘리는 구조개혁이 시급하다고 주장한다."
+  },
+  {
+   "id": "b13",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026122524471",
+   "title": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야",
+   "time": "12/25 17:42",
+   "src": "한국경제"
+  },
+  {
+   "id": "b14",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026122387921",
+   "title": "[현승윤 칼럼] 점점 더 위험해지는 세계",
+   "time": "12/23 17:39",
+   "src": "한국경제",
+   "summary": "AI로 인한 위험이 커지는데 한국의 대응은 사후 처벌 위주에 머물러 있다는 진단이다. 칼럼은 사이버보안 총괄 직책 구성이 늦어지고 있다고 지적하며 국가안보 차원의 적극적 대응을 주문한다."
+  },
+  {
+   "id": "b15",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/2026122387971",
+   "title": "[특파원 칼럼] 숙련공 머릿속을 훔치는 중국",
+   "time": "12/23 17:38",
+   "src": "한국경제"
+  },
+  {
+   "id": "b16",
+   "cat": "전망",
+   "url": "https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739",
+   "title": "미 증시, 연준 의사록 주목…내년 금리 인상 두 차례 전망 속 연말 관망",
+   "time": "12/24",
+   "src": "Reuters·Investing.com",
+   "kw": "연준"
+  },
+  {
+   "id": "b17",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612252228i",
+   "title": "2027년, 이렇게 투자하면 실패한다…월가의 경고 [빈난새의 빈틈없이 마켓]",
+   "time": "12/25 16:22",
+   "src": "한국경제",
+   "summary": "UBS 보고서를 바탕으로 2027년 투자자가 조심해야 할 역설을 짚었다. 기술과 도입, 수익화 속도가 엇갈리며 투자 공식이 바뀌고 있고, 인프라와 보안 등 희소한 병목에 주목하라고 전했다."
+  },
+  {
+   "id": "b18",
+   "cat": "전망",
+   "url": "https://www.hankyung.com/article/202612251691i",
+   "title": "산타랠리 기대감 지속…상승세 뒤 숨은 변수는 [월가 백브리핑]",
+   "time": "12/25 05:41",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46846108.1.jpg",
+   "summary": "미중 무역휴전 연장 소식에 투자심리가 나아진 가운데, AI 반도체의 대중 수출을 규제하는 법안이 어떻게 처리될지와 미 연준의 금리 경로에 시장이 주목하고 있다."
+  }
+ ]
+}
