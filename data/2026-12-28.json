@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-28",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 28일 월요일, 좋은 아침입니다",
+ "theme": "AI 랠리 둔화 속 가치주 강세, 외국인은 반도체 순매도",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612284433i",
+   "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차",
+   "time": "12/28 00:40",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46835169.1.jpg",
+   "summary": "고금리 장기화와 AI 기술주 조정으로 미국 증시에서 가치주가 성장주를 크게 앞질렀다. 밸류에이션 격차가 금융위기 이후 처음으로 좁혀져 선별 투자가 필요하다는 분석이 나온다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026122741301",
+   "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+   "time": "12/27 17:21",
+   "src": "한국경제",
+   "summary": "이번 주 글로벌 증시는 미국 연준(Fed)의 12월 FOMC 의사록 공개, 대중 반도체 수출통제 서명 여부, 중국의 12월 제조업 PMI 발표 등 변수에 영향을 받을 전망이다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://ouinex.com/en/blog/forex-finance-news/markets-week-in-review-27-december-2026",
+   "title": "지난주 미국 S&P500 1.8% 상승…주요 통화는 큰 변동 없어",
+   "time": "12/27 09:00",
+   "src": "Ouinex(Reuters 인용)",
+   "img": "https://website-cms.ouinex.com/api/media/file/2026-12-27-forex-finance-news-markets-week-in-review-27-december.webp",
+   "summary": "지난주 S&P 500은 1.8% 올라 두 주 연속 상승했다. 유로·파운드·엔 등 주요 통화는 거의 움직이지 않았고, 유가는 보합으로 마감했다. 미국과 중국의 무역 휴전 연장도 배경으로 꼽혔다.",
+   "title_orig": "Markets Week in Review: 27 December 2026"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://en.sedaily.com/economy/2026/12/26/foreign-investors-dump-11-trillion-won-in-kospi-shares-this",
+   "title": "외국인, 이달 코스피서 11조원 넘게 순매도…삼성전자 외국인 지분 17년 만에 최저",
+   "time": "12/26 16:32",
+   "src": "서울경제(영문판)",
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/26/rcv.YNA.20261224.PYH2026122413490001300_P1.jpg",
+   "summary": "이달 외국인은 코스피에서 11조원 넘게 순매도했고, 시가총액 기준 외국인 보유 비중은 여덟 달 만의 최저로 내려갔다. 매도는 반도체 등 전기·전자 업종에 집중됐다."
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026122741311",
+   "title": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+   "time": "12/27 17:22",
+   "src": "한국경제",
+   "summary": "환율은 안정 흐름을 유지하고 있다. SK하이닉스가 이번 주 큰 규모로 분기 배당을 지급하는 점이 환율 부담 요인이지만, 외국인 재투자 수요와 반도체 수출 호조가 이를 상쇄해 영향은 크지 않을 것으로 본다."
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122741141",
+   "title": "의원들 \"신탁이 뭐죠?\"…'혁신 입법' 10년째 표류",
+   "time": "12/27 17:40",
+   "src": "한국경제",
+   "summary": "'사업범위 확대' 등을 담은 신탁 관련 법안은 핵심 혁신 입법으로 꼽히지만, 의원들의 이해 부족과 정쟁 속에 심의가 10년째 미뤄지고 있다. 올해도 처리가 무산됐다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122736816",
+   "title": "\"1000만원 벌고 세금 165만원인데…\" 서학개미 '절세 꿀팁'",
+   "time": "12/27 14:00",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/99.37992345.1.jpg",
+   "summary": "해외주식 양도차익에 붙는 세금을 줄이는 방법을 다룬다. 연간 기본공제 한도와 매도 후 재매수 시점의 환율 변수를 함께 따져야 한다고 짚고, 연말까지 한시 시행되는 제도 활용법도 소개한다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122741021",
+   "title": "현대차그룹ETF 뜀박질…아틀라스 호재 올라탔다",
+   "time": "12/27 17:21",
+   "src": "한국경제",
+   "summary": "현대차그룹 관련 ETF가 주간 수익률 상위권을 대부분 차지했다. 휴머노이드 로봇 사업과 피지컬 AI 기업으로의 전환 기대가 커진 것이 배경으로 꼽힌다."
+  },
+  {
+   "id": "a09",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122741891",
+   "title": "SK하이닉스, HBM4E 8단 조기 양산",
+   "time": "12/27 17:01",
+   "src": "한국경제",
+   "kw": "HBM4E",
+   "summary": "회사는 7세대 고대역폭 메모리 제품을 양산 단계에 올렸다고 밝혔다. 개발 시점을 당초 계획보다 앞당겼고, 전 세대 대비 전력 효율은 20% 이상 높였다고 설명했다. 내년 주력 제품으로 엔비디아의 차세대 제품에 탑재될 예정이다."
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122740871",
+   "title": "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
+   "time": "12/27 17:31",
+   "src": "한국경제",
+   "kw": "피지컬AI",
+   "summary": "CES 2027에서는 삼성과 LG가 가전을 넘어 로봇 분야에서 맞붙는 것이 관전 포인트로 꼽힌다. 독일 보쉬는 AI 차량 비서를 선보였다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122740971",
+   "title": "4주에 한 번 맞는 치매약 '키썬라' 국내 허가",
+   "time": "12/27 17:18",
+   "src": "한국경제",
+   "kw": "치매약",
+   "img": "https://img.hankyung.com/photo/202612/AA.46858057.1.jpg",
+   "summary": "식약처가 4주에 한 번 맞는 두 번째 치매 치료제를 허가했다. 한국릴리가 내년 1분기 출시를 준비하며 기존 치료제 레켐비와 경쟁하게 된다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
+   "title": "2026년 엔비디아 돌아보기: AI 칩 성과와 커지는 경쟁",
+   "time": "12/27 16:00",
+   "src": "Euronews",
+   "kw": "엔비디아",
+   "summary": "엔비디아는 사상 최대 수준의 분기 매출을 기록했지만 규제 당국의 감시가 강화되고 있다. 차세대 AI 칩 루빈을 공개했고, 로봇과 자율주행으로 사업을 넓히고 있다. 고객사들의 자체 칩 개발로 경쟁도 커지는 중이다.",
+   "title_orig": "Nvidia in 2026: A year in review and what lies ahead"
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.koreatimes.co.kr/economy/20261227/s-korea-reaps-benefits-of-ai-boom-in-2026-but-worries-grow-over-what-comes-next",
+   "title": "한국, AI 호황으로 2026년 반도체 수혜…다음 국면 우려도",
+   "time": "12/27 07:23",
+   "src": "Korea Times",
+   "kw": "AI 호황",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/27/f57b28a6-457d-4e22-920f-c05ef1d0d309.jpg",
+   "summary": "올해 한국의 수출이 1조 달러를 넘어 세계 네 번째 달성국이 됐다. 반도체가 수출의 절반 이상을 차지했다. 다만 반도체 수출이 둔화하면 성장에 부담이 될 수 있다는 우려도 나온다.",
+   "title_orig": "[YEARENDER]Korea reaps benefits of AI boom in 2026 but worries grow over what comes next"
+  },
+  {
+   "id": "a14",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122740981",
+   "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전",
+   "time": "12/27 17:17",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46858058.1.jpg",
+   "summary": "'농슬라'로 불리는 대동의 M&A에 인도 타페와 미국 사모펀드가 참여했다. 회생 절차 속에서 인수를 신속히 추진하고 있으며, 세계 3위 타페의 인수가 유력하다는 평가다."
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612274412g",
+   "title": "MBK, 2년 전 890억 받았는데…골프존 매각 앞두고 또 중간배당",
+   "time": "12/27 22:55",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46858749.1.jpg",
+   "summary": "사모펀드 MBK가 골프장 운용사 골프존카운티의 매각을 추진하며 2대 주주 골프존홀딩스와 맞서고 있다. 기업공개가 무산된 뒤 투자금 회수를 두고 공방이 이어지는 상황이다."
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612274217i",
+   "title": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
+   "time": "12/27 17:53",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46857690.1.jpg",
+   "summary": "LG의 4분기 영업이익 전망치가 계열사 실적 회복 기대로 크게 올랐다. 상표권과 배당 수익도 늘 것으로 보이지만, 지분법 손익을 두고 증권사별 추정치는 크게 엇갈린다."
+  },
+  {
+   "id": "a17",
+   "cat": "우주항공",
+   "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26902",
+   "title": "스페이스X 팰컨 9, 스타링크 위성 27기 12월 26일 발사 예정",
+   "time": "12/27 08:58",
+   "src": "디지털포커스",
+   "kw": "스타링크",
+   "img": "https://cdn.digitalfocus.news/news/photo/202612/26902_29485_5244.jpg",
+   "summary": "스타링크 위성 27기를 실은 팰컨 9 발사가 연휴 동안 여러 차례 미뤄졌다. 바다 날씨, 발사 구역 내 항공기, 관제 중단이 원인으로 꼽힌다. 위성은 발사 후 한 시간 남짓 지나 분리될 예정이다."
+  }
+ ]
+}
