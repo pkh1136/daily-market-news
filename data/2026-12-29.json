@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-29",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 29일 화요일, 좋은 아침입니다",
+ "theme": "쿠바 공습 여파에 코스피 하락, 연말 증시는 FOMC 의사록 주목",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612297029i",
+   "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
+   "time": "12/29 00:30",
+   "src": "한국경제"
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612286349i",
+   "title": "트럼프, 또 너냐…2% 넘게 하락한 코스피, 더 두려운 내일",
+   "time": "12/28 17:13",
+   "src": "한국경제",
+   "summary": "반도체 수출을 옥죄는 미국 법안의 발효가 가까워지며, 반도체 대형주 중심으로 투자심리가 얼어붙어 코스피가 2%대 떨어졌다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612274405i",
+   "title": "[마감시황] 전운 감도는 미중...코스피, 5100선 턱걸이 마감",
+   "time": "12/28 15:52",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46865719.1.jpg",
+   "summary": "미국의 대중 반도체 수출 통제가 현실화하고 개인 매도세까지 겹치며 코스피는 2%대 급락했지만, 코스닥은 희토류·바이오·로봇 테마 강세에 소폭 올랐다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026122860626",
+   "title": "美 반도체 규제 강화 우려에 코스피 2%↓…삼전닉스 동반 하락",
+   "time": "12/28 15:54",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZN.46865655.1.jpg",
+   "summary": "미국의 반도체 대중 수출 규제 강화 우려에 코스피가 107.34포인트(2.05%) 내린 5139.09로 마감했다. 개인이 2조1693억원어치를 팔았고 외국인과 기관은 순매수했다."
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612286013i",
+   "title": "코스피 '1월 효과' 통할까…외국인 복귀 3대 조건은 'SOX·환율·VKOSPI'",
+   "time": "12/28 16:26",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46865782.1.jpg",
+   "summary": "1월 효과 기대에도 추세적 상승을 이어가려면 반도체지수 회복과 강달러 완화 등 외국인 복귀 조건이 먼저 갖춰져야 한다는 분석이다."
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://www.nst.com.my/business/corporate/2026/12/1607929/oil-futures-stabilise-after-spike-us-strike-cuba",
+   "title": "미 쿠바 공습에 유가 일시 급등…곧 제자리, 중동 협상 변수 주시",
+   "time": "12/28 07:39",
+   "src": "Reuters·NST",
+   "img": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/2C3B4F636124F253699EA7817B72E8B1_data_0.jpg",
+   "summary": "미국의 쿠바 공습 직후 유가가 잠시 뛰었다가 안정됐다. 미국과 이란의 외교적 돌파구 가능성과 중동 석유 시설에 대한 잇단 공격이 함께 유가 변수로 주목받고 있다."
+  },
+  {
+   "id": "a07",
+   "cat": "시장",
+   "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696",
+   "title": "미국 증시, 쿠바 공습 여파에 하락…빅테크·반도체 약세",
+   "time": "12/28 12:13",
+   "src": "AP·ABC News",
+   "img": "https://i.abcnewsfe.com/a/d7272210-16c5-4056-9c91-955b3f289c1d/wirestory_a810c9f2147ee8a8e9b1cfc45771f3fe_16x9.jpg?w=1600",
+   "summary": "쿠바 공습 소식 속 미국 증시는 오후 거래에서 약세를 보였다. S&P 500은 0.4% 내렸고 나스닥은 0.8% 밀렸으며, 반도체주와 크루즈·항공주가 특히 부진했다.",
+   "title_orig": "US stocks fall following US strikes on Cuba, pullback in big tech stocks"
+  },
+  {
+   "id": "a08",
+   "cat": "시장",
+   "url": "https://www.investing.com/analysis/wall-street-week-ahead-santa-hands-the-reins-back-to-the-fed-200694299",
+   "title": "연말 마지막 주 미국 증시, 12월 FOMC 의사록에 쏠린 눈",
+   "time": "12/28 02:37",
+   "src": "Investing.com"
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122865091",
+   "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
+   "time": "12/28 18:03",
+   "src": "한국경제"
+  },
+  {
+   "id": "a10",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122865021",
+   "title": "보험사들 쌓아둔 '39조' 풀린다는데…파격 전망에 '들썩'",
+   "time": "12/28 17:55",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46867473.1.jpg",
+   "summary": "보험환급금준비금 제도가 정상화되면서 6년간 약 39조원이 풀려 배당 확대 기대가 커졌다. 금융위는 내년 수수료분급제를 도입하고 과도한 사업비 지출 통제를 강화하기로 했다."
+  },
+  {
+   "id": "a11",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122854866",
+   "title": "금감원 수석부원장에 안창국 전 금융위 상임위원…자본시장 부원장 서재완 임명",
+   "time": "12/28 12:24",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AD.46585838.1.jpg",
+   "summary": "안창국 전 금융위 상임위원이 금감원 수석부원장에 임명됐고, 서재완 부원장보는 자본시장 부원장으로 임명됐다. 금감원 노조는 안 수석부원장 임명에 반대하는 성명을 냈다."
+  },
+  {
+   "id": "a12",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026122861576",
+   "title": "'ETF 아버지' 배재규, 한투운용 대표 5연임 내정",
+   "time": "12/28 16:17",
+   "src": "한국경제"
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/",
+   "title": "엔비디아, 올해 24% 하락…매출은 두 배 가까이 늘었는데",
+   "time": "12/28",
+   "src": "24/7 Wall St",
+   "kw": "엔비디아",
+   "img": "https://247wallst.com/wp-content/uploads/2022/10/imageForEntry1-pEE.jpg",
+   "summary": "엔비디아는 올해 주가가 23.65% 떨어졌지만 분기 매출은 103.21% 늘었다. 젠슨 황 CEO의 사임, 신용등급 하향, 수출 규제 조사가 주가를 눌렀다.",
+   "title_orig": "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612286987i",
+   "title": "트럼프도 반대한 '中반도체봉쇄법'1월 성립…삼성·SK에도 불똥",
+   "time": "12/28 22:56",
+   "src": "한국경제",
+   "kw": "반도체 규제",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46770903.1.jpg",
+   "summary": "미국의 대중 반도체 수출통제법이 발효 수순을 밟는 가운데 중국이 희토류 수출 제한으로 맞대응할 움직임을 보여 공급망 불확실성이 커졌다. 중국 내 생산 비중이 큰 삼성·SK도 영향권에 들 수 있다는 우려가 나온다."
+  },
+  {
+   "id": "a15",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122868641",
+   "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
+   "time": "12/28 20:04",
+   "src": "한국경제",
+   "summary": "SK하이닉스가 전력 소모를 줄이고 속도를 높인 3D 적층 D램 시장에 뛰어들었다. 삼성전자와 마이크론에 이어 진출을 선언한 셈이다."
+  },
+  {
+   "id": "a16",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026122867681",
+   "title": "현대로템, 해병대에도 K-2 전차 공급",
+   "time": "12/28 18:22",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46867392.1.jpg",
+   "summary": "현대로템이 방위사업청과 3700억원 규모의 계약을 맺고 해병대에도 K-2 전차를 공급하게 됐다."
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122865101",
+   "title": "[단독] 재매각 추진하는 11번가…SK플래닛에 간편결제 넘긴다",
+   "time": "12/28 18:06",
+   "src": "한국경제",
+   "summary": "11번가가 재매각을 위해 간편결제 '11페이'를 SK플래닛에 넘기고, 내년 3월까지 분리 작업을 마친 뒤 오픈마켓만 남기는 방향이다. 새 인수자를 찾는 중이다."
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122868491",
+   "title": "최윤범, 고려아연 이사회 과반 지켜",
+   "time": "12/28 19:33",
+   "src": "한국경제",
+   "summary": "최윤범 측이 고려아연 이사회 과반을 지켰다. 영풍·MBK가 낸 가처분 신청이 기각되면서 이사회 구도가 유지됐다."
+  },
+  {
+   "id": "a19",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026122865011",
+   "title": "농협경제지주, 내년에 하나로유통 흡수합병",
+   "time": "12/28 17:53",
+   "src": "한국경제"
+  },
+  {
+   "id": "a20",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612286089i",
+   "title": "[단독] 신동국 회장, 한미약품 주식으로 2000억 EB 발행 추진",
+   "time": "12/28 15:38",
+   "src": "한국경제",
+   "summary": "신동국 회장이 내년 3월 만기 주식담보대출 상환 자금을 마련하려고 한미약품 지분을 담보로 2000억원 규모의 사모 교환사채 발행을 추진한다. 발행 주체는 개인 회사 한양S&C다."
+  }
+ ]
+}
