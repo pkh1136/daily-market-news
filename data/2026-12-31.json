@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-31",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "12월 31일 목요일, 좋은 아침입니다",
+ "theme": "2026년 마지막 거래일, 반도체 약세 속 2차전지만 강세",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612301405i",
+   "title": "[장마감 시황] 올해 20% 오른 코스피…종가는 5177.80",
+   "time": "12/30 16:10",
+   "src": "한국경제",
+   "kw": "코스피",
+   "img": "https://img.hankyung.com/photo/202612/ZN.46885492.1.jpg",
+   "summary": "폐장일인 30일 코스피는 반도체 대형주 약세에 밀려 하락 마감했다. 반면 코스닥은 이차전지주 강세에 힘입어 올랐다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026123020486",
+   "title": "구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위",
+   "time": "12/30 18:21",
+   "src": "한국경제",
+   "kw": "코스피 연간",
+   "summary": "한국거래소의 2026년 증권시장 결산에 따르면 외국인은 대규모 순매도를 기록했고, 코스닥 지수는 작년 말보다 낮아졌다."
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612300799i",
+   "title": "9천피에 취했던 2026년, 5177으로 폐장…함께 쓰는 반성문",
+   "time": "12/30 16:39",
+   "src": "한국경제",
+   "kw": "2026 폐장",
+   "summary": "2026년 마지막 거래일 코스피는 대형주 약세로 떨어졌고, 코스닥은 2차전지 강세 속에 크게 올랐다."
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.local10.com/business/2026/12/30/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/",
+   "title": "미국 증시 3거래일 연속 하락…2026년 마지막 거래일 앞두고 손실",
+   "time": "12/31 02:22",
+   "src": "AP",
+   "kw": "뉴욕증시",
+   "summary": "미국 증시는 30일(현지시간) 사흘 연속 하락했다. 2026년 마지막 거래일을 앞두고 손실이 이어졌다는 내용이다.",
+   "title_orig": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026"
+  },
+  {
+   "id": "a05",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026123020516",
+   "title": "거래 뜸한 11종목, 내년 30분 단위 단일가매매",
+   "time": "12/30 18:22",
+   "src": "한국경제",
+   "kw": "단일가매매",
+   "img": "https://img.hankyung.com/photo/202612/01.45916443.1.jpg",
+   "summary": "거래가 뜸한 종목 11곳은 내년부터 30분 단위 단일가매매를 적용받는다는 내용이다."
+  },
+  {
+   "id": "a06",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026123020496",
+   "title": "ETF 순자산 413조원…하루 거래대금은 코스피의 72%",
+   "time": "12/30 18:22",
+   "src": "한국경제",
+   "kw": "ETF",
+   "img": "https://img.hankyung.com/photo/202612/99.42063693.1.jpg",
+   "summary": "증시 조정이 길어지자 투자자들이 파킹형 상품으로 뭉칫돈을 옮기고 있다는 분석이다. ETF 순자산은 413조원에 이른다."
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026123018681",
+   "title": "수익률·보수 한눈에…'모두의펀드' 1월 1일 출시",
+   "time": "12/30 17:35",
+   "src": "한국경제",
+   "kw": "펀드",
+   "summary": "한국펀드평가가 내년 1월 1일 무료 펀드 정보 서비스 '모두의펀드'를 내놓는다. 공모펀드와 상장 ETF의 수익률과 보수를 최대 3개까지 한 화면에서 비교할 수 있다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026123009866",
+   "title": "한국투자증권, 대면 업무 12종 MTS로 전환",
+   "time": "12/30 13:26",
+   "src": "한국경제",
+   "kw": "MTS",
+   "img": "https://img.hankyung.com/photo/202612/01.46885196.1.png",
+   "summary": "한국투자증권이 대면으로 처리하던 업무 12종을 모바일 트레이딩 시스템(MTS)에서도 처리할 수 있도록 바꾼다."
+  },
+  {
+   "id": "a09",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026123018631",
+   "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
+   "time": "12/30 17:39",
+   "src": "한국경제",
+   "kw": "반도체",
+   "img": "https://img.hankyung.com/photo/202612/AA.46888427.1.jpg",
+   "summary": "폐장일 삼전닉스의 시가총액이 53조원 증발했고 2028년 실적 전망치도 낮아졌다. D램 현물가격이 두 달 새 20% 내렸다는 점이 언급됐고, 업황 둔화 우려가 과도하다는 반론도 나온다."
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026123018691",
+   "title": "양자컴주 상승 동력, 이젠 기대 아닌 '매출'",
+   "time": "12/30 17:38",
+   "src": "한국경제",
+   "kw": "양자컴퓨팅",
+   "summary": "양자컴퓨팅 관련주의 상승 동력이 막연한 기대에서 실제 매출로 옮겨가고 있다는 진단이 나왔다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612301165i",
+   "title": "의료 AI 종목들 '불기둥'…뷰노, 건보 정식 등재 기대에 상한가",
+   "time": "12/30 15:07",
+   "src": "한국경제",
+   "kw": "의료AI",
+   "img": "https://img.hankyung.com/photo/202612/01.46886274.1.jpg",
+   "summary": "건강보험 정식 등재에 대한 기대와 해외 시장 진출 소식이 겹치면서 국내 의료 AI 관련 종목들이 크게 올랐다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612300695i",
+   "title": "'배터리 공룡' 中에 제동 걸리자…K배터리株 일제히 반등",
+   "time": "12/30 11:37",
+   "src": "한국경제",
+   "kw": "2차전지",
+   "img": "https://img.hankyung.com/photo/202612/01.46884449.1.jpg",
+   "summary": "중국이 배터리 생산능력을 조절하고 수출 부가가치세 환급을 폐지하면서 국내 2차전지 기업들의 수혜 기대가 커졌다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026123097936",
+   "title": "휴머노이드 양산 원년 온다…로봇 ETF 현대차·LG전자가 대세",
+   "time": "12/30",
+   "src": "한국경제",
+   "kw": "휴머노이드",
+   "img": "https://img.hankyung.com/photo/202612/01.46881772.1.jpg",
+   "summary": "내년 휴머노이드 양산을 앞두고 로봇 ETF에서 현대차와 LG전자가 대세라는 분석이 나왔다."
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64516709/micron-stock-slips-for-8th-straight-day-whats-going-on",
+   "title": "마이크론 8거래일 연속 하락…미 반도체 수출통제법 발효 앞두고",
+   "time": "12/31 04:45",
+   "src": "Benzinga",
+   "kw": "마이크론"
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612301342i",
+   "title": "증권사 각자대표 전성시대…DB증권, 창립 후 첫 투톱 체제로",
+   "time": "12/30 15:32",
+   "src": "한국경제",
+   "kw": "DB증권",
+   "img": "https://img.hankyung.com/photo/202612/01.45884817.1.jpg",
+   "summary": "DB증권이 최종천 전 운용 CFO를 WM·지원 총괄 대표로 신규 선임해 창립 이후 처음으로 각자대표 체제를 꾸렸다."
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026123018136",
+   "title": "'요즈마 투자' 알파타우, 이스라엘서 '알파다트' 췌장암 치료용 판매 허가",
+   "time": "12/30 17:24",
+   "src": "한국경제",
+   "kw": "알파타우",
+   "img": "https://img.hankyung.com/photo/202612/01.46887794.1.png",
+   "summary": "요즈마 투자 기업 알파타우의 '알파다트'가 이스라엘에서 췌장암 치료용 판매 허가를 받았다는 소식이다."
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026123006626",
+   "title": "패밀리팜 인수한 바이오포트, 내년 매출 50억 추가될 것-유안타",
+   "time": "12/30 11:01",
+   "src": "한국경제",
+   "kw": "M&A",
+   "img": "https://img.hankyung.com/photo/202612/01.46884036.1.jpg",
+   "summary": "유안타증권은 패밀리팜을 인수한 바이오포트의 내년 매출이 50억원 추가될 것으로 내다봤다."
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/",
+   "title": "짐 크레이머 “엔비디아·마이크론 팔라”…실적 추정치 하향 우려",
+   "time": "12/30",
+   "src": "24/7 Wall St",
+   "kw": "엔비디아",
+   "summary": "짐 크레이머는 엔비디아와 마이크론이 실적 추정치를 달성하지 못할 것이라며 매도를 주장했다. 이후 엔비디아 주가는 올랐다는 내용이다.",
+   "title_orig": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%"
+  },
+  {
+   "id": "a19",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202612299009i",
+   "title": "한화에어로, 독자 발사체에 페리지 메탄엔진 탑재…2029년 우주수송 목표",
+   "time": "12/29 16:59",
+   "src": "한국경제",
+   "kw": "우주발사체",
+   "summary": "독자 발사체 HLV 상단에 페리지에어로스페이스의 메탄엔진이 탑재되며, 양사가 관련 양해각서를 맺었다. 개발을 2028년까지 마친 뒤 2029년을 목표로 글로벌 우주수송 서비스에 나선다는 계획이다."
+  }
+ ]
+}
