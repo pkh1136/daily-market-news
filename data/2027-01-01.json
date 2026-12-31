@@ -1,0 +1,215 @@
+{
+ "date": "2027-01-01",
+ "edition": "A",
+ "label": "DAILY MARKET NEWS",
+ "title": "1월 1일 금요일, 좋은 아침입니다",
+ "theme": "이란 재공습 우려에 유가 급등, 뉴욕증시는 약세",
+ "items": [
+  {
+   "id": "a01",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202701014463i",
+   "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
+   "time": "01/01 00:01",
+   "src": "한국경제",
+   "kw": "유가",
+   "img": "https://img.hankyung.com/photo/202701/01.46868905.1.jpg",
+   "summary": "이란 공습 재개 우려에 국제유가가 뛰면서 연준의 추가 긴축 가능성까지 겹쳐 미국 주식과 국채가 함께 밀렸다. 뉴욕 증시는 4거래일 연속 하락세를 보였다."
+  },
+  {
+   "id": "a02",
+   "cat": "시장",
+   "url": "https://english.aawsat.com/business/5358797-oil-prices-5-after-report-us-weighing-new-iran-strikes",
+   "title": "미국의 이란 신규 공습 검토 보도에 국제유가 5% 급등",
+   "time": "12/31 18:03",
+   "src": "Asharq Al-Awsat",
+   "kw": "국제유가",
+   "img": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1931187.jpeg.webp?VersionId=aJjCzLeqvZJoH6yw4nVJB6iYHmPzZCHS",
+   "summary": "뉴욕타임스가 트럼프 대통령의 이란 신규 공격 검토를 보도하자 국제유가가 5% 올랐다. 브렌트유는 배럴당 88.80달러까지 뛰었다.",
+   "title_orig": "Oil Prices up 5% After Report That US Is Weighing New Iran Strikes"
+  },
+  {
+   "id": "a03",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/2026123139701",
+   "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
+   "time": "12/31 16:42",
+   "src": "한국경제",
+   "kw": "환율"
+  },
+  {
+   "id": "a04",
+   "cat": "시장",
+   "url": "https://www.hankyung.com/article/202612313684i",
+   "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
+   "time": "12/31 15:03",
+   "src": "한국경제",
+   "kw": "코스피",
+   "img": "https://img.hankyung.com/photo/202612/01.46895908.1.jpg",
+   "summary": "AI·반도체 호황과 ETF 성장 덕에 올해 국내 증시 거래대금이 사상 처음 1경 원을 넘었다. 코스닥은 상대적으로 부진했다."
+  },
+  {
+   "id": "a05",
+   "cat": "시장",
+   "url": "https://thebusinessjournal.com/wall-street-stocks-fed-rate-hikes/",
+   "title": "뉴욕증시 3거래일 연속 하락…연준 2027년 금리인상 시사 여파",
+   "time": "12/31 04:35",
+   "src": "The Business Journal",
+   "kw": "연준",
+   "summary": "기술주 약세 속에 뉴욕증시가 사흘 연속 하락 마감했다. 연준이 2027년 금리 인상 가능성을 시사한 것이 부담으로 작용했다. S&P 500은 0.8% 떨어졌다.",
+   "title_orig": "Wall Street stocks fall as Fed signals rate hikes"
+  },
+  {
+   "id": "a06",
+   "cat": "시장",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+   "title": "미 3대 지수, 2026년 마지막 거래일 하락 속 한 자릿수 연간 상승",
+   "time": "01/01 06:02",
+   "src": "Yahoo Finance",
+   "kw": "뉴욕증시",
+   "img": "https://s.yimg.com/lo/mysterio/api/bd1d8afc009f99f726166a08ab6e34f71f0876ad6b1c73c23e481bf9e6131fa0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fdaeb1401-f099-4a83-9dfc-6930be2746ba",
+   "summary": "2026년 마지막 거래일 미국 증시는 이란 재공습 우려로 유가가 오르면서 하락 마감했다. 그래도 S&P 500은 연간 6.1%, 나스닥은 5.3% 올라 한 해를 마쳤다.",
+   "title_orig": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump"
+  },
+  {
+   "id": "a07",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026123139791",
+   "title": "\"원금 보전하고 이자까지\"…IMA·발행어음 인기몰이",
+   "time": "12/31 16:40",
+   "src": "한국경제",
+   "kw": "발행어음",
+   "summary": "원금을 지키면서 이자도 노릴 수 있는 IMA·발행어음 상품이 인기를 끌고 있다."
+  },
+  {
+   "id": "a08",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026123020496",
+   "title": "ETF 순자산 413조원…하루 거래대금은 코스피의 72%",
+   "time": "12/30 18:22",
+   "src": "한국경제",
+   "kw": "ETF",
+   "img": "https://img.hankyung.com/photo/202612/99.42063693.1.jpg",
+   "summary": "국내 ETF 순자산이 올해 413조원대로 불어났고, 하루 거래대금은 코스피 대비 72%대까지 올라왔다."
+  },
+  {
+   "id": "a09",
+   "cat": "증권·금융",
+   "url": "https://www.hankyung.com/article/2026123139231",
+   "title": "국민은행, 모기지신용보증 주담대 취급 재개",
+   "time": "12/31 16:30",
+   "src": "한국경제",
+   "kw": "주담대",
+   "img": "https://img.hankyung.com/photo/202612/AA.46896524.1.jpg",
+   "summary": "국민은행이 모기지신용보증을 활용한 주택담보대출 취급을 다시 시작했다. 은행권 가계대출 한도도 일제히 완화되는 분위기다."
+  },
+  {
+   "id": "a10",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026123127681",
+   "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다",
+   "time": "01/01 00:00",
+   "src": "한국경제",
+   "kw": "반도체",
+   "img": "https://img.hankyung.com/photo/202612/AA.46892404.1.jpg",
+   "summary": "올해 성장률은 3.9%로 전망되며 수출과 투자 효과로 내수 회복이 기대된다. 일자리·주거·금융 분야에 50조원이 투입되고 반도체를 잇는 미래산업 육성이 과제로 제시됐다."
+  },
+  {
+   "id": "a11",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/2026123140521",
+   "title": "KAI, 공군에 'KF-21' 8대 인도…연간 납품 목표 달성",
+   "time": "12/31 17:00",
+   "src": "한국경제",
+   "kw": "KF-21",
+   "summary": "KAI가 공군에 KF-21 8대를 인도하며 연간 납품 목표를 달성했다. 9월 양산 1호기 인도 이후 99일 만의 성과다."
+  },
+  {
+   "id": "a12",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612313750i",
+   "title": "셀트리온, 자가면역질환 바이오시밀러 '스테키마' 자동주사제 국내 허가",
+   "time": "12/31 15:25",
+   "src": "한국경제",
+   "kw": "바이오",
+   "img": "https://img.hankyung.com/photo/202612/01.46896086.1.jpg",
+   "summary": "건선·크론병 등 주요 적응증을 확보한 자가면역질환 바이오시밀러의 자동주사제가 국내 허가를 받았다. 이번 허가는 셀트리온의 자가면역 분야 신약 개발 확대 흐름과 맞물린다."
+  },
+  {
+   "id": "a13",
+   "cat": "산업",
+   "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+   "title": "미국 대중국 AI칩 수출통제법, 트럼프 서명 없이 1월 자동 발효",
+   "time": "12/31 23:59",
+   "src": "CBS News",
+   "kw": "AI칩",
+   "summary": "미국 의회를 통과한 AI 칩 수출통제법이 트럼프 대통령의 서명 없이 1월 1일부터 발효된다. 중국 등 우려 국가에 고성능 AI 프로세서 판매 허가를 금지하는 것이 핵심이다.",
+   "title_orig": "What"
+  },
+  {
+   "id": "a14",
+   "cat": "산업",
+   "url": "https://www.hankyung.com/article/202612314231i",
+   "title": "트럼프 구리관세 확정에 뉴욕구리 18% 폭등…세계 공급난 비상",
+   "time": "12/31 19:22",
+   "src": "한국경제",
+   "kw": "구리",
+   "img": "https://img.hankyung.com/photo/202612/ZA.46895589.1.jpg",
+   "summary": "내년 1월부터 정련 구리에 15% 관세가 부과되고 2028년에는 30%로 오른다. 미국이 1년치 소비량을 비축하는 가운데 미국 밖 지역의 공급난이 심해질 것이란 전망이 나온다."
+  },
+  {
+   "id": "a15",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612312544i",
+   "title": "미쓰이스미토모, 12조원에 인도 은행 인수…역대 최대 베팅",
+   "time": "12/31 08:01",
+   "src": "한국경제",
+   "kw": "M&A",
+   "img": "https://img.hankyung.com/photo/202612/01.46891827.1.jpg",
+   "summary": "일본 미쓰이스미토모가 인도 예스은행의 지분 62% 이상을 손에 넣으며 일본 은행권 사상 최대 규모의 해외 인수에 나섰다."
+  },
+  {
+   "id": "a16",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612313518i",
+   "title": "삼성바이오로직스, 폴리펩타이드그룹 인수 내년 1월로 연기",
+   "time": "12/31 13:56",
+   "src": "한국경제",
+   "kw": "M&A",
+   "img": "https://img.hankyung.com/photo/202612/01.46773762.1.jpg"
+  },
+  {
+   "id": "a17",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/202612313074i",
+   "title": "다음 달, 고려아연·심팩 등 의무보유등록 2.7억주 해제",
+   "time": "12/31 10:27",
+   "src": "한국경제",
+   "kw": "의무보유",
+   "img": "https://img.hankyung.com/photo/202612/01.31071953.1.jpg",
+   "summary": "내년 1월 중 상장사 66곳의 주식 약 2억7692만 주가 의무보유 해제되어 매도 가능한 물량으로 바뀐다. 기사에는 고려아연과 심팩 등이 함께 언급됐다."
+  },
+  {
+   "id": "a18",
+   "cat": "기업·IB",
+   "url": "https://www.hankyung.com/article/2026123015786",
+   "title": "HD현대중공업 시총 6위서 20위로 추락…'조·방·원' 밀려났다 [분석+]",
+   "time": "12/31 06:30",
+   "src": "한국경제",
+   "kw": "조선",
+   "img": "https://img.hankyung.com/photo/202612/99.30307049.1.jpg",
+   "summary": "올해 시가총액 상위권에서 조선·방산·원전주가 밀려나고 반도체주가 약진했다. 유가증권시장에서는 상위 10개 종목 중 4개가 교체됐다. 코스피는 올해 22.9% 올라 주요국 증시 가운데 상승률 1위였다."
+  },
+  {
+   "id": "a19",
+   "cat": "우주항공",
+   "url": "https://www.hankyung.com/article/202612314127i",
+   "title": "AI 투자자들, 이번엔 우주로…뭉칫돈 8배 늘었다",
+   "time": "12/31 17:24",
+   "src": "한국경제",
+   "kw": "우주",
+   "img": "https://img.hankyung.com/photo/202612/01.46896947.1.jpg",
+   "summary": "AI 자금이 지상 데이터센터의 한계와 규제 부담을 피해 우주 쪽으로 옮겨 가고 있다. 다만 초기 투자 비용과 수익성 검증은 아직 풀어야 할 과제다."
+  }
+ ]
+}
