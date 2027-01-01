@@ -1,0 +1,192 @@
+{
+ "date": "2027-01-02",
+ "edition": "B",
+ "label": "WEEKEND ISSUE BRIEF",
+ "title": "1월 2일 토요일, 주말에 읽어볼 만한 이슈",
+ "theme": "쿠바 공습 뒤 긴장, 유가·구리 급등과 새해 증시 전망",
+ "items": [
+  {
+   "id": "b01",
+   "cat": "세계정치",
+   "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+   "title": "쿠바 “구조화된 대화 가능성” 언급…미국 공습 뒤 하바나 군 주둔 확대",
+   "time": "01/01 23:05",
+   "src": "AP·PBS",
+   "kw": "쿠바 대화",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365699949549-1024x683.jpg",
+   "summary": "쿠바 외무차관은 미국이 주권과 국제법을 존중한다면 구조화된 대화가 가능하다고 말했다. 미국의 하바나 조선소 공습 이후 시내에는 군 병력이 늘었다.",
+   "title_orig": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence"
+  },
+  {
+   "id": "b02",
+   "cat": "세계정치",
+   "url": "https://www.yacnews.com/russia-ukraine-prisoner-exchange-350-power-grid-attack-new-year-truce/",
+   "title": "우크라 “새해 휴전 중 민간인 6명 사망”…역대 최대 포로 교환 마무리",
+   "time": "01/01",
+   "src": "YAC News",
+   "kw": "포로 교환",
+   "img": "https://storage.ghost.io/c/68/39/68391714-ec65-4136-9c0d-4f4102b0de6e/content/images/2027/01/5ca9a04a4375fc23ee6b72fb773c170f.jpeg",
+   "summary": "우크라이나 측은 새해 휴전 첫 33시간 동안 러시아의 공격으로 민간인 여섯 명이 숨졌다고 밝혔다. 양측은 역대 최대 규모의 포로 교환을 마쳤다고 전했다.",
+   "title_orig": "Russian attacks kill six civilians during New Year truce, Ukraine says, as largest prisoner exchange ends"
+  },
+  {
+   "id": "b03",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026123143177",
+   "title": "4년 연속 ‘통일’ 강조한 시진핑…올해 신년사서 빠진 표현은",
+   "time": "12/31 20:55",
+   "src": "한국경제",
+   "summary": "시진핑 국가주석이 올해 신년사에서도 '조국 통일'을 언급했지만, 지난 두 차례 나왔던 '역사적 대세' 표현은 빠졌다. 인민해방군 창설 100주년을 앞두고 군 현대화를 강조했다."
+  },
+  {
+   "id": "b04",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026123140141",
+   "title": "中, 서해 두번째 핵잠기지 구축…미국 본토 겨냥 표적지 늘었다",
+   "time": "12/31 16:49",
+   "src": "한국경제",
+   "summary": "미국 국방부가 공개한 군사력 보고서를 인용한 보도로, 중국이 서해에 두 번째 핵잠수함 기지를 구축해 미국 본토를 겨냥한 표적이 늘었다고 짚었다."
+  },
+  {
+   "id": "b05",
+   "cat": "세계정치",
+   "url": "https://www.hankyung.com/article/2026123140181",
+   "title": "쿠바 때린 트럼프, 연초부터 이란 공습 저울질",
+   "time": "12/31 16:51",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46898154.1.jpg",
+   "summary": "트럼프 행정부가 수뇌부를 불러 대규모 군사작전을 논의하고 있다는 보도다. 호르무즈 해협 상선 피해가 늘고 협상이 교착된 가운데 전쟁 재개 우려로 유가가 4% 급등했다."
+  },
+  {
+   "id": "b06",
+   "cat": "글로벌경제",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+   "title": "트럼프, 캐나다산 자동차 관세 25%→35%…무역전쟁 격화",
+   "time": "01/01",
+   "src": "Al Jazeera",
+   "kw": "캐나다 관세",
+   "summary": "트럼프 미국 대통령이 캐나다산 자동차와 부품 관세를 25%에서 35%로 올렸다. 캐나다의 카니 총리는 부당하다며 보복을 경고했고, 그동안 면제되던 USMCA 적용 부품도 과세 대상에 포함됐다.",
+   "title_orig": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war"
+  },
+  {
+   "id": "b07",
+   "cat": "글로벌경제",
+   "url": "https://boereport.com/2026/12/31/oil-and-copper-jump-as-trump-imposes-new-tariffs-and-speculation-grows-over-iran/",
+   "title": "이란 공습 검토 보도에 국제유가 급등…신규 구리 관세에 구리값도 뛰어",
+   "time": "12/31",
+   "src": "Reuters·BOE Report",
+   "kw": "유가 구리",
+   "summary": "미국의 이란 공격 재개 가능성 보도에 국제유가가 약 5% 뛰었고, 신규 정제구리 관세 영향으로 구리 가격은 한때 9% 급등했다. 올해 브렌트유는 45% 올랐다.",
+   "title_orig": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran"
+  },
+  {
+   "id": "b08",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2027010152391",
+   "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+   "time": "01/01 18:02",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202701/AA.46905049.1.jpg",
+   "summary": "연말 미국 10년물 금리가 27년 만에 최고 수준으로 올랐고, 구리 관세 여파로 구리 선물은 10% 폭등했다. 이란 공습 위기에 유가도 7% 뛰었다."
+  },
+  {
+   "id": "b09",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026123127841",
+   "title": "내수 위축 中, 수출도 둔화 예상",
+   "time": "12/31 15:24",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AA.46892433.1.jpg"
+  },
+  {
+   "id": "b10",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/2026123127851",
+   "title": "고물가·고금리 이중고 EU, 나랏빚도 불어날듯",
+   "time": "12/31 15:23",
+   "src": "한국경제"
+  },
+  {
+   "id": "b11",
+   "cat": "글로벌경제",
+   "url": "https://www.hankyung.com/article/202612312525i",
+   "title": "美 빅테크 5곳, 내년 1조2000억달러 투자…S&P500 나머지 기업 합쳐도 못 미쳐",
+   "time": "12/31 07:57",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/AD.46817151.1.jpg",
+   "summary": "대형 기술기업들의 설비투자가 사상 최대 규모로 전망되는 점이 연말 국제 정세의 주요 쟁점으로 거론된다. 쿠바 공습에 따른 긴장 고조와 글로벌 M&A 활성화도 함께 언급됐다."
+  },
+  {
+   "id": "b12",
+   "cat": "전망",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99577",
+   "title": "[뉴욕증시 주간전망] 고용지표·금리 인상·국제유가 주목",
+   "time": "01/02",
+   "src": "더페어",
+   "img": "https://cdn.thefairnews.co.kr/news/thumbnail/202701/99577_147215_5159_v150.jpg",
+   "summary": "다음 주 뉴욕증시는 12월 고용보고서와 연준의 추가 금리 인상 가능성, 국제유가 움직임에 주목할 전망이다. 고용지표가 예상을 웃돌면 긴축 우려가 커질 수 있다."
+  },
+  {
+   "id": "b13",
+   "cat": "전망",
+   "url": "https://www.theonetv.kr/news/articleView.html?idxno=258846",
+   "title": "월가 2027｜산타 실종·데드크로스…새해 뉴욕증시 가시밭길",
+   "time": "01/01",
+   "src": "OBC 더원방송",
+   "img": "https://cdn.theonetv.kr/news/thumbnail/202701/258846_262419_5357_v150.jpg",
+   "summary": "CNBC는 뉴욕증시가 연말 산타 랠리 실종과 데드크로스 신호라는 부담을 안고 새해를 시작한다고 진단했다. 다만 데드크로스는 후행 지표라 즉각적인 폭락을 뜻하지는 않는다는 분석도 있다."
+  },
+  {
+   "id": "b14",
+   "cat": "전망",
+   "url": "https://www.pennmike.com/news/articleView.html?idxno=135797",
+   "title": "2027년 증시 전망…“1월만 조심하면”",
+   "time": "01/02",
+   "src": "펜앤경제",
+   "summary": "시너지인사이트랩 문서진 대표는 올해 코스피가 상반기에 오르고 하반기에 내리는 흐름을 보일 것으로 내다봤다. 1월 둘째 주부터 조정 가능성이 크지만 3월 FOMC 이후 반등을 기대했다."
+  },
+  {
+   "id": "b15",
+   "cat": "읽을거리",
+   "url": "https://foreignpolicy.com/2027/01/01/global-risks-crisis-polycrisis-ai-trump/",
+   "title": "새해 세계는 통제 불능으로…겹치는 지정학 위기 경고",
+   "time": "01/01",
+   "src": "Foreign Policy",
+   "kw": "세계 위기",
+   "img": "https://foreignpolicy.com/wp-content/uploads/2026/12/0-2026-Geopolitical-risk-spectrum-foreign-policy-illustration-el-nino-protests-france-AI-regulation-final.jpg",
+   "summary": "외교 전문지 포린폴리시는 2027년을 맞아 세계가 통제 범위를 넘어서는 사건들에 휩싸이고 있다고 진단했다. 전쟁과 지정학적 충돌이 이어지는 가운데 국제 질서의 위기가 커지고 있다고 짚었다.",
+   "title_orig": "A World Spinning Out of Control"
+  },
+  {
+   "id": "b16",
+   "cat": "세계정치",
+   "url": "https://openthemagazine.com/world/trump-china-russia-and-the-world-five-geopolitical-flashpoints-to-watch-in-2027",
+   "title": "2027년 지켜볼 지정학 화약고 5곳: 트럼프·중국·러시아",
+   "time": "01/01",
+   "src": "Open The Magazine",
+   "kw": "지정학 5곳",
+   "summary": "러시아·우크라이나 전쟁과 중동 정세, 대만 긴장 등 2027년 주요 지정학 갈등을 정리했다. 트럼프 미국 대통령과 시진핑 주석, 푸틴 대통령의 선택이 세계 안보와 무역을 좌우할 것으로 봤다.",
+   "title_orig": "Trump, China, Russia and the world: Five geopolitical flashpoints to watch in 2027"
+  },
+  {
+   "id": "b17",
+   "cat": "읽을거리",
+   "url": "https://www.hankyung.com/article/202612313093i",
+   "title": "끝의 시작, 2027년 은퇴의 새로운 기준과 미래 변화",
+   "time": "01/01 14:00",
+   "src": "한국경제",
+   "img": "https://img.hankyung.com/photo/202612/01.46893635.1.jpg",
+   "summary": "2027년 은퇴 시장은 단순한 자산 축적보다 일자리, 평생 현금흐름, 시니어 주거 등을 결합한 생애관리 중심으로 바뀔 전망이라고 설명했다."
+  },
+  {
+   "id": "b18",
+   "cat": "우주항공",
+   "url": "https://www.inews24.com/view/9994145",
+   "title": "[신년사] 오태석 우주항공청장 “누리호 6차 발사, 발사체 다양화하겠다”",
+   "time": "01/01 00:00",
+   "src": "아이뉴스24",
+   "kw": "누리호 6차",
+   "summary": "오태석 청장은 새해 인사말에서 누리호 6차 발사를 포함한 올해 핵심 임무를 소개했다. 발사체 종류를 넓히고, 달 착륙선 개발과 달 궤도 통신위성 사업도 이어가겠다는 계획이다."
+  }
+ ]
+}
